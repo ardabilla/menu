@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5f4f0">
+<title>Masa kartları · basılı QR menü ürünleri</title>
+<meta name="description" content="Menü kodunun masada duracağı dört basılı ürün: çadır kart, pleksi stand kartı, masa sticker'ı, cep kartı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+/* Masa kartı yüzleri. Bütün ölçüler mm; kutu = kesim ölçüsü + her kenarda 3 mm taşma.
+   Kesim çizgisi kutunun 3 mm içindedir; yazı ve QR kesimden en az 5 mm içeride durur. */
+.yz{position:relative;overflow:hidden;box-sizing:border-box;background:var(--zemin);color:var(--yazi);
+  font-family:var(--fg);font-size:8pt;line-height:1.3;text-align:left;font-synthesis:none;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:none;text-size-adjust:none}
+.yz *{box-sizing:border-box;margin:0}
+.yz>*{position:absolute}
+.yz .panel{background:var(--ana)}
+.yz .pa{color:var(--ana-yazi)}
+.yz .mono{display:grid;place-items:center;background:var(--vurgu);color:var(--vurgu-ust);font-family:var(--fb);font-weight:700;line-height:1;letter-spacing:-.02em;
+  box-shadow:0 0 0 .5mm var(--ana),0 0 0 .8mm var(--halka)}
+.yz .ad{display:flex;align-items:flex-end;font-family:var(--fb);font-weight:700;line-height:1.05;letter-spacing:-.015em}
+.yz .ad span{display:block;width:100%}
+.yz .tek{white-space:nowrap}
+.yz .tek span{display:inline-block}
+.yz .tur.pa{color:var(--ana-soluk)}
+.yz .cagri{font-family:var(--fb);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.yz .qr{background:#fff}
+.yz .qr svg{display:block;width:100%;height:100%}
+.yz .qr.bos{display:grid;place-items:center;font-size:6pt;color:#000;border:.2mm solid #000}
+.yz .adres{font-family:Consolas,"Cascadia Mono",ui-monospace,Menlo,monospace;line-height:1.3}
+.yz .guven,.yz .ipucu{color:var(--soluk)}
+.yz .guven.pa{color:var(--ana-yazi)}
+.yz .yorum{font-family:var(--fb);font-weight:700;line-height:1.18;letter-spacing:-.01em}
+.yz .imza{font-size:4.5pt;line-height:1;color:var(--soluk);white-space:nowrap}
+.yz .bilgi{display:flex;flex-direction:column}
+.yz .b{display:flex;flex-direction:column}
+.yz .bl{color:var(--soluk)}
+.yz .bd{overflow-wrap:anywhere}
+
+/* --- b) Pleksi stand kartı: 100 × 150 (kutu 106 × 156) --- */
+.f-stand{width:106mm;height:156mm}
+.f-stand .panel{left:0;top:0;right:0;height:67mm;border-bottom:1.2mm solid var(--vurgu)}
+.f-stand .mono{left:12mm;top:12mm;width:15mm;height:15mm;font-size:17pt}
+.f-stand .ad{left:12mm;right:12mm;top:30mm;height:24mm}
+.f-stand .tur{left:12mm;right:12mm;top:57mm}
+.f-stand .cagri{left:12mm;right:12mm;top:74mm}
+.f-stand.on .qr{left:12mm;top:85mm;width:52mm;height:52mm}
+.f-stand .ipucu{left:69mm;right:11mm;top:85mm;height:52mm;display:flex;align-items:flex-end;font-size:8pt}
+.f-stand .adres{left:12mm;width:64mm;top:140.5mm}
+.f-stand .guven{left:12mm;right:11mm;top:144.5mm;font-size:6.3pt;white-space:nowrap}
+.f-stand .imza{right:11mm;top:141.3mm}
+.f-stand .yorum{left:12mm;right:12mm;top:74mm;font-size:15pt}
+.f-stand.arka .qr{left:12mm;top:93mm;width:44mm;height:44mm}
+.f-stand.arka .ipucu{left:12mm;right:11mm;top:139.5mm;height:auto;display:block;font-size:6.5pt}
+.f-stand .bilgi{left:62mm;right:11mm;top:93mm;height:44mm;justify-content:flex-end;gap:2.4mm}
+.f-stand .bl{font-size:6pt}
+.f-stand .bd{font-size:8.5pt;line-height:1.25}
+.f-stand.arka .imza{top:145.5mm}
+
+/* --- a) Çadır kart yüzü: 148 × 105 (kutu 154 × 111) --- */
+.f-cadir{width:154mm;height:111mm}
+.f-cadir .panel{left:0;top:0;bottom:0;width:83mm;border-right:1.2mm solid var(--vurgu)}
+.f-cadir .mono{left:12mm;top:12mm;width:13mm;height:13mm;font-size:15pt}
+.f-cadir .ad{left:12mm;width:62mm;top:29mm;height:60mm}
+.f-cadir .tur{left:12mm;width:62mm;top:92.5mm}
+.f-cadir .cagri{left:91mm;width:54mm;top:15.5mm}
+.f-cadir.on .qr{left:91mm;top:26mm;width:46mm;height:46mm}
+.f-cadir .adres{left:91mm;width:54mm;top:75.5mm}
+.f-cadir .guven{left:91mm;width:54mm;top:80mm;font-size:6.2pt;line-height:1.4}
+.f-cadir .imza{left:91mm;top:98.5mm}
+.f-cadir .yorum{left:91mm;width:54mm;top:15mm;font-size:11pt}
+.f-cadir.arka .qr{left:91mm;top:33mm;width:40mm;height:40mm}
+.f-cadir .bilgi{left:91mm;width:54mm;top:76.5mm;gap:1mm}
+.f-cadir .b{flex-direction:row;gap:2mm;align-items:baseline}
+.f-cadir .bl{font-size:6pt;flex:none;width:11mm}
+.f-cadir .bd{font-size:7.5pt}
+
+/* --- c) Masa sticker'ı: çap 80 (kutu 86 × 86, zemin taşmaya kadar dolu) --- */
+.f-sticker{width:86mm;height:86mm;background:var(--ana);color:var(--ana-yazi);text-align:center}
+.f-sticker .ad{left:23mm;width:40mm;top:11mm;height:13mm;text-align:center}
+.f-sticker .qr{left:26mm;top:26mm;width:34mm;height:34mm}
+.f-sticker .cagri{left:18mm;width:50mm;top:61.5mm}
+.f-sticker .guven{left:18mm;width:50mm;top:66.8mm;font-size:5.2pt;line-height:1.2}
+.f-sticker .adres{left:20.5mm;width:45mm;top:70mm}
+.f-sticker .imza{left:61.5mm;top:26mm;height:34mm;writing-mode:vertical-rl;font-size:4pt;color:var(--ana-soluk);text-align:center}
+
+/* --- d) Cep kartı: 85 × 55 (kutu 91 × 61) --- */
+.f-cep{width:91mm;height:61mm}
+.f-cep.on .panel{left:0;top:0;bottom:0;width:43mm;border-right:.8mm solid var(--vurgu)}
+.f-cep .mono{left:8mm;top:8mm;width:9mm;height:9mm;font-size:10pt;box-shadow:0 0 0 .35mm var(--ana),0 0 0 .6mm var(--halka)}
+.f-cep.on .ad{left:8mm;width:30mm;top:19.5mm;height:27mm}
+.f-cep .tur{left:8mm;width:30mm;top:48.5mm}
+.f-cep.on .qr{left:50.4mm;top:7.5mm;width:31mm;height:31mm}
+.f-cep .cagri{left:50.4mm;width:33mm;top:40.2mm}
+.f-cep .adres.iki{left:50.4mm;width:33mm;top:44.8mm;font-size:4.8pt}
+.f-cep .guven{left:50.4mm;width:33mm;top:50.2mm;font-size:4.6pt;line-height:1.2;white-space:nowrap}
+.f-cep.arka .panel{left:0;right:0;bottom:0;height:12mm;border-top:.8mm solid var(--vurgu)}
+.f-cep.arka .ad{left:8mm;width:52mm;top:51.3mm;height:4.2mm;align-items:center}
+.f-cep.arka .imza{right:8mm;top:52.8mm;color:var(--ana-soluk)}
+.f-cep.arka .qr{left:8mm;top:8mm;width:30mm;height:30mm}
+.f-cep.arka .ipucu{left:8mm;width:30mm;top:39.3mm;font-size:4.6pt;line-height:1.25}
+.f-cep .yorum{left:42mm;width:41mm;top:8mm;font-size:8pt}
+.f-cep .bilgi{left:42mm;width:41mm;top:23mm;gap:.9mm}
+.f-cep .b{flex-direction:row;gap:1.5mm;align-items:baseline}
+.f-cep .bl{font-size:4.6pt;flex:none;width:8mm}
+.f-cep .bd{font-size:5.6pt;line-height:1.25}
+
+/* --- Çadır açık şeridi: 148 × 272 (kutu 154 × 278) --- */
+.serit{position:relative;width:154mm;height:278mm;overflow:hidden;background:var(--zemin);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.serit .dil{position:absolute;left:0;right:0;top:0;height:15mm;display:flex;align-items:flex-end;justify-content:center;padding-bottom:3.5mm;font:5pt/1 system-ui,"Segoe UI",sans-serif;color:var(--soluk)}
+.serit .kesit{position:absolute;left:0;width:154mm;height:105mm;overflow:hidden}
+.serit .kesit .yz{position:absolute;left:0;top:-3mm}
+.serit .k-arka{top:15mm}
+.serit .k-arka .yz{transform:rotate(180deg)}
+.serit .k-on{top:120mm}
+.serit .taban{position:absolute;left:0;right:0;top:225mm;height:53mm;display:grid;place-items:center;font:5pt/1 system-ui,"Segoe UI",sans-serif;color:var(--soluk)}
+
+</style>
+<style>
+:root{--bg:#f5f4f0;--yuz:#fff;--yaz:#1d1c1a;--sol:#5f5b54;--cizgi:#dedbd3;--odak:#1f4fbf;
+  --pl:max(16px,env(safe-area-inset-left,0px));--pr:max(16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;color:var(--yaz);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,p,dl,dd{margin:0}
+:focus-visible{outline:2px solid var(--odak);outline-offset:2px}
+.bas{padding:20px var(--pr) 16px var(--pl)}
+.bas .imz{font-size:13px;color:var(--sol)}
+.bas h1{font:700 28px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin-top:4px}
+.bas .alt{margin-top:8px;font-size:15px;color:var(--sol);max-width:52ch}
+
+/* masa sahnesi: ölçüler mm, dünya JS ile ekrana ölçeklenir */
+.sahne{position:relative;overflow:hidden;aspect-ratio:1/1;background:#ebe7de;contain:layout paint}
+.dunya{position:absolute;left:50%;top:70%;width:0;height:0;transform-style:preserve-3d}
+.dunya>*{position:absolute;backface-visibility:visible}
+.masa{left:-800mm;top:-500mm;width:1600mm;height:1000mm;transform:rotateX(90deg);
+  background:repeating-linear-gradient(90deg,rgb(60 36 12 / .09) 0 .6mm,transparent .6mm 130mm),#c9a77e}
+.golge{transform-origin:50% 50%;background:radial-gradient(closest-side,rgb(40 24 8 / .34),rgb(40 24 8 / .16) 55%,transparent)}
+.kirp{overflow:hidden}
+.duz .kirp{position:relative}
+.dunya>.kirp{position:absolute}
+.kirp.daire{border-radius:50%}
+.kagit{background:#f1ede4}
+.kagit.ic{background:#ddd7ca}
+.pleksi{background:rgb(255 255 255 / .22);border:.7mm solid rgb(255 255 255 / .78);border-radius:1mm}
+.pleksi.on{background:linear-gradient(112deg,transparent 38%,rgb(255 255 255 / .16) 46%,rgb(255 255 255 / .05) 54%,transparent 62%)}
+.yatan{box-shadow:0 0 1.2mm rgb(40 24 8 / .4)}
+.blok-on{background:#7d5b3c}
+.blok-ust{background:#96724d}
+.blok-ust i{position:absolute;left:3mm;right:3mm;top:10mm;height:2mm;background:#2c1d12}
+.blok-yan{background:#644730}
+.sahne-not{padding:8px var(--pr) 0 var(--pl);font-size:13px;color:var(--sol)}
+
+.panel-kol{padding:16px var(--pr) 32px var(--pl)}
+.alan-ad{display:block;font-size:13px;color:var(--sol);margin-bottom:4px}
+select,input[type=text]{width:100%;min-height:48px;padding:0 12px;border:1px solid var(--cizgi);border-radius:8px;background:var(--yuz);color:var(--yaz);font:inherit}
+.sekme{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:16px;padding:4px;border-radius:12px;background:#e9e6df}
+.sekme button{min-height:44px;padding:0 4px;border:0;border-radius:8px;background:transparent;color:var(--sol);font:500 14px/1.1 inherit;cursor:pointer;transition:background-color .15s ease-out,color .15s ease-out}
+.sekme button[aria-pressed=true]{background:var(--yuz);color:var(--yaz);box-shadow:0 0 0 1px var(--cizgi)}
+.sekme button:active{transform:scale(.97)}
+.kunye{margin-top:24px}
+.kunye h2{font:700 22px/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+.kunye .cumle{margin-top:4px;font-size:17px;max-width:40ch}
+.kunye dl{margin-top:16px;border-top:1px solid var(--cizgi)}
+.kunye dl div{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--cizgi);font-size:14px}
+.kunye dt{color:var(--sol)}
+.bolum{margin-top:32px;font:700 17px/1.2 Georgia,"Times New Roman",serif}
+.duzler{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+.duz figcaption{font-size:13px;color:var(--sol);margin-bottom:4px}
+.duz{margin:0;min-width:0}
+.duz-ic{position:relative;box-shadow:0 1px 3px rgb(0 0 0 / .22)}
+.duz-ic.daire{border-radius:50%}
+.duz .duz-ic>.kirp{position:absolute;left:0;top:0;transform-origin:0 0}
+details{margin-top:24px;border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-size:15px}
+.wifi{display:grid;gap:12px;padding:4px 0 16px}
+.wifi p{font-size:13px;color:var(--sol)}
+.baski{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;background:var(--yaz);color:#fff;font-weight:600;text-decoration:none}
+.btn:active{transform:scale(.97)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;color:var(--yaz);text-underline-offset:3px}
+.baski-not{margin-top:8px;font-size:13px;color:var(--sol);max-width:60ch}
+
+@media (min-width:900px){
+  .bas{padding:32px 32px 24px;max-width:1280px;margin:0 auto}
+  main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(360px,1fr);gap:32px;align-items:start;max-width:1280px;margin:0 auto;padding:0 32px 48px}
+  .sahne-kol{position:sticky;top:24px}
+  .sahne{aspect-ratio:5/4;border-radius:12px}
+  .sahne-not{padding-left:0}
+  .panel-kol{padding:0}
+  .duzler.cift{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" onerror="document.write('&lt;script src=&quot;https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js&quot;&gt;&lt;\/script&gt;')"></script>
+<script>
+/* menuler.json ozeti (02.12.2026). Kaynak: ..\site-yayin\menuler.json; galeri acilinca guncel dosyayi da dener. */
+window.MASA_VERI = [{"slug":"lagun","ad":"Lagün Mangalbaşı \u0026 Cafe","tur":"Mangalbaşı / kafe","semt":"Gümüşpala","adres":"İskeçe Cd. No:58, Gümüşpala, Avcılar","telefon":"0552 671 62 62","tema":{"ana":"#8C2F1B","vurgu":"#D98324","zemin":"#FBF4EA","yuzey":"#FFFFFF","yazi":"#2B1A12","soluk":"#6E5A4D","baslik_font":"Abril Fatface","govde_font":"DM Sans"}},{"slug":"gol-cafe","ad":"Göl Cafe","tur":"Kafe","semt":"Gümüşpala","adres":"İskeçe Cd. No:54, Gümüşpala, Avcılar","telefon":"0533 544 61 14","tema":{"ana":"#1F5F7A","vurgu":"#E0A458","zemin":"#F2F8FA","yuzey":"#FFFFFF","yazi":"#12303B","soluk":"#4F6B77","baslik_font":"Fraunces","govde_font":"Work Sans"}},{"slug":"by-kordon","ad":"By KORDON","tur":"Kafe","semt":"Gümüşpala","adres":"İskeçe Cd. No:32, Gümüşpala, Avcılar","telefon":"0534 335 60 04","tema":{"ana":"#1B2A49","vurgu":"#C8553D","zemin":"#F7F5F0","yuzey":"#FFFFFF","yazi":"#1A2236","soluk":"#5B6478","baslik_font":"Sora","govde_font":"Manrope"}},{"slug":"de-kal","ad":"Cafe De Kal Lounge \u0026 Bistro","tur":"Kafe / bistro","semt":"Gümüşpala","adres":"İskeçe Cd. No:26, Gümüşpala, Avcılar","telefon":"0212 420 02 64","tema":{"ana":"#C9A66B","vurgu":"#E6C48A","zemin":"#1F1B24","yuzey":"#2B2631","yazi":"#F3EDE4","soluk":"#BDB3C4","baslik_font":"Cormorant Garamond","govde_font":"Josefin Sans"}},{"slug":"pasa-kunefe","ad":"Paşa Künefe","tur":"Tatlıcı","semt":"Gümüşpala","adres":"Kuruçeşme Cd. No:14/A, Gümüşpala, Avcılar","telefon":"0212 694 10 49","tema":{"ana":"#B4531C","vurgu":"#F2A93B","zemin":"#FFF8EC","yuzey":"#FFFFFF","yazi":"#3A1F10","soluk":"#7A5640","baslik_font":"Playfair Display","govde_font":"Manrope"}},{"slug":"kofteci-cengo","ad":"Köfteci Cengo","tur":"Köfteci","semt":"Gümüşpala","adres":"Kuruçeşme Cd. No:10/B, Gümüşpala, Avcılar","telefon":"0539 949 30 30","tema":{"ana":"#A32A1F","vurgu":"#F0B429","zemin":"#FFF6E5","yuzey":"#FFFFFF","yazi":"#2A1410","soluk":"#6B4E45","baslik_font":"Oswald","govde_font":"Source Serif 4"}},{"slug":"semiha-sultan","ad":"Semiha Sultan Cafe","tur":"Kafe","semt":"Gümüşpala","adres":"Uygar Sk. No:12/A, Gümüşpala, Avcılar","telefon":"0535 495 14 45","tema":{"ana":"#8E3B5B","vurgu":"#D4A373","zemin":"#FBF1F3","yuzey":"#FFFFFF","yazi":"#3B1F2B","soluk":"#7A5565","baslik_font":"Lora","govde_font":"Work Sans"}},{"slug":"kahve-divani","ad":"Kahve Divani","tur":"Kafe","semt":"Gümüşpala","adres":"Manolya Sk. No:2, Gümüşpala, Avcılar","telefon":"0532 550 72 17","tema":{"ana":"#4B2E1E","vurgu":"#B07D4F","zemin":"#F4ECE1","yuzey":"#FFFFFF","yazi":"#2A1A11","soluk":"#6B5646","baslik_font":"DM Serif Display","govde_font":"Plus Jakarta Sans"}},{"slug":"antepli-beyranci","ad":"Antepli Beyrancı","tur":"Kelle paça / beyran","semt":"Gümüşpala","adres":"Gümüşpala Mah. E-5 yanyol No:184, Avcılar","telefon":"0212 590 10 79","tema":{"ana":"#7A1F1F","vurgu":"#D1A23F","zemin":"#F8F1E7","yuzey":"#FFFFFF","yazi":"#2D1B14","soluk":"#6A5448","baslik_font":"Barlow Condensed","govde_font":"Barlow"}},{"slug":"pasa-durum","ad":"Paşa Dürüm Evi","tur":"Dürüm","semt":"Gümüşpala","adres":"Kuruçeşme Cd. Gayretli Sk. No:4 Dük:1, Gümüşpala, Avcılar","telefon":"0212 590 00 14","tema":{"ana":"#C2410C","vurgu":"#FACC15","zemin":"#FFF9EF","yuzey":"#FFFFFF","yazi":"#2B1B0E","soluk":"#735A3F","baslik_font":"Archivo","govde_font":"Rubik"}},{"slug":"fazele","ad":"Cafe Fazele Coffee \u0026 More","tur":"Kafe","semt":"Gümüşpala","adres":"Yeni Yuva Sk. No:31/A, Gümüşpala, Avcılar","telefon":"0545 856 05 72","tema":{"ana":"#4E6E58","vurgu":"#D98E73","zemin":"#F5F7F2","yuzey":"#FFFFFF","yazi":"#1F2D24","soluk":"#5A6B60","baslik_font":"Fraunces","govde_font":"Nunito Sans"}},{"slug":"cafe-mert","ad":"Cafe Mert","tur":"Kafe","semt":"Gümüşpala","adres":"Kaynana Sk. No:12, Gümüşpala, Avcılar","telefon":"0555 563 26 40","tema":{"ana":"#2F3E75","vurgu":"#F2B84B","zemin":"#F6F7FB","yuzey":"#FFFFFF","yazi":"#1B2140","soluk":"#565E80","baslik_font":"Poppins","govde_font":"Nunito Sans"}},{"slug":"mis-tas-firin","ad":"Mis Taş Fırın \u0026 Cafe","tur":"Fırın / kafe","semt":"Gümüşpala","adres":"Gümüşpala Cd. No:47, Avcılar","telefon":"","tema":{"ana":"#9A5B25","vurgu":"#E0B060","zemin":"#FBF3E4","yuzey":"#FFFFFF","yazi":"#35200F","soluk":"#75583E","baslik_font":"Young Serif","govde_font":"Outfit"}},{"slug":"life-station","ad":"Life Station Cafe","tur":"Kafe","semt":"Avcılar","adres":"Merkez Cami Sk. No:1, Avcılar","telefon":"0212 420 02 45","tema":{"ana":"#0F766E","vurgu":"#F59E0B","zemin":"#F0FAF8","yuzey":"#FFFFFF","yazi":"#10302D","soluk":"#4B6B67","baslik_font":"Outfit","govde_font":"Lora"}},{"slug":"saklibahce","ad":"Saklıbahçe Cafe Bistro","tur":"Kafe / bistro","semt":"Avcılar","adres":"Öğretmenler Cd. No:49/A, Ambarlı, Avcılar","telefon":"0212 694 37 20","tema":{"ana":"#3F6B3A","vurgu":"#C9A227","zemin":"#F4F6EC","yuzey":"#FFFFFF","yazi":"#1E2E1B","soluk":"#5A6B52","baslik_font":"Lora","govde_font":"Work Sans"}},{"slug":"fabbrica","ad":"Fabbrica Cafe \u0026 Bar","tur":"Kafe / bar","semt":"Avcılar","adres":"Harmanyeri Sk. No:8, Avcılar","telefon":"0212 590 81 81","tema":{"ana":"#E4572E","vurgu":"#F2A541","zemin":"#17181A","yuzey":"#232528","yazi":"#F1EFEA","soluk":"#B3B6BA","baslik_font":"Space Grotesk","govde_font":"Work Sans"}},{"slug":"iv-papel","ad":"IV Papel Cafe Restaurant","tur":"Kafe / restoran","semt":"Avcılar","adres":"Cumhuriyet Cd. No:21, Ambarlı, Avcılar","telefon":"0212 695 56 95","tema":{"ana":"#6B2D5C","vurgu":"#D4A017","zemin":"#FAF4F8","yuzey":"#FFFFFF","yazi":"#2E1A29","soluk":"#6D5668","baslik_font":"Cormorant Garamond","govde_font":"Manrope"}},{"slug":"lobi","ad":"Lobi Cafe","tur":"Kafe","semt":"Avcılar","adres":"Çiğdem Cd. No:53, Avcılar","telefon":"0545 786 20 21","tema":{"ana":"#A35505","vurgu":"#1F6F8B","zemin":"#FDF6EC","yuzey":"#FFFFFF","yazi":"#2C1D0D","soluk":"#6F5A44","baslik_font":"Bricolage Grotesque","govde_font":"Nunito Sans"}},{"slug":"lumiere","ad":"cafe Lumiere","tur":"Kore kafesi","semt":"Avcılar","adres":"Çiğdem Cd. No:52G, Avcılar","telefon":"0212 695 95 15","tema":{"ana":"#C2416B","vurgu":"#7FB7A4","zemin":"#FFF5F7","yuzey":"#FFFFFF","yazi":"#3A1A26","soluk":"#7B5563","baslik_font":"Quicksand","govde_font":"Nunito Sans"}},{"slug":"cafe-zade","ad":"Cafe Zade","tur":"Kafe","semt":"Avcılar","adres":"Marmara Cd. Genç İş Merkezi D:1, Avcılar","telefon":"0212 509 50 56","tema":{"ana":"#5D4037","vurgu":"#26A69A","zemin":"#F7F2EE","yuzey":"#FFFFFF","yazi":"#2B211D","soluk":"#6B5C54","baslik_font":"Libre Baskerville","govde_font":"Raleway"}},{"slug":"venezia","ad":"Venezia Cafe Avcılar","tur":"Kafe","semt":"Avcılar","adres":"Çiğdem Cd. No:85/A, Avcılar","telefon":"0549 334 54 54","tema":{"ana":"#1F6B43","vurgu":"#B3261E","zemin":"#FBF8F1","yuzey":"#FFFFFF","yazi":"#1B2A20","soluk":"#5C6A60","baslik_font":"Playfair Display","govde_font":"Work Sans"}},{"slug":"eurocaf","ad":"EUROCAF","tur":"Kafe","semt":"Avcılar","adres":"Fırın Sk. No:23 D:C, Avcılar","telefon":"0507 723 36 96","tema":{"ana":"#0B3C5D","vurgu":"#F6AE2D","zemin":"#F5F8FA","yuzey":"#FFFFFF","yazi":"#10212D","soluk":"#51626F","baslik_font":"Plus Jakarta Sans","govde_font":"Inter"}},{"slug":"viran","ad":"Viran Cafe \u0026 Restoran","tur":"Kafe / restoran","semt":"Avcılar","adres":"İskele Cd. No:21, Ambarlı, Avcılar","telefon":"0212 590 64 16","tema":{"ana":"#7A3E1D","vurgu":"#E9A23B","zemin":"#FAF3EA","yuzey":"#FFFFFF","yazi":"#2B1A10","soluk":"#6D5646","baslik_font":"Spectral","govde_font":"Rubik"}},{"slug":"parem","ad":"Parem Bakery","tur":"Fırın / kafe","semt":"Avcılar","adres":"Reşit Paşa Cd. No:116, Cihangir, Avcılar","telefon":"0533 303 76 90","tema":{"ana":"#A8512F","vurgu":"#E5B25D","zemin":"#FFF7ED","yuzey":"#FFFFFF","yazi":"#3A2216","soluk":"#7A5C48","baslik_font":"Epilogue","govde_font":"Source Serif 4"}},{"slug":"now-garden","ad":"Now Garden Cafe \u0026 Restaurant","tur":"Kafe / restoran","semt":"Avcılar","adres":"Fatih Sk. No:4C, Avcılar","telefon":"","tema":{"ana":"#2E7D5B","vurgu":"#E76F51","zemin":"#F3F9F4","yuzey":"#FFFFFF","yazi":"#17301F","soluk":"#4F6D58","baslik_font":"Urbanist","govde_font":"Lora"}},{"slug":"gogga","ad":"Gogga Cumhuriyet","tur":"Kafe","semt":"Esenyurt","adres":"1988. Sk. No:2 B No:14, Cumhuriyet, Esenyurt","telefon":"0552 699 02 40","tema":{"ana":"#5B3FA6","vurgu":"#F4B63F","zemin":"#F8F6FC","yuzey":"#FFFFFF","yazi":"#231B38","soluk":"#5F5878","baslik_font":"Syne","govde_font":"Inter"}},{"slug":"phuket-garden","ad":"Phuket Garden Cafe \u0026 Restaurant","tur":"Kafe / restoran","semt":"Esenyurt","adres":"1993. Sk. No:47, Cumhuriyet, Esenyurt","telefon":"0542 120 12 49","tema":{"ana":"#0E7C66","vurgu":"#E9B44C","zemin":"#F3FAF6","yuzey":"#FFFFFF","yazi":"#123329","soluk":"#4A6A5E","baslik_font":"Marcellus","govde_font":"Lato"}},{"slug":"black-diamond","ad":"Black Diamond","tur":"Restoran (öğle yemeği)","semt":"Esenyurt","adres":"Nazım Hikmet Blv. No:66, Esenyurt","telefon":"0535 717 68 23","tema":{"ana":"#C9A84C","vurgu":"#E0C068","zemin":"#0E0E10","yuzey":"#1A1A1E","yazi":"#F5F1E8","soluk":"#B8B2A7","baslik_font":"Cormorant Garamond","govde_font":"Rubik"}},{"slug":"yesil-cafe","ad":"Yeşil Cafe","tur":"Kafe","semt":"Esenyurt","adres":"1980. Sk. No:21/A, Cumhuriyet, Esenyurt","telefon":"0534 611 92 28","tema":{"ana":"#2F6B2F","vurgu":"#E5A93D","zemin":"#F5F9EE","yuzey":"#FFFFFF","yazi":"#1D2E1A","soluk":"#55694F","baslik_font":"Quicksand","govde_font":"Work Sans"}},{"slug":"zala","ad":"Zala Lounge","tur":"Nargile kafe","semt":"Esenyurt","adres":"Necip Fazıl Kısakürek Cd. No:4B, Piri Reis, Esenyurt","telefon":"0535 744 04 04","tema":{"ana":"#D4AF37","vurgu":"#3FB5A5","zemin":"#101820","yuzey":"#1A2733","yazi":"#EDE6D6","soluk":"#A9B7C2","baslik_font":"Josefin Sans","govde_font":"Nunito Sans"}},{"slug":"gua-coffee","ad":"Gua Coffee Cumhuriyet","tur":"Kahveci","semt":"Esenyurt","adres":"1988. Sk. No:2, Cumhuriyet, Esenyurt","telefon":"0545 401 14 31","tema":{"ana":"#3E2F28","vurgu":"#C58B4E","zemin":"#F3EEE8","yuzey":"#FFFFFF","yazi":"#231913","soluk":"#675A50","baslik_font":"Space Grotesk","govde_font":"Inter"}},{"slug":"hoka","ad":"Hoka Cafe Restaurant","tur":"İran restoranı","semt":"Esenyurt","adres":"Beylikdüzü Cd., Esenyurt","telefon":"0506 626 73 97","tema":{"ana":"#1B6B73","vurgu":"#E5A823","zemin":"#FBF6EA","yuzey":"#FFFFFF","yazi":"#17292B","soluk":"#526769","baslik_font":"Alegreya","govde_font":"Alegreya Sans"}},{"slug":"dubai-cafe","ad":"Dubai Cafe Restaurant","tur":"Kafe / restoran","semt":"Esenyurt","adres":"Necip Fazıl Kısakürek Cd. No:76, Esenyurt","telefon":"0553 523 81 14","tema":{"ana":"#7A5A12","vurgu":"#C99A2E","zemin":"#FBF7EE","yuzey":"#FFFFFF","yazi":"#2A2210","soluk":"#6B5C3A","baslik_font":"Playfair Display","govde_font":"Cairo"}},{"slug":"nevada","ad":"Nevada Coffee","tur":"Kahveci","semt":"Esenyurt","adres":"Mardinn Hotel, Nazım Hikmet Blv. No:80A, Esenyurt","telefon":"","tema":{"ana":"#1D3B53","vurgu":"#D08C60","zemin":"#F4F6F8","yuzey":"#FFFFFF","yazi":"#14222E","soluk":"#566574","baslik_font":"Sora","govde_font":"Inter"}},{"slug":"balkon","ad":"Balkon Cafe","tur":"Kafe","semt":"Esenyurt","adres":"Atatürk Blv. No:84, Esenyurt","telefon":"","tema":{"ana":"#BE3A4D","vurgu":"#EDAE49","zemin":"#FFF8F2","yuzey":"#FFFFFF","yazi":"#2E1A1D","soluk":"#7A5258","baslik_font":"Poppins","govde_font":"Rubik"}},{"slug":"berra","ad":"Berra Cafe \u0026 Restaurant","tur":"Kafe / restoran","semt":"Esenyurt","adres":"1985. Sk. No:5, Ihlamur Park içi, Esenyurt","telefon":"0544 760 34 21","tema":{"ana":"#556B2F","vurgu":"#C8742B","zemin":"#F7F8EE","yuzey":"#FFFFFF","yazi":"#232D12","soluk":"#5E6A45","baslik_font":"Fraunces","govde_font":"Manrope"}}];
+
+</script>
+<script>
+/* Masa kartı: ortak çizim kodu (galeri ve baskı sayfası birlikte kullanır).
+   Ölçüler mm. Her yüz "taşma kutusu" olarak çizilir: kesim ölçüsü + her kenarda 3 mm.
+   Renk, yazı tipi ve QR yöntemi dijital menüyle (site-yayin/index.html) aynıdır. */
+(function () {
+'use strict';
+
+var MENU_TEMEL = 'https://ardabilla.github.io/menu/';
+var TASMA = 3;
+
+/* en/boy: tek yüzün kesim ölçüsü. parca: baskıya giden parçanın kesim ölçüsü (çadırda açık şerit). */
+var FORMATLAR = {
+  cadir: {
+    ad: 'Çadır kart', kisa: 'Çadır', en: 148, boy: 105, parcaEn: 148, parcaBoy: 272, arka: true, tekSayfa: true,
+    olcu: 'Yüz 148 × 105 mm (A6 yatay), taban 50 mm',
+    malzeme: '350 gr kuşe, mat selefon, iki pilyaj',
+    cumle: 'Masada kendi durur, iki yandan da okunur.',
+    a4: { yon: 'dik', sutun: 1, satir: 1 }
+  },
+  stand: {
+    ad: 'Pleksi stand kartı', kisa: 'Stand', en: 100, boy: 150, parcaEn: 100, parcaBoy: 150, arka: true,
+    olcu: '100 × 150 mm dik, standart L ya da T stand',
+    malzeme: '300 gr kuşe; selefon gerekmez, pleksi korur',
+    cumle: 'Fiyat ya da adres değişince yalnız içindeki kâğıt değişir.',
+    a4: { yon: 'yatay', sutun: 2, satir: 1 }
+  },
+  sticker: {
+    ad: 'Masa sticker\'ı', kisa: 'Sticker', en: 80, boy: 80, parcaEn: 80, parcaBoy: 80, arka: false, daire: true,
+    olcu: 'Çap 80 mm, daire kesim',
+    malzeme: 'Opak PVC, mat laminasyon; su ve bez geçirmez',
+    cumle: 'Masaya yapışır; devrilmez, kaybolmaz, bezle silinir.',
+    a4: { yon: 'dik', sutun: 2, satir: 3 }
+  },
+  cep: {
+    ad: 'Cep kartı', kisa: 'Cep kartı', en: 85, boy: 55, parcaEn: 85, parcaBoy: 55, arka: true,
+    olcu: '85 × 55 mm, kartvizit boyu',
+    malzeme: '350 gr kuşe, mat selefon',
+    cumle: 'Peçeteliğe, kasaya, paket poşetine girer; arkasında adres ve yorum kodu.',
+    a4: { yon: 'dik', sutun: 2, satir: 4 }
+  }
+};
+
+/* ---------- yardımcı ---------- */
+function h(tag, attrs) {
+  var el = document.createElement(tag), k;
+  attrs = attrs || {};
+  for (k in attrs) {
+    if (k === 'text') el.textContent = attrs[k];
+    else if (k === 'html') el.innerHTML = attrs[k];
+    else if (attrs[k] !== null && attrs[k] !== undefined) el.setAttribute(k, attrs[k]);
+  }
+  for (var i = 2; i < arguments.length; i++) {
+    var c = arguments[i];
+    if (c === null || c === undefined || c === false) continue;
+    el.append(c);
+  }
+  return el;
+}
+function menuUrl(slug) { return MENU_TEMEL + '#' + slug; }
+function menuAdres(slug) { return MENU_TEMEL.replace(/^https:\/\//, '') + '#' + slug; }
+function mapsUrl(i) { return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(i.adres ? i.ad + ', ' + i.adres : i.ad); }
+
+/* ---------- renk (dijital menüdeki hesapla aynı) ---------- */
+function rgb(c) {
+  var m = typeof c === 'string' && c.trim().match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if (!m) return null;
+  var s = m[1];
+  if (s.length === 3) s = s.replace(/./g, '$&$&');
+  return [0, 2, 4].map(function (i) { return parseInt(s.substr(i, 2), 16); });
+}
+function lum(c) {
+  var f = function (v) { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); };
+  return .2126 * f(c[0]) + .7152 * f(c[1]) + .0722 * f(c[2]);
+}
+function oran(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
+function hex(c) { return '#' + c.map(function (v) { return Math.round(v).toString(16).padStart(2, '0'); }).join(''); }
+function enIyi(bg) { return oran([255, 255, 255], bg) >= oran([17, 17, 17], bg) ? [255, 255, 255] : [17, 17, 17]; }
+function karistir(a, b, t) { return a.map(function (v, i) { return v + (b[i] - v) * t; }); }
+function okunur(fg, bgs, min) {
+  var ok = function (c) { return bgs.every(function (b) { return oran(c, b) >= min; }); };
+  if (ok(fg)) return fg;
+  var hedef = enIyi(bgs[0]);
+  for (var t = .1; t <= 1.001; t += .1) {
+    var c = karistir(fg, hedef, t);
+    if (ok(c)) return c;
+  }
+  return hedef;
+}
+function temaHesapla(t) {
+  t = t || {};
+  var v = { ana: '#1f3a5f', vurgu: '#c8963e', zemin: '#faf8f4', yazi: '#1c1b19', soluk: '#6b665e' };
+  var c = {};
+  Object.keys(v).forEach(function (k) { c[k] = rgb(t[k]) || rgb(v[k]); });
+  var anaYazi = enIyi(c.ana);
+  return {
+    ana: hex(c.ana), vurgu: hex(c.vurgu), zemin: hex(c.zemin),
+    yazi: hex(okunur(c.yazi, [c.zemin], 7)),       // baskıda küçük punto: ekrandan yüksek kontrast
+    soluk: hex(okunur(c.soluk, [c.zemin], 4.5)),
+    anaYazi: hex(anaYazi),
+    anaSoluk: hex(karistir(anaYazi, c.ana, .22)),
+    vurguUst: hex(enIyi(c.vurgu)),
+    halka: hex(karistir(c.ana, anaYazi, .55))
+  };
+}
+
+/* ---------- yazı tipi ---------- */
+var SERIF = /(serif|playfair|lora|merriweather|cormorant|baskerville|abril|bodoni|crimson|garamond|fraunces|spectral|cinzel|gelasio|alegreya|marcellus)/i;
+var yuklenen = {};
+function fontAdi(a) { return typeof a === 'string' && /^[\w ]{2,40}$/.test(a.trim()) ? a.trim() : ''; }
+function fontYukle(ad) {
+  if (!ad || yuklenen[ad]) return;
+  yuklenen[ad] = true;
+  var fam = ad.replace(/ +/g, '+');
+  var link = h('link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + fam + ':wght@400;600;700&display=swap' });
+  link.addEventListener('error', function () {
+    link.remove(); // bu ailede 600/700 yoksa yalın istek
+    document.head.append(h('link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + fam + '&display=swap' }));
+  }, { once: true });
+  document.head.append(link);
+}
+function yigin(ad, baslik) {
+  var yedek = baslik ? (SERIF.test(ad) && !/sans/i.test(ad) ? 'Georgia,"Times New Roman",serif' : 'system-ui,"Segoe UI",Roboto,sans-serif')
+                     : 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+  return ad ? '"' + ad + '",' + yedek : yedek;
+}
+/* İşletmenin iki ailesi yüklenince (ya da 3 sn sonra) çözülür. */
+function fontHazir(i) {
+  var t = i.tema || {}, adlar = [fontAdi(t.baslik_font), fontAdi(t.govde_font)].filter(Boolean);
+  adlar.forEach(fontYukle);
+  if (!document.fonts || !document.fonts.load) return Promise.resolve();
+  var bekle = new Promise(function (r) { setTimeout(r, 3000); });
+  var yuk = new Promise(function (r) {
+    // stil dosyası gelmeden load() boş döner; kısa aralıkla yeniden dene
+    var n = 0;
+    (function dene() {
+      Promise.all(adlar.map(function (a) { return document.fonts.load('700 20px "' + a + '"', 'Menü ığüşöç').catch(function () { return []; }); }))
+        .then(function (s) {
+          var tamam = s.every(function (x) { return x && x.length; });
+          if (tamam || ++n > 12) r(); else setTimeout(dene, 200);
+        });
+    })();
+  });
+  return Promise.race([bekle, yuk]);
+}
+
+/* ---------- QR (qrcode-generator 1.4.4; 4 modül sessiz alan çizime dahil) ---------- */
+function qrSvg(url, duzey) {
+  try {
+    if (typeof qrcode !== 'function') return '';
+    var q = qrcode(0, duzey || 'M'); q.addData(url); q.make();
+    var n = q.getModuleCount(), d = '';
+    for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (q.isDark(r, c)) d += 'M' + (c + 4) + ' ' + (r + 4) + 'h1v1h-1z';
+    var w = n + 8;
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' ' + w + '" role="img" aria-label="QR kod" shape-rendering="crispEdges" data-modul="' + n + '"><rect width="' + w + '" height="' + w + '" fill="#fff"/><path d="' + d + '" fill="#000"/></svg>';
+  } catch (e) { return ''; }
+}
+function qrKutu(url, duzey) {
+  var k = h('div', { class: 'qr' }), svg = qrSvg(url, duzey);
+  if (svg) k.innerHTML = svg; else { k.classList.add('bos'); k.textContent = 'QR çizilemedi'; }
+  return k;
+}
+
+/* ---------- parçalar ---------- */
+function harfler(ad) {
+  var atla = /^(cafe|kafe|lounge|bistro|bar|restaurant|restoran|by|the|ve|de|&)$/i;
+  var tum = String(ad || '').split(/\s+/).filter(Boolean);
+  var k = tum.filter(function (w) { return !atla.test(w); });
+  if (!k.length) k = tum;
+  var up = function (s) { return s.toLocaleUpperCase('tr'); };
+  if (k.length >= 2) return up(k[0].charAt(0)) + up(k[1].charAt(0));
+  var w = k[0] || '?';
+  return up(w.charAt(0)) + (w.length > 2 ? w.charAt(1).toLocaleLowerCase('tr') : '');
+}
+function sig(sinif, max, min, metin, tek) {
+  return h('div', { class: sinif + (tek ? ' tek' : ''), 'data-sig': max + ',' + min }, h('span', { text: metin }));
+}
+function ustBolum(i, adMax, adMin, turMax) {
+  var alt = [i.tur, i.semt].filter(Boolean).join(' · ');
+  return [
+    h('div', { class: 'panel' }),
+    h('div', { class: 'mono', 'aria-hidden': 'true', text: harfler(i.ad) }),
+    sig('ad pa', adMax, adMin, i.ad),
+    alt ? sig('tur pa', turMax, 4.5, alt, true) : null
+  ];
+}
+var IMZA = 'Post Atölyesi';
+var CAGRI = 'Menü için okutun';
+var YORUM = 'Memnun kaldıysanız Google\'da yorum bırakabilirsiniz.';
+function bilgi(etiket, deger, ltr) {
+  return h('div', { class: 'b' }, h('span', { class: 'bl', text: etiket }), h('span', ltr ? { class: 'bd', dir: 'ltr', text: deger } : { class: 'bd', text: deger }));
+}
+function ekBilgi(i, s, adresli) {
+  var k = h('div', { class: 'bilgi' });
+  if (s.wifiAd) k.append(bilgi('Wi-Fi', s.wifiAd, true));
+  if (s.wifiAd && s.wifiSifre) k.append(bilgi('Şifre', s.wifiSifre, true));
+  if (i.telefon) k.append(bilgi('Telefon', i.telefon, true));
+  if (adresli && i.adres) k.append(bilgi('Adres', i.adres));
+  return k;
+}
+
+/* ---------- yüzler ---------- */
+function yuz(fid, taraf, i, s) {
+  s = s || {};
+  var F = FORMATLAR[fid], t = temaHesapla(i.tema);
+  var el = h('div', { class: 'yz f-' + fid + ' ' + (taraf === 'arka' ? 'arka' : 'on') });
+  var bf = fontAdi(i.tema && i.tema.baslik_font), gf = fontAdi(i.tema && i.tema.govde_font);
+  var v = { ana: t.ana, vurgu: t.vurgu, zemin: t.zemin, yazi: t.yazi, soluk: t.soluk, 'ana-yazi': t.anaYazi, 'ana-soluk': t.anaSoluk, 'vurgu-ust': t.vurguUst, halka: t.halka, fb: yigin(bf, true), fg: yigin(gf, false) };
+  Object.keys(v).forEach(function (k) { el.style.setProperty('--' + k, v[k]); });
+  var on = taraf !== 'arka';
+  var menuQr = function () { return qrKutu(menuUrl(i.slug), 'M'); };
+  var yorumQr = function () { return qrKutu(mapsUrl(i), 'L'); };
+  var adres = function (max) { return sig('adres', max, 3.6, menuAdres(i.slug), true); };
+  var imza = h('div', { class: 'imza', text: IMZA });
+  var ekle = function (a) { a.forEach(function (x) { if (x) el.append(x); }); };
+
+  if (fid === 'stand') {
+    ekle(ustBolum(i, 27, 11, 8.5));
+    if (on) ekle([
+      sig('cagri', 20, 12, CAGRI, true), menuQr(),
+      h('div', { class: 'ipucu', text: 'Telefonunuzun kamerasını koda tutun; menü tarayıcıda açılır.' }),
+      adres(6.8),
+      h('div', { class: 'guven', text: 'Bu kod yalnızca menüyü açar · Açılmazsa basılı menü isteyin' }), imza
+    ]);
+    else ekle([
+      h('div', { class: 'yorum', text: YORUM }), yorumQr(),
+      h('div', { class: 'ipucu', text: 'Kodu okutun; Google Haritalar\'da işletme sayfası açılır.' }),
+      ekBilgi(i, s, true), imza
+    ]);
+  } else if (fid === 'cadir') {
+    ekle(ustBolum(i, 30, 11, 7.5));
+    if (on) ekle([
+      sig('cagri', 16, 10, CAGRI, true), menuQr(), adres(6),
+      h('div', { class: 'guven', html: 'Bu kod yalnızca menüyü açar<br>Açılmazsa basılı menü isteyin' }), imza
+    ]);
+    else ekle([h('div', { class: 'yorum', text: YORUM }), yorumQr(), ekBilgi(i, s, false), imza]);
+  } else if (fid === 'sticker') {
+    ekle([
+      sig('ad pa', 14, 6.5, i.ad), menuQr(), sig('cagri pa', 9.5, 7, CAGRI, true),
+      h('div', { class: 'guven pa', text: 'Bu kod yalnızca menüyü açar' }), adres(5), imza
+    ]);
+    el.querySelector('.adres').classList.add('pa');
+  } else if (fid === 'cep') {
+    if (on) {
+      ekle(ustBolum(i, 14, 6.5, 5.2));
+      var a = h('div', { class: 'adres iki' });
+      a.append(MENU_TEMEL.replace(/^https:\/\//, ''), h('br'), '#' + i.slug);
+      ekle([menuQr(), sig('cagri', 8.5, 6, CAGRI, true), a, h('div', { class: 'guven', text: 'Bu kod yalnızca menüyü açar' })]);
+    } else {
+      ekle([
+        h('div', { class: 'panel' }), sig('ad pa', 8, 5, i.ad, true), imza,
+        yorumQr(), h('div', { class: 'ipucu', text: 'Kodu okutun; Google Haritalar açılır.' }),
+        h('div', { class: 'yorum', text: YORUM }), ekBilgi(i, s, true)
+      ]);
+    }
+  }
+  el.dataset.en = F.en; el.dataset.boy = F.boy;
+  return el;
+}
+
+/* Baskıya giden parça. Çadırda açık şerit: yapıştırma payı 12 + arka 105 (baş aşağı) + ön 105 + taban 50 = 272 mm. */
+function parca(fid, taraf, i, s) {
+  var F = FORMATLAR[fid];
+  if (fid !== 'cadir') return { el: yuz(fid, taraf, i, s), en: F.parcaEn, boy: F.parcaBoy, katlar: [], daire: !!F.daire };
+  var t = temaHesapla(i.tema);
+  var serit = h('div', { class: 'serit' });
+  serit.style.setProperty('--zemin', t.zemin); serit.style.setProperty('--soluk', t.soluk);
+  var arka = h('div', { class: 'kesit k-arka' }, yuz('cadir', 'arka', i, s));
+  var on = h('div', { class: 'kesit k-on' }, yuz('cadir', 'on', i, s));
+  serit.append(
+    h('div', { class: 'dil', text: 'Yapıştırma payı: tabanın altına' }), arka, on,
+    h('div', { class: 'taban' }, h('span', { text: 'Taban · çizgilerden katlayın, payı buraya yapıştırın' }))
+  );
+  return { el: serit, en: F.parcaEn, boy: F.parcaBoy, katlar: [12, 117, 222], daire: false };
+}
+
+/* ---------- metni kutuya sığdır ---------- */
+function sigdir(kok) {
+  var liste = (kok || document).querySelectorAll('[data-sig]');
+  for (var n = 0; n < liste.length; n++) {
+    var el = liste[n], sp = el.firstElementChild, p = el.getAttribute('data-sig').split(',');
+    var max = parseFloat(p[0]), min = parseFloat(p[1]), tek = el.classList.contains('tek');
+    if (!sp || !el.clientWidth) continue;
+    var b = max, tasar;
+    do {
+      el.style.fontSize = b + 'pt';
+      tasar = tek ? sp.offsetWidth > el.clientWidth + .5
+                  : (sp.offsetHeight > el.clientHeight + .5 || sp.scrollWidth > sp.clientWidth + .5);
+      b -= .5;
+    } while (tasar && b >= min);
+  }
+}
+
+window.MasaKart = {
+  FORMATLAR: FORMATLAR, TASMA: TASMA, h: h, yuz: yuz, parca: parca, sigdir: sigdir, fontHazir: fontHazir,
+  temaHesapla: temaHesapla, menuUrl: menuUrl, mapsUrl: mapsUrl
+};
+})();
+
+</script>
+</head>
+<body>
+<header class="bas">
+  <p class="imz">Post Atölyesi</p>
+  <h1>Masa kartları</h1>
+  <p class="alt">Menü kodunun masada duracağı dört basılı ürün. İşletmeyi ve ürünü seçin; kart o işletmenin rengi ve adıyla çizilir.</p>
+</header>
+<main>
+  <section class="sahne-kol" aria-label="Masada görünüm">
+    <div class="sahne" id="sahne" role="img" aria-label="Seçilen ürünün masa üstünde görünümü"><div class="dunya" id="dunya"></div></div>
+    <p class="sahne-not" id="sahneNot"></p>
+  </section>
+  <section class="panel-kol">
+    <label class="alan-ad" for="isl">İşletme</label>
+    <select id="isl"></select>
+    <div class="sekme" id="sekme" role="group" aria-label="Ürün"></div>
+    <div class="kunye">
+      <h2 id="fAd"></h2>
+      <p class="cumle" id="fCumle"></p>
+      <dl>
+        <div><dt>Ölçü</dt><dd id="fOlcu"></dd></div>
+        <div><dt>Malzeme</dt><dd id="fMalzeme"></dd></div>
+        <div><dt>Menü adresi</dt><dd id="fAdres" style="overflow-wrap:anywhere"></dd></div>
+      </dl>
+    </div>
+    <h2 class="bolum">Yüzler</h2>
+    <div class="duzler" id="duzler"></div>
+    <details id="wifiKutu">
+      <summary>Arka yüze Wi-Fi satırı ekle</summary>
+      <div class="wifi">
+        <div><label class="alan-ad" for="wa">Ağ adı</label><input type="text" id="wa" maxlength="32" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+        <div><label class="alan-ad" for="ws">Şifre</label><input type="text" id="ws" maxlength="63" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+        <p>Yalnızca bu ekranda ve baskı sayfasında kullanılır; boş bırakılırsa satır basılmaz.</p>
+      </div>
+    </details>
+    <div class="baski">
+      <a class="btn" id="bTek" target="_blank" rel="noopener">Baskı sayfasını aç</a>
+      <a class="lnk" id="bA4" target="_blank" rel="noopener"></a>
+    </div>
+    <p class="baski-not">Baskı sayfası 3 mm taşma payı ve kesim işaretleriyle açılır. Yazdırırken ölçek %100, kenar boşluğu yok.</p>
+  </section>
+</main>
+<script>
+(function () {
+'use strict';
+var M = window.MasaKart, h = M.h, F = M.FORMATLAR, PXMM = 96 / 25.4;
+var kok = document.documentElement, hatalar = 0;
+window.addEventListener('error', function () { hatalar++; kok.dataset.hata = hatalar; });
+var liste = window.MASA_VERI || [];
+var el = function (id) { return document.getElementById(id); };
+var sahne = el('sahne'), dunya = el('dunya'), duzler = el('duzler'), secim = el('isl');
+var SIRA = ['cadir', 'stand', 'sticker', 'cep'];
+/* genis: sahne eninde görünen mm; rx/ry: bakış açısı; ust: masa temas noktasının sahnedeki yeri */
+var BAKIS = {
+  cadir:   { genis: 228, sol: 55, rx: -17, ry: -31, ust: 74, not: 'Katlanmış hali: yüz 148 × 105 mm, yükseklik yaklaşık 10 cm.' },
+  stand:   { genis: 250, rx: -11, ry: -28, ust: 84, not: 'Pleksi L stand içinde: kart 100 × 150 mm.' },
+  sticker: { genis: 150, rx: -52, ry: -12, ust: 52, not: 'Masaya yapışık: çap 80 mm.' },
+  cep:     { genis: 210, rx: -25, ry: -29, ust: 60, not: 'Kartlıkta ön yüz, masada arka yüz: 85 × 55 mm.' }
+};
+var d = { slug: '', f: 'cadir' };
+
+function oku() {
+  var p = decodeURIComponent(location.hash.replace(/^#/, '')).split('/');
+  if (liste.some(function (x) { return x.slug === p[0]; })) d.slug = p[0];
+  if (F[p[1]]) d.f = p[1];
+  if (!d.slug && liste[0]) d.slug = liste[0].slug;
+}
+function isletme() { return liste.filter(function (x) { return x.slug === d.slug; })[0]; }
+function sec() { return { wifiAd: el('wa').value.trim(), wifiSifre: el('ws').value.trim() }; }
+
+function kirp(yz, en, boy, daire) {
+  var k = h('div', { class: 'kirp' + (daire ? ' daire' : '') });
+  k.style.width = en + 'mm'; k.style.height = boy + 'mm';
+  yz.style.position = 'absolute'; yz.style.left = '-3mm'; yz.style.top = '-3mm';
+  k.append(yz);
+  return k;
+}
+function koy(e, x, y, en, boy, tr, origin) {
+  e.style.left = x + 'mm'; e.style.top = y + 'mm';
+  if (en) { e.style.width = en + 'mm'; e.style.height = boy + 'mm'; }
+  e.style.transform = tr; if (origin) e.style.transformOrigin = origin;
+  return e;
+}
+function kutu(sinif) { return h('div', { class: sinif }); }
+function golge(en, boy, x, z) { return koy(kutu('golge'), -en / 2, -boy / 2, en, boy, 'translate3d(' + x + 'mm,-.3mm,' + z + 'mm) rotateX(90deg)'); }
+
+/* Masada duruş: her nesne gerçek mm ölçüsünde, gerçek kart yüzüyle kurulur. */
+function sahneKur(i) {
+  var s = sec(), f = d.f, p = [kutu('masa')];
+  if (f === 'cadir') {
+    // ikizkenar üçgen: yüz 105, taban 50 → eğim asin(25/105) = 13,8°
+    p.push(golge(200, 120, 8, -6));
+    p.push(koy(kutu('kagit'), -74, -25, 148, 50, 'translateY(-.4mm) rotateX(90deg)'));
+    p.push(koy(kutu('kagit ic'), -74, -105, 148, 105, 'translateZ(-25mm) rotateX(-13.8deg)', '50% 100%'));
+    p.push(koy(kirp(M.yuz('cadir', 'on', i, s), 148, 105), -74, -105, 0, 0, 'translateZ(25mm) rotateX(13.8deg)', '50% 100%'));
+  } else if (f === 'stand') {
+    p.push(golge(160, 100, 6, -18));
+    p.push(koy(kutu('pleksi'), -52, -26, 104, 52, 'translate3d(0,-.5mm,-16mm) rotateX(90deg)'));
+    p.push(koy(kutu('pleksi'), -52, -154, 104, 154, 'translateZ(-1.2mm) rotateX(12deg)', '50% 100%'));
+    p.push(koy(kirp(M.yuz('stand', 'on', i, s), 100, 150), -50, -151.5, 0, 0, 'rotateX(12deg)', '50% 100%'));
+    p.push(koy(kutu('pleksi on'), -52, -154, 104, 154, 'translateZ(1.2mm) rotateX(12deg)', '50% 100%'));
+  } else if (f === 'sticker') {
+    var st = kirp(M.yuz('sticker', 'on', i, s), 80, 80, true); st.classList.add('yatan');
+    p.push(koy(st, -40, -40, 0, 0, 'translateY(-.3mm) rotateX(90deg) rotateZ(-9deg)'));
+  } else {
+    p.push(golge(120, 60, 4, 0));
+    var ust = kutu('blok-ust'); ust.append(h('i'));
+    p.push(koy(kutu('blok-yan'), -11, -12, 22, 12, 'translateX(-38mm) rotateY(90deg)'));
+    p.push(koy(kutu('blok-yan'), -11, -12, 22, 12, 'translateX(38mm) rotateY(90deg)'));
+    p.push(koy(ust, -38, -11, 76, 22, 'translateY(-12mm) rotateX(90deg)'));
+    p.push(koy(kutu('blok-on'), -38, -12, 76, 12, 'translateZ(11mm)'));
+    p.push(koy(kirp(M.yuz('cep', 'on', i, s), 85, 55), -42.5, -67, 0, 0, 'rotateX(7deg)', '50% 100%'));
+    var yt = kirp(M.yuz('cep', 'arka', i, s), 85, 55); yt.classList.add('yatan');
+    p.push(koy(yt, -42.5, -27.5, 0, 0, 'translate3d(34mm,-.3mm,64mm) rotateX(90deg) rotateZ(-15deg)'));
+  }
+  dunya.replaceChildren.apply(dunya, p);
+  el('sahneNot').textContent = BAKIS[f].not;
+  sahne.setAttribute('aria-label', i.ad + ': ' + F[f].ad + ', masa üstünde görünüm');
+  olcekle();
+}
+function olcekle() {
+  var b = BAKIS[d.f], k = sahne.clientWidth / (b.genis * PXMM);
+  if (sahne.clientHeight < sahne.clientWidth) k *= Math.max(.8, sahne.clientHeight / sahne.clientWidth * 1.08);
+  sahne.style.perspective = Math.round(1100 * PXMM * k) + 'px';
+  sahne.style.perspectiveOrigin = '50% 28%';
+  dunya.style.top = b.ust + '%'; dunya.style.left = (b.sol || 50) + '%';
+  dunya.style.transform = 'scale3d(' + k + ',' + k + ',' + k + ') rotateX(' + b.rx + 'deg) rotateY(' + b.ry + 'deg)';
+  var kutular = duzler.querySelectorAll('.duz-ic');
+  for (var n = 0; n < kutular.length; n++) {
+    var ic = kutular[n], en = +ic.dataset.en, boy = +ic.dataset.boy;
+    var s = Math.min(1, ic.parentNode.clientWidth / (en * PXMM));
+    ic.style.width = (en * PXMM * s) + 'px'; ic.style.height = (boy * PXMM * s) + 'px';
+    ic.firstChild.style.transform = 'scale(' + s + ')';
+  }
+}
+function duzKur(i) {
+  var f = d.f, Fm = F[f], s = sec(), taraflar = Fm.arka ? ['on', 'arka'] : ['on'];
+  duzler.classList.toggle('cift', taraflar.length > 1 && Fm.en <= 100);
+  duzler.replaceChildren.apply(duzler, taraflar.map(function (t) {
+    var ic = h('div', { class: 'duz-ic' + (Fm.daire ? ' daire' : '') }, kirp(M.yuz(f, t, i, s), Fm.en, Fm.boy, Fm.daire));
+    ic.dataset.en = Fm.en; ic.dataset.boy = Fm.boy;
+    return h('figure', { class: 'duz' }, h('figcaption', { text: taraflar.length > 1 ? (t === 'on' ? 'Ön yüz' : 'Arka yüz') : 'Baskı yüzü' }), ic);
+  }));
+}
+function baglantilar(i) {
+  var s = sec(), Fm = F[d.f];
+  var q = 'i=' + encodeURIComponent(i.slug) + '&f=' + d.f + (s.wifiAd ? '&wa=' + encodeURIComponent(s.wifiAd) : '') + (s.wifiAd && s.wifiSifre ? '&ws=' + encodeURIComponent(s.wifiSifre) : '');
+  el('bTek').href = 'baski.html?' + q + '&d=tek';
+  el('bA4').href = 'baski.html?' + q + '&d=a4';
+  el('bA4').textContent = 'A4\'e dizili aç (' + (Fm.a4.sutun * Fm.a4.satir) + ' adet)';
+}
+var sira = 0;
+function ciz() {
+  var i = isletme(); if (!i) return;
+  var Fm = F[d.f], benim = ++sira;
+  secim.value = d.slug;
+  Array.prototype.forEach.call(el('sekme').children, function (b) { b.setAttribute('aria-pressed', b.dataset.f === d.f ? 'true' : 'false'); });
+  el('fAd').textContent = Fm.ad; el('fCumle').textContent = Fm.cumle;
+  el('fOlcu').textContent = Fm.olcu; el('fMalzeme').textContent = Fm.malzeme;
+  el('fAdres').textContent = M.menuUrl(i.slug).replace(/^https:\/\//, '');
+  el('wifiKutu').hidden = !Fm.arka;
+  duzKur(i); sahneKur(i); baglantilar(i);
+  M.sigdir(document);
+  var son = function () {
+    if (benim !== sira) return;
+    M.sigdir(document);
+    kok.dataset.qr = document.querySelectorAll('.qr svg path').length;
+    kok.dataset.secili = d.slug + '/' + d.f;
+    kok.dataset.durum = 'tamam';
+  };
+  M.fontHazir(i).then(son, son);
+  var yeni = '#' + d.slug + '/' + d.f;
+  if (location.hash !== yeni) history.replaceState(null, '', yeni);
+}
+
+if (!liste.length) { el('sahneNot').textContent = 'İşletme listesi yüklenemedi (veri.js).'; return; }
+liste.forEach(function (x) { secim.append(h('option', { value: x.slug, text: x.ad + (x.semt ? ' · ' + x.semt : '') })); });
+SIRA.forEach(function (f) {
+  var b = h('button', { type: 'button', 'data-f': f, text: F[f].kisa });
+  b.addEventListener('click', function () { d.f = f; ciz(); });
+  el('sekme').append(b);
+});
+secim.addEventListener('change', function () { d.slug = secim.value; ciz(); });
+['wa', 'ws'].forEach(function (id) { el(id).addEventListener('input', ciz); });
+window.addEventListener('hashchange', function () { oku(); ciz(); });
+if (window.ResizeObserver) new ResizeObserver(olcekle).observe(sahne); else window.addEventListener('resize', olcekle);
+oku(); ciz();
+
+/* Güncel menü dosyası yanındaysa onu kullan (yoksa veri.js yeter). */
+fetch('menuler.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+  var yeni = j && j.isletmeler; if (!yeni || !yeni.length) return;
+  var ozet = function (a) { return JSON.stringify(a.map(function (x) { return [x.slug, x.ad, x.tur, x.semt, x.adres, x.telefon, x.tema]; })); };
+  if (ozet(yeni) === ozet(liste)) return;
+  liste = yeni;
+  secim.replaceChildren.apply(secim, liste.map(function (x) { return h('option', { value: x.slug, text: x.ad + (x.semt ? ' · ' + x.semt : '') }); }));
+  oku(); ciz();
+}).catch(function () {});
+})();
+</script>
+</body>
+</html>
