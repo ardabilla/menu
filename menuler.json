@@ -104,7 +104,8 @@
       {
        "ad": "Lavaş Dürüm Mangal",
        "aciklama": "Közde et, domates, biber",
-       "fiyat": 360
+       "fiyat": 360,
+       "etiket": "Popüler"
       },
       {
        "ad": "Pideli Köfte",
@@ -119,7 +120,8 @@
       {
        "ad": "Sütlaç",
        "aciklama": "Fırınlanmış, tarçınlı",
-       "fiyat": 160
+       "fiyat": 160,
+       "etiket": "Popüler"
       },
       {
        "ad": "Künefe",
@@ -406,7 +408,8 @@
       {
        "ad": "Flat White",
        "aciklama": "Çift shot, ince süt",
-       "fiyat": 150
+       "fiyat": 150,
+       "etiket": "Yeni"
       },
       {
        "ad": "Latte",
@@ -431,7 +434,8 @@
       {
        "ad": "Ice Americano",
        "aciklama": "Buzlu",
-       "fiyat": 140
+       "fiyat": 140,
+       "etiket": "Popüler"
       },
       {
        "ad": "Frappe",
@@ -591,7 +595,8 @@
       {
        "ad": "San Sebastian",
        "aciklama": "Akışkan merkez",
-       "fiyat": 300
+       "fiyat": 300,
+       "etiket": "Yeni"
       }
      ]
     },
@@ -847,7 +852,8 @@
       {
        "ad": "Köfte Dürüm",
        "aciklama": "Lavaş, soğan, sumak",
-       "fiyat": 350
+       "fiyat": 350,
+       "etiket": "Popüler"
       },
       {
        "ad": "Köfteli Pide",
@@ -1328,7 +1334,8 @@
       {
        "ad": "Sıcak Sandviç (Kokoreç)",
        "aciklama": "Yarım ekmek",
-       "fiyat": 300
+       "fiyat": 300,
+       "etiket": "Yeni"
       },
       {
        "ad": "Menemen",
@@ -1451,7 +1458,8 @@
       {
        "ad": "Tavuk Döner Porsiyon",
        "aciklama": "Pilav, salata",
-       "fiyat": 390
+       "fiyat": 390,
+       "etiket": "Popüler"
       },
       {
        "ad": "Et Döner Porsiyon",
@@ -1781,7 +1789,8 @@
       {
        "ad": "Latte",
        "aciklama": "Süt köpüklü",
-       "fiyat": 140
+       "fiyat": 140,
+       "etiket": "Popüler"
       },
       {
        "ad": "Cappuccino",
@@ -1806,7 +1815,8 @@
       {
        "ad": "Buzlu Çay (Şeftali)",
        "aciklama": "Ev yapımı",
-       "fiyat": 90
+       "fiyat": 90,
+       "etiket": "Popüler"
       },
       {
        "ad": "Limonata",
@@ -1877,7 +1887,8 @@
       {
        "ad": "Taş Fırın Ekmek",
        "aciklama": "Günlük",
-       "fiyat": 25
+       "fiyat": 25,
+       "etiket": "Popüler"
       },
       {
        "ad": "Simit",
@@ -1938,7 +1949,8 @@
       {
        "ad": "Lahmacun",
        "aciklama": "İnce hamur, limon, maydanoz",
-       "fiyat": 130
+       "fiyat": 130,
+       "etiket": "Popüler"
       },
       {
        "ad": "Kıymalı Pide",
@@ -2122,7 +2134,8 @@
       {
        "ad": "Latte",
        "aciklama": "Süt köpüklü",
-       "fiyat": 150
+       "fiyat": 150,
+       "etiket": "Popüler"
       },
       {
        "ad": "Cappuccino",
@@ -2287,7 +2300,8 @@
       {
        "ad": "Ev Yapımı Elmalı Turta",
        "aciklama": "Tarçın, dondurma",
-       "fiyat": 220
+       "fiyat": 220,
+       "etiket": "Popüler"
       },
       {
        "ad": "Kabak Tatlısı",
@@ -2459,7 +2473,8 @@
       {
        "ad": "Latte",
        "aciklama": "Süt köpüklü",
-       "fiyat": 150
+       "fiyat": 150,
+       "etiket": "Popüler"
       },
       {
        "ad": "Americano",
@@ -2614,7 +2629,8 @@
       {
        "ad": "Künefe",
        "aciklama": "Sıcak",
-       "fiyat": 240
+       "fiyat": 240,
+       "etiket": "Popüler"
       },
       {
        "ad": "Sufle",
@@ -2634,7 +2650,8 @@
       {
        "ad": "Demlik Çay",
        "aciklama": "Tek kişilik",
-       "fiyat": 100
+       "fiyat": 100,
+       "etiket": "Popüler"
       },
       {
        "ad": "Türk Kahvesi",
@@ -2690,7 +2707,8 @@
       {
        "ad": "Lobi Kahvaltı Tabağı",
        "aciklama": "Peynir, zeytin, domates, yumurta, çay",
-       "fiyat": 390
+       "fiyat": 390,
+       "etiket": "Popüler"
       },
       {
        "ad": "Sucuklu Menemen",
@@ -2741,7 +2759,8 @@
       {
        "ad": "Hamburger",
        "aciklama": "Dana köfte",
-       "fiyat": 330
+       "fiyat": 330,
+       "etiket": "Popüler"
       },
       {
        "ad": "Spagetti Bolonez",
@@ -2806,7 +2825,8 @@
       {
        "ad": "Frozen Çilek",
        "aciklama": "Buzlu meyve",
-       "fiyat": 190
+       "fiyat": 190,
+       "etiket": "Yeni"
       }
      ]
     },
@@ -3030,7 +3050,8 @@
       {
        "ad": "Zade Kahvaltı Tabağı",
        "aciklama": "Peynir, zeytin, bal, reçel, yumurta",
-       "fiyat": 400
+       "fiyat": 400,
+       "etiket": "Popüler"
       },
       {
        "ad": "Peynirli Omlet",
@@ -3055,7 +3076,8 @@
       {
        "ad": "Tavuk Penne",
        "aciklama": "Krema ve mantar",
-       "fiyat": 310
+       "fiyat": 310,
+       "etiket": "Popüler"
       },
       {
        "ad": "Köfteli Sandviç",
@@ -3300,7 +3322,8 @@
       {
        "ad": "Macchiato",
        "aciklama": "Süt lekeli",
-       "fiyat": 110
+       "fiyat": 110,
+       "etiket": "Popüler"
       },
       {
        "ad": "Cappuccino",
@@ -3570,7 +3593,8 @@
       {
        "ad": "Mercimek Çorbası",
        "aciklama": "Limon ile",
-       "fiyat": 150
+       "fiyat": 150,
+       "etiket": "Popüler"
       },
       {
        "ad": "Tavuk Çökertme",
@@ -3605,7 +3629,8 @@
       {
        "ad": "Gece Tostu",
        "aciklama": "Sucuk, kaşar, kavurma",
-       "fiyat": 280
+       "fiyat": 280,
+       "etiket": "Popüler"
       },
       {
        "ad": "Tavuk Wrap",
@@ -3908,7 +3933,8 @@
       {
        "ad": "Köri Soslu Tavuk",
        "aciklama": "Pilav",
-       "fiyat": 360
+       "fiyat": 360,
+       "etiket": "Popüler"
       },
       {
        "ad": "Mantı",
@@ -4107,7 +4133,8 @@
       {
        "ad": "Latte",
        "aciklama": "Süt köpüklü",
-       "fiyat": 130
+       "fiyat": 130,
+       "etiket": "Popüler"
       },
       {
        "ad": "Cappuccino",
@@ -4504,7 +4531,8 @@
       {
        "ad": "Sütlaç",
        "aciklama": "Fırın",
-       "fiyat": 130
+       "fiyat": 130,
+       "etiket": "Popüler"
       },
       {
        "ad": "Baklava (3 dilim)",
@@ -4639,7 +4667,8 @@
       {
        "ad": "Çilekli Smoothie",
        "aciklama": "Taze",
-       "fiyat": 150
+       "fiyat": 150,
+       "etiket": "Yeni"
       },
       {
        "ad": "Ice Latte",
@@ -5557,7 +5586,8 @@
        "ad": "V60",
        "ad2": "V60",
        "aciklama": "Elle demleme",
-       "fiyat": 150
+       "fiyat": 150,
+       "etiket": "Popüler"
       },
       {
        "ad": "Türk Kahvesi",
@@ -5736,7 +5766,8 @@
       {
        "ad": "Tavuk Sote",
        "aciklama": "Pilav",
-       "fiyat": 290
+       "fiyat": 290,
+       "etiket": "Popüler"
       },
       {
        "ad": "Fırın Makarna",
@@ -5761,7 +5792,8 @@
       {
        "ad": "Latte",
        "aciklama": "Süt köpüklü",
-       "fiyat": 130
+       "fiyat": 130,
+       "etiket": "Popüler"
       },
       {
        "ad": "Cappuccino",
@@ -5878,7 +5910,8 @@
       {
        "ad": "Izgara Köfte",
        "aciklama": "Pilav, közlenmiş biber",
-       "fiyat": 380
+       "fiyat": 380,
+       "etiket": "Popüler"
       },
       {
        "ad": "Tavuk Şiş",
@@ -5935,7 +5968,8 @@
       {
        "ad": "Künefe",
        "aciklama": "Sıcak",
-       "fiyat": 220
+       "fiyat": 220,
+       "etiket": "Popüler"
       },
       {
        "ad": "Sütlaç",

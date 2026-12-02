@@ -1,6 +1,7 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Örnek QR Menüler</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta charset="utf-8">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
 :root{
   --bg:#f5f4f0;--yuz:#ffffff;--yaz:#1d1c1a;--sol:#5f5b54;--cizgi:#dedbd3;
@@ -109,7 +110,11 @@ button{font:inherit}
 .slogan{margin:10px 0 0;font-size:1rem;max-width:32ch}
 .tip-kart .slogan{margin-left:auto;margin-right:auto}
 .cipler{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--zemin);border-bottom:1px solid var(--cizgi)}
-.cip-kap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cip-sira{display:flex;align-items:center;gap:8px}
+.cip-ara{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-inline-start:-8px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--yazi);cursor:pointer;transition:background .15s ease-out}
+.cip-ara svg{width:20px;height:20px}
+.cip-ara[aria-expanded="true"]{background:color-mix(in srgb,var(--yazi) 10%,transparent)}
+.cip-kap{flex:1;min-width:0;display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;margin-inline-end:calc(-1 * var(--pr));padding-inline-end:var(--pr);scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .cip-kap::-webkit-scrollbar{display:none}
 .cip{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--cizgi);background:transparent;color:var(--yazi);font-family:var(--fg);font-weight:600;font-size:.875rem;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
 .cip[aria-current="true"]{background:var(--ana);color:var(--ana-yazi);border-color:var(--ana)}
@@ -129,6 +134,7 @@ button{font:inherit}
 .uk .u-ad{font-size:.9375rem}
 .uk .u-ac{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .uk .etiket{margin-top:auto;align-self:flex-start}
+.uk,.urun.l{cursor:pointer}
 .uk-g{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
 .urun:active{transform:scale(.98)}
 .lst{display:block}
@@ -157,22 +163,29 @@ button{font:inherit}
 .u-ad{margin:0;font-size:1rem;font-weight:700;line-height:1.3;color:var(--yazi)}
 .u-ac{margin:3px 0 0;font-size:.8125rem;line-height:1.45;color:var(--soluk)}
 .u-fy{flex:none;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--yazi);text-align:end}
-.alj{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
-.alj span{display:inline-flex;align-items:center;gap:3px;font-size:.6875rem;line-height:1.3;padding:1px 7px;border-radius:999px;border:1px solid var(--cizgi);color:var(--soluk);background:var(--yuzey)}
-.alj b{font-weight:700;color:var(--yazi)}
-.kmp{margin:14px 0 0;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--vurgu);color:var(--vurgu-ust)}
-.kmp strong{display:block;font-size:.95rem;line-height:1.3}
-.kmp small{display:block;font-size:.75rem;opacity:.85;margin-top:2px}
-.kmp .kmp-et{flex:none;font-size:.6875rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:8px;background:color-mix(in srgb,var(--vurgu-ust) 18%,transparent)}
-.alj-bilgi{margin-top:24px}
+.alj{margin:4px 0 0;font-size:.75rem;line-height:1.4;color:var(--soluk);overflow-wrap:anywhere}
+.kmp{margin:16px 0 0;padding:8px 12px;border-radius:8px;border:1px solid color-mix(in srgb,var(--vurgu) 45%,transparent);background:color-mix(in srgb,var(--vurgu) 8%,var(--yuzey));color:var(--yazi)}
+.kmp strong{display:block;font-size:.9375rem;font-weight:600;line-height:1.3}
+.kmp small{display:block;font-size:.75rem;color:var(--soluk);margin-top:2px}
+.kmp .kmp-et{display:block;font-size:.75rem;font-weight:600;color:var(--vurgu-yazi)}
+.alj-bilgi{margin-top:32px;scroll-margin-top:calc(var(--chip-h,56px) + env(safe-area-inset-top,0px))}
 .alj-bilgi h2{font-size:1rem;margin:0 0 4px}
-.alj-bilgi p{margin:0 0 10px;font-size:.8125rem;color:var(--soluk)}
-.alj-bilgi ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 12px;font-size:.8125rem}
-.alj-bilgi li b{display:inline-block;min-width:26px;text-align:center;font-size:.6875rem;padding:1px 5px;border-radius:999px;border:1px solid var(--cizgi);margin-right:6px}
+.alj-bilgi p{margin:0 0 8px;font-size:.8125rem;color:var(--soluk)}
+.alj-bilgi ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 12px}
+.alj-sec{display:block;width:100%;min-height:40px;padding:0;border:0;background:none;color:var(--soluk);font:400 .875rem/1.3 var(--fg);text-align:start;cursor:pointer}
+.alj-sec[aria-pressed="true"]{color:var(--yazi);font-weight:600;text-decoration:line-through}
+.suz-durum{margin:0;padding-bottom:8px;font-size:.8125rem;color:var(--soluk)}
+.lnk{display:inline;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.suz-durum .lnk,.ara-k .lnk{display:inline-block;padding:8px 0;color:var(--yazi)}
 .alt{margin-top:32px;background:var(--yuzey);border-top:1px solid var(--cizgi);padding-top:22px;padding-bottom:26px;font-size:.875rem}
 .alt dl{margin:0;display:grid;gap:12px}
 .alt dt{font-size:.75rem;color:var(--soluk);font-weight:600}
 .alt dd{margin:2px 0 0;user-select:text;-webkit-user-select:text;color:var(--yazi)}
+.alt code{font-family:ui-monospace,Consolas,monospace}
+.alt .lnk{display:inline-block;padding:8px 0;margin-inline-start:8px}
+.alt-bag{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:0 20px}
+.alt-bag a{display:inline-flex;align-items:center;min-height:44px;color:var(--yazi);text-decoration:underline;text-underline-offset:3px}
+.orn,.durum{font-size:.75rem;color:var(--soluk);margin-inline-start:8px}
 .imza{margin:22px 0 0;font-size:.75rem;color:var(--soluk);text-align:center}
 .masa{width:calc(100% - 32px);max-width:480px;margin:24px 16px 0;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:20px;padding:24px;text-align:center}
 .masa h2{margin:0;font-family:var(--fb);font-size:1.5rem;line-height:1.15;color:var(--yazi);overflow-wrap:anywhere}
@@ -198,20 +211,7 @@ button{font:inherit}
 .kk.kapakli{height:112px}
 /* ---------- bağlan, arama, ürün detayı, garsona göster ---------- */
 [hidden]{display:none!important}
-.bg-sira{display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
-.bg-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--vurgu) 45%,transparent);background:color-mix(in srgb,var(--vurgu) 10%,var(--yuzey));color:var(--yazi);font:600 .875rem/1.2 var(--fg);text-decoration:none;cursor:pointer;transition:transform .15s ease-out}
-.bg-btn:active{transform:scale(.97)}
-.bg-btn svg{width:18px;height:18px;flex:none;color:var(--vurgu-yazi)}
-.wifi-kutu{margin-top:10px;padding:12px 14px;border-radius:14px;border:1px dashed color-mix(in srgb,var(--vurgu) 60%,transparent);background:var(--yuzey);display:grid;gap:8px;font-size:.875rem}
-.wifi-kutu dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:baseline}
-.wifi-kutu dt{color:var(--soluk);font-size:.75rem;font-weight:600}
-.wifi-kutu dd{margin:0;font-weight:700;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
-.wifi-kutu code{font-family:ui-monospace,Consolas,monospace;font-size:.9375rem}
-.orn{display:inline-block;margin-inline-start:8px;padding:0 8px;border-radius:999px;border:1px solid var(--cizgi);font-size:.6875rem;font-weight:600;color:var(--soluk)}
-.wifi-alt{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.kop-d{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--ana);color:var(--ana-yazi);font:700 .875rem/1 var(--fg);cursor:pointer}
-.durum{font-size:.8125rem;color:var(--soluk)}
-.ara-k{padding-top:14px}
+.ara-k{padding-bottom:4px}
 .ara-in{display:block;width:100%;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--cizgi);background:var(--yuzey);color:var(--yazi);font:400 1rem/1.2 var(--fg)}
 .ara-in::placeholder{color:var(--soluk);opacity:1}
 .ara-yok{margin:24px 0 0;padding:16px;border-radius:12px;border:1px dashed var(--cizgi);color:var(--soluk);text-align:center}
@@ -220,12 +220,7 @@ button{font:inherit}
 .u-dugme::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .u-dugme:focus-visible{outline:none}
 .u-dugme:focus-visible::after{outline:3px solid var(--odak);outline-offset:-3px;border-radius:12px}
-.ekle{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid color-mix(in srgb,var(--vurgu) 55%,transparent);background:color-mix(in srgb,var(--vurgu) 14%,var(--yuzey));color:var(--yazi);font:700 .875rem/1 var(--fg);cursor:pointer;font-variant-numeric:tabular-nums;transition:transform .15s ease-out}
-.ekle:active{transform:scale(.94)}
-.ekle.yuv{flex:none;align-self:center;width:44px;height:44px;border-radius:50%;font-size:1.125rem}
-.ekle.gen{align-self:flex-start;min-height:40px;padding:0 14px;border-radius:12px;margin-top:2px}
-.ekle.dolu{background:var(--ana);color:var(--ana-yazi);border-color:var(--ana)}
-.sepet-bar{position:sticky;bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:6;display:flex;align-items:center;justify-content:space-between;gap:12px;width:calc(100% - 24px);margin:0 12px;min-height:52px;padding:0 18px;border-radius:16px;border:0;background:var(--ana);color:var(--ana-yazi);font:700 .9375rem/1.2 var(--fg);cursor:pointer;box-shadow:0 6px 24px rgb(0 0 0 / .28);--odak:var(--ana-yazi)}
+.sepet-bar{position:sticky;bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:6;display:flex;align-items:center;justify-content:space-between;gap:12px;width:calc(100% - 24px);margin:0 12px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--ana);color:var(--ana-yazi);font:600 .875rem/1.2 var(--fg);cursor:pointer;box-shadow:0 2px 8px rgb(0 0 0 / .16);--odak:var(--ana-yazi)}
 .sepet-bar:focus-visible{outline:3px solid var(--vurgu);outline-offset:2px}
 .sepet-bar span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -242,9 +237,9 @@ dialog.sheet[open]{animation:sheetin .22s ease-out}
 .fo-d{width:100%;aspect-ratio:16/10;height:auto;border-radius:16px;margin:8px 0 4px}
 .d-fy{margin:6px 0 0;font-size:1.375rem;font-weight:700;font-variant-numeric:tabular-nums}
 .d-ac{margin:8px 0 0;font-size:.9375rem;color:var(--soluk);line-height:1.5}
-.d-baslik{margin:16px 0 0;font-size:.8125rem;font-weight:700;color:var(--soluk)}
-.d-alj .alj{margin-top:6px}
-.d-alj .alj span{font-size:.8125rem;padding:2px 9px}
+.d-alj{margin-top:12px}
+.d-alj .alj{font-size:.8125rem}
+.d-kal{margin:4px 0 0;font-size:.8125rem;color:var(--soluk)}
 .btn-b{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin-top:18px;padding:0 20px;border-radius:14px;border:0;background:var(--ana);color:var(--ana-yazi);font:700 1rem/1.2 var(--fg);cursor:pointer}
 .btn-b.ikinci{background:transparent;color:var(--yazi);border:1px solid var(--cizgi);margin-top:10px;font-weight:600}
 .lst-not{margin:6px 0 0;font-size:.8125rem;color:var(--soluk)}
@@ -551,8 +546,8 @@ function fotoId(u, k, slug) {
 let fotoSay = {}, fotoHafiza = new Map();
 function fotoSifirla() { fotoSay = {}; fotoHafiza = new Map(); }
 function fotoSrc(id, w, hh) { return 'https://images.unsplash.com/photo-' + id + '?w=' + w + '&h=' + hh + '&fit=crop&crop=entropy&q=60&auto=format'; }
-function fotoImg(id, sinif, w, hh, yedek) {
-  const im = h('img', { class: 'fo ' + sinif, src: fotoSrc(id, w, hh), alt: '', loading: 'lazy', decoding: 'async', width: String(w / 2), height: String(hh / 2) });
+function fotoImg(id, sinif, w, hh, yedek, oncelik) { // oncelik: ilk ekrandaki foto (tembel yükleme yok)
+  const im = h('img', { class: 'fo ' + sinif, alt: '', loading: oncelik ? 'eager' : 'lazy', fetchpriority: oncelik ? 'high' : null, decoding: 'async', width: String(w / 2), height: String(hh / 2), src: fotoSrc(id, w, hh) });
   im.addEventListener('error', function () { if (yedek) im.replaceWith(yedek()); else im.remove(); }, { once: true });
   return im;
 }
@@ -567,12 +562,12 @@ function kapakId(i, tip) {
   const l = F[TIP_FOTO[tip.ad]] || F.tabak || [];
   return l.length ? l[karma(i.slug) % l.length] : '';
 }
-function kapakYap(el, id, renk) {
+function kapakYap(el, id, renk, w, hh) {
   if (!id) return;
   const c = rgb(renk) || [0, 0, 0];
   const r = 'rgb(' + c.join(' ') + ' / ';
   el.classList.add('kapakli');
-  el.style.backgroundImage = 'linear-gradient(180deg,' + r + '.86),' + r + '.93)),url("' + fotoSrc(id, 960, 640) + '")';
+  el.style.backgroundImage = 'linear-gradient(180deg,' + r + '.86),' + r + '.93)),url("' + fotoSrc(id, w || 960, hh || 640) + '")';
 }
 
 /* ---------- türe göre desen / şekil / yerleşim ---------- */
@@ -668,7 +663,7 @@ function dizin() {
       const tip = tipBul(i);
       const kk = h('div', { class: 'kk', 'aria-hidden': 'true' }, monoKutu(i, tip));
       ustVars(kk, t);
-      kapakYap(kk, kapakId(i, tip), t.ana);
+      kapakYap(kk, kapakId(i, tip), t.ana, 640, 224); // kart kapağı küçük boy yeter
       kk.insertAdjacentHTML('afterbegin', desenSvg(tip, i.slug));
       const ikr = h('div', { class: 'kk-ik' });
       (i.kategoriler || []).slice(0, 3).forEach(function (k) { const s = h('span'); s.innerHTML = simge(katIkon(k)); ikr.append(s); });
@@ -727,13 +722,13 @@ function alerjenler(u, k) {
   if (/nargile|hookah/.test(m)) return [];
   return ALERJEN.filter(function (a) { return a[2].test(m); });
 }
-function alerjenEtiket(u, k) {
+function aljAd(a) { return a[1].toLocaleLowerCase('tr'); }
+function alerjenEtiket(u, k, baslik) {
   const as = alerjenler(u, k);
   if (!as.length) return null;
-  const d = h('div', { class: 'alj', 'aria-label': 'Alerjenler: ' + as.map(function (a) { return a[1]; }).join(', ') });
-  as.forEach(function (a) { d.append(h('span', { title: a[1] }, h('b', { text: a[0] }), a[1])); });
-  return d;
+  return h('p', { class: 'alj', text: (baslik || 'Alerjen') + ': ' + as.map(aljAd).join(', ') });
 }
+const aljGizli = {}; // menü başına gizlenen alerjen kodları
 function kampanyaKutu(i, one) {
   const c = i.kampanya || {};
   let baslik = c.baslik, alt = c.alt;
@@ -747,26 +742,35 @@ function kampanyaKutu(i, one) {
   }
   return h('aside', { class: 'kmp', role: 'note', 'aria-label': 'Kampanya' },
     h('span', { class: 'kmp-et', text: c.etiket || 'Kampanya' }),
-    h('div', {}, h('strong', { text: baslik }), alt ? h('small', { text: alt }) : null));
+    h('strong', { text: baslik }), alt ? h('small', { text: alt }) : null);
 }
-function alerjenBilgi() {
-  const s = h('section', { class: 'alj-bilgi', 'aria-labelledby': 'alj-h' },
+function alerjenBilgi(L, gizli, degisti) {
+  const s = h('section', { class: 'alj-bilgi', id: 'alj-bilgi', 'aria-labelledby': 'alj-h' },
     h('h2', { id: 'alj-h', text: 'Alerjen bilgisi' }),
-    h('p', { text: 'Ürünlerin altındaki harfler alerjen içerdiğini gösterir. Örnek menüde tahminidir; gerçek menüde işletme onaylar. 31.12.2026 menü içerik düzenlemesine hazır.' }));
-  const ul = h('ul', {});
-  ALERJEN.forEach(function (a) { ul.append(h('li', {}, h('b', { text: a[0] }), a[1])); });
+    h('p', { text: 'Ürünlerin altındaki "Alerjen" satırı içeriği gösterir. Örnek menüde tahminidir; gerçek menüde işletme onaylar. 31.12.2026 menü içerik düzenlemesine hazır.' }),
+    h('p', { id: 'alj-ac', text: L.gizle }));
+  const ul = h('ul', { 'aria-describedby': 'alj-ac' });
+  const dugmeler = [];
+  ALERJEN.forEach(function (a) {
+    const b = h('button', { class: 'alj-sec', type: 'button', 'aria-pressed': String(gizli.has(a[0])), onclick: function () {
+      if (gizli.has(a[0])) gizli.delete(a[0]); else gizli.add(a[0]);
+      degisti();
+    } }, aljAd(a));
+    b._kod = a[0]; dugmeler.push(b);
+    ul.append(h('li', {}, b));
+  });
   s.append(ul);
+  s._esitle = function () { dugmeler.forEach(function (b) { b.setAttribute('aria-pressed', String(gizli.has(b._kod))); }); };
   return s;
 }
 
 /* ---------- bağlan satırı, arama, ürün detayı, garsona göster ---------- */
 const ET2 = {
-  tr: { bul: 'Menüde ara (ör. kahve, tavuk)', yorum: 'Google\'da yorum yap', ig: 'Instagram', wifi: 'Wi-Fi', wifiAd: 'Ağ', wifiSifre: 'Şifre', kop: 'Kopyala', kopti: 'Kopyalandı', kopyok: 'Kopyalanamadı, elle seçin', orn: 'örnek', ekle: 'Ekle', ekleAd: 'Listeme ekle', garson: 'Garsona göster', urun: function (n) { return n + ' ürün'; }, listem: 'Listem', top: 'Toplam', notE: 'Not (ör. acısız, buzsuz)', temiz: 'Listeyi temizle', kapat: 'Kapat', bosListe: 'Listen boş.', yok: 'Aradığın ürün bulunamadı.', listede: 'listede', altNot: 'Bu liste yalnız garsona göstermek içindir. Sipariş ya da ödeme alınmaz.', detay: 'Ürün detayı', alerj: 'Alerjenler', alerjYok: 'Bilinen alerjen işareti yok.', azalt: 'Azalt', arttir: 'Artır', sil: 'Sil' },
-  en: { bul: 'Search the menu (e.g. coffee, chicken)', yorum: 'Review us on Google', ig: 'Instagram', wifi: 'Wi-Fi', wifiAd: 'Network', wifiSifre: 'Password', kop: 'Copy', kopti: 'Copied', kopyok: 'Could not copy, select it by hand', orn: 'sample', ekle: 'Add', ekleAd: 'Add to my list', garson: 'Show to the waiter', urun: function (n) { return n + (n === 1 ? ' item' : ' items'); }, listem: 'My list', top: 'Total', notE: 'Note (e.g. no ice)', temiz: 'Clear list', kapat: 'Close', bosListe: 'Your list is empty.', yok: 'No item found.', listede: 'in list', altNot: 'This list is only to show your waiter. No order or payment is taken.', detay: 'Item details', alerj: 'Allergens', alerjYok: 'No known allergen mark.', azalt: 'Decrease', arttir: 'Increase', sil: 'Remove' },
-  ar: { bul: 'ابحث في القائمة', yorum: 'قيّمنا على Google', ig: 'Instagram', wifi: 'Wi-Fi', wifiAd: 'الشبكة', wifiSifre: 'كلمة المرور', kop: 'نسخ', kopti: 'تم النسخ', kopyok: 'تعذّر النسخ', orn: 'مثال', ekle: 'أضف', ekleAd: 'أضف إلى قائمتي', garson: 'أَرِ النادل', urun: function (n) { return n + ' صنف'; }, listem: 'قائمتي', top: 'المجموع', notE: 'ملاحظة', temiz: 'مسح القائمة', kapat: 'إغلاق', bosListe: 'القائمة فارغة.', yok: 'لا توجد نتائج.', listede: 'في القائمة', altNot: 'هذه القائمة لعرضها على النادل فقط. لا يتم أي طلب أو دفع.', detay: 'تفاصيل الصنف', alerj: 'مسببات الحساسية', alerjYok: 'لا توجد علامة حساسية معروفة.', azalt: 'إنقاص', arttir: 'زيادة', sil: 'حذف' }
+  tr: { bul: 'Menüde ara (ör. kahve, tavuk)', yorum: 'Google\'da yorum yap', ig: 'Instagram', wifi: 'Wi-Fi', wifiAd: 'Ağ', wifiSifre: 'Şifre', kop: 'Kopyala', kopti: 'Kopyalandı', kopyok: 'Kopyalanamadı, elle seçin', orn: 'örnek', ekle: 'Ekle', ekleAd: 'Listeme ekle', garson: 'Garsona göster', urun: function (n) { return n + ' ürün'; }, listem: 'Listem', top: 'Toplam', notE: 'Not (ör. acısız, buzsuz)', temiz: 'Listeyi temizle', kapat: 'Kapat', bosListe: 'Listen boş.', yok: 'Aradığın ürün bulunamadı.', listede: 'listede', altNot: 'Bu liste yalnız garsona göstermek içindir. Sipariş ya da ödeme alınmaz.', detay: 'Ürün detayı', alerj: 'Alerjenler', alerjYok: 'Bilinen alerjen işareti yok.', azalt: 'Azalt', arttir: 'Artır', sil: 'Sil', bulKisa: 'Menüde ara', aljSatir: 'Alerjen', gizle: 'Şunları gizle (dokununca o alerjeni içeren ürünler gizlenir):', gizleKisa: 'Alerjene göre gizle', gizleniyor: function (n) { return n + ' alerjen gizleniyor'; }, temizF: 'temizle', kalori: 'Kalori' },
+  en: { bul: 'Search the menu (e.g. coffee, chicken)', yorum: 'Review us on Google', ig: 'Instagram', wifi: 'Wi-Fi', wifiAd: 'Network', wifiSifre: 'Password', kop: 'Copy', kopti: 'Copied', kopyok: 'Could not copy, select it by hand', orn: 'sample', ekle: 'Add', ekleAd: 'Add to my list', garson: 'Show to the waiter', urun: function (n) { return n + (n === 1 ? ' item' : ' items'); }, listem: 'My list', top: 'Total', notE: 'Note (e.g. no ice)', temiz: 'Clear list', kapat: 'Close', bosListe: 'Your list is empty.', yok: 'No item found.', listede: 'in list', altNot: 'This list is only to show your waiter. No order or payment is taken.', detay: 'Item details', alerj: 'Allergens', alerjYok: 'No known allergen mark.', azalt: 'Decrease', arttir: 'Increase', sil: 'Remove', bulKisa: 'Search the menu', aljSatir: 'Allergens', gizle: 'Hide these (tap to hide items that contain it):', gizleKisa: 'Hide by allergen', gizleniyor: function (n) { return n + (n === 1 ? ' allergen hidden' : ' allergens hidden'); }, temizF: 'clear', kalori: 'Calories' },
+  ar: { bul: 'ابحث في القائمة', yorum: 'قيّمنا على Google', ig: 'Instagram', wifi: 'Wi-Fi', wifiAd: 'الشبكة', wifiSifre: 'كلمة المرور', kop: 'نسخ', kopti: 'تم النسخ', kopyok: 'تعذّر النسخ', orn: 'مثال', ekle: 'أضف', ekleAd: 'أضف إلى قائمتي', garson: 'أَرِ النادل', urun: function (n) { return n + ' صنف'; }, listem: 'قائمتي', top: 'المجموع', notE: 'ملاحظة', temiz: 'مسح القائمة', kapat: 'إغلاق', bosListe: 'القائمة فارغة.', yok: 'لا توجد نتائج.', listede: 'في القائمة', altNot: 'هذه القائمة لعرضها على النادل فقط. لا يتم أي طلب أو دفع.', detay: 'تفاصيل الصنف', alerj: 'مسببات الحساسية', alerjYok: 'لا توجد علامة حساسية معروفة.', azalt: 'إنقاص', arttir: 'زيادة', sil: 'حذف', bulKisa: 'ابحث في القائمة', aljSatir: 'مسببات الحساسية', gizle: 'إخفاء الأصناف التي تحتوي على:', gizleKisa: 'إخفاء حسب مسببات الحساسية', gizleniyor: function (n) { return 'مسببات حساسية مخفية: ' + n; }, temizF: 'مسح', kalori: 'السعرات' }
 };
-const SVG_IG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".8" fill="currentColor"/></svg>';
-const SVG_WIFI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 9a14 14 0 0 1 19 0M5.500 12.500a9.500 9.500 0 0 1 13 0M8.700 16a5 5 0 0 1 6.600 0"/><circle cx="12" cy="19.300" r="1" fill="currentColor"/></svg>';
+const SVG_BUL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg>';
 const sepetler = {}, sepetNot = {};
 function mapsUrl(i) { return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(i.adres ? i.ad + ', ' + i.adres : i.ad); }
 function igUrl(i) {
@@ -791,26 +795,20 @@ function kopyala(metin, bitti) {
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(metin).then(function () { bitti(true); }, yedek);
   else yedek();
 }
-function baglanBolumu(i, L) {
-  const sira = h('div', { class: 'bg-sira' });
-  const yr = h('a', { class: 'bg-btn', href: mapsUrl(i), target: '_blank', rel: 'noopener' });
-  yr.innerHTML = SVG_YILDIZ; yr.append(L.yorum); sira.append(yr);
-  const ig = igUrl(i);
-  if (ig) { const a = h('a', { class: 'bg-btn', href: ig, target: '_blank', rel: 'noopener' }); a.innerHTML = SVG_IG; a.append(L.ig); sira.append(a); }
+// Wi-Fi, yorum ve Instagram: sayfa altındaki bilgi bölümünde sade metin olarak durur
+function baglanAlt(i, L, dl) {
   const w = wifiBilgi(i);
   const durum = h('span', { class: 'durum', role: 'status' });
-  const kop = h('button', { class: 'kop-d', type: 'button', onclick: function () {
+  const kop = h('button', { class: 'lnk', type: 'button', 'aria-label': L.wifiSifre + ': ' + L.kop, onclick: function () {
     kopyala(w.sifre, function (ok) { durum.textContent = ok ? L.kopti : L.kopyok; setTimeout(function () { durum.textContent = ''; }, 2500); });
-  } }, L.kop);
-  const kutu = h('div', { class: 'wifi-kutu', id: 'wifi-k', hidden: true },
-    h('dl', {}, h('dt', { text: L.wifiAd }), h('dd', { dir: 'ltr', style: 'text-align:start', text: w.ad }),
-      h('dt', { text: L.wifiSifre }), h('dd', { dir: 'ltr', style: 'text-align:start' }, h('code', { text: w.sifre }), w.ornek ? h('span', { class: 'orn', text: L.orn }) : null)),
-    h('div', { class: 'wifi-alt' }, kop, durum));
-  const wb = h('button', { class: 'bg-btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'wifi-k', onclick: function () {
-    kutu.hidden = !kutu.hidden; wb.setAttribute('aria-expanded', String(!kutu.hidden));
-  } });
-  wb.innerHTML = SVG_WIFI; wb.append(L.wifi); sira.append(wb);
-  return h('section', { class: 'baglan px', 'aria-label': 'Bağlan' }, sira, kutu);
+  } }, L.kop.toLocaleLowerCase(dil));
+  dl.append(h('div', {}, h('dt', { text: L.wifi }),
+    h('dd', {}, h('span', { dir: 'ltr', text: w.ad }), ' · ', L.wifiSifre.toLocaleLowerCase(dil), ' ', h('code', { dir: 'ltr', text: w.sifre }),
+      w.ornek ? h('span', { class: 'orn', text: '(' + L.orn + ')' }) : null, kop, durum)));
+  const bag = h('p', { class: 'alt-bag' }, h('a', { href: mapsUrl(i), target: '_blank', rel: 'noopener', text: L.yorum }));
+  const ig = igUrl(i);
+  if (ig) bag.append(h('a', { href: ig, target: '_blank', rel: 'noopener', text: L.ig }));
+  return bag;
 }
 function sheetKapat(d) { try { if (d.close) d.close(); } catch (e) { /* zaten kapalı */ } if (d._bitir) d._bitir(); }
 function sheetAc(mw, d, opener) {
@@ -852,7 +850,7 @@ function menuEkrani(i, sessiz) {
   if (!seritKapali[i.slug]) {
     const gercek = i.fiyat_kaynak === 'gercek';
     menu.append(h('div', { class: 'serit px', role: 'note' },
-      h('span', { text: gercek ? 'Fiyatlar işletmenin kendi sitesinden alındı (02.12.2026). Fotoğraflar örnektir.' : 'Örnek menü: ürün, fiyat ve fotoğraflar temsilidir; sizin menünüz ve fotoğraflarınızla güncellenir.' }),
+      h('span', { text: gercek ? 'Fiyatlar işletmenin kendi sitesinden alındı (02.12.2026). Fotoğraflar ve etiketler örnektir.' : 'Örnek menü: ürün, fiyat ve fotoğraflar temsilidir; sizin menünüz ve fotoğraflarınızla güncellenir.' }),
       h('button', { type: 'button', 'aria-label': 'Şeridi kapat', onclick: function () { seritKapali[i.slug] = true; menuYenile(i, true); } }, '×')));
   }
 
@@ -883,8 +881,15 @@ function menuEkrani(i, sessiz) {
   const kats = i.kategoriler || [];
   let cipBar = null;
   const cipler = [];
+  const gizli = aljGizli[i.slug] || (aljGizli[i.slug] = new Set());
+  const araIn = h('input', { type: 'search', class: 'ara-in', placeholder: L.bul, 'aria-label': L.bul, autocomplete: 'off', enterkeyhint: 'search' });
+  const araK = h('div', { class: 'ara-k px', id: 'ara-k', role: 'search', hidden: true }, araIn);
+  const araB = h('button', { class: 'cip-ara', type: 'button', 'aria-label': L.bulKisa, 'aria-expanded': 'false', 'aria-controls': 'ara-k' });
+  araB.innerHTML = SVG_BUL;
+  const suzDurum = h('p', { class: 'suz-durum px', role: 'status', hidden: true });
+  let yapiskan = null;
   if (kats.length) {
-    cipBar = h('div', { class: 'cip-kap px' });
+    cipBar = h('nav', { class: 'cip-kap', 'aria-label': 'Kategoriler' });
     kats.forEach(function (k, n) {
       const b = h('button', { class: 'cip', type: 'button', 'data-n': n, onclick: function () {
         const s = document.getElementById('kat-' + n);
@@ -892,8 +897,10 @@ function menuEkrani(i, sessiz) {
       } }, x(k.ad, k.ad2));
       cipler.push(b); cipBar.append(b);
     });
-    menu.append(h('nav', { class: 'cipler', 'aria-label': 'Kategoriler' }, cipBar));
+    yapiskan = h('div', { class: 'cipler' }, h('div', { class: 'cip-sira px' }, araB, cipBar), araK, suzDurum);
+    menu.append(yapiskan);
   }
+  const cipBoy = function () { if (yapiskan) mw.style.setProperty('--chip-h', yapiskan.offsetHeight + 'px'); };
 
   const main = h('main', {});
   // öne çıkanlar: etiketli ürünler, azsa her kategorinin ilki
@@ -911,24 +918,24 @@ function menuEkrani(i, sessiz) {
   if (oneF.length >= 3) one.splice(0, one.length, ...oneF);
   const kmp = kampanyaKutu(i, one);
   const ustler = []; // arama sırasında gizlenen bölümler
-  main.append(baglanBolumu(i, L));
-  const araIn = h('input', { type: 'search', class: 'ara-in', placeholder: L.bul, 'aria-label': L.bul, autocomplete: 'off', enterkeyhint: 'search' });
-  main.append(h('div', { class: 'ara-k px', role: 'search' }, araIn));
+  const oneOge = []; // öne çıkan kartlar (alerjen filtresi için)
   if (kmp) { const kw = h('div', { class: 'px' }, kmp); ustler.push(kw); main.append(kw); }
   if (one.length >= 3) {
     const sirit = h('div', { class: 'sirit-k' });
     one.forEach(function (o) {
       const k = o[0], u = o[1];
       const fid = fotoId(u, k, i.slug);
-      sirit.append(h('button', { class: 'oc' + (fid ? ' fotolu' : ''), type: 'button', onclick: function () {
+      const kart = h('button', { class: 'oc' + (fid ? ' fotolu' : ''), type: 'button', onclick: function () {
         const el = document.getElementById('u-' + o[2] + '-' + o[3]);
         if (!el) return;
         el.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'center' });
         el.classList.add('isaret'); setTimeout(function () { el.classList.remove('isaret'); }, 1500);
-      } }, fid ? fotoImg(fid, '', 312, 216, null) : ikKutu(urunIkon(u, k)),
+      } }, fid ? fotoImg(fid, '', 312, 216, null, oneOge.length < 2) : ikKutu(urunIkon(u, k)),
         h('span', { class: 'oc-ad', text: x(u.ad, u.ad2) }),
         u.etiket ? h('span', { class: 'oc-et', text: u.etiket }) : null,
-        h('span', { class: 'oc-fy', dir: 'ltr', text: tl(u.fiyat) })));
+        h('span', { class: 'oc-fy', dir: 'ltr', text: tl(u.fiyat) }));
+      oneOge.push({ el: kart, alj: alerjenler(u, k).map(function (a) { return a[0]; }) });
+      sirit.append(kart);
     });
     const sy = h('span'); sy.innerHTML = SVG_YILDIZ;
     const ones = h('section', { class: 'one px', 'aria-labelledby': 'one-h' },
@@ -939,7 +946,6 @@ function menuEkrani(i, sessiz) {
   const spAnahtar = i.slug;
   const sp = sepetler[spAnahtar] || (sepetler[spAnahtar] = {});
   const bolumler = [];
-  const ekleDugmeleri = [];
   const srDurum = h('span', { class: 'sr', role: 'status', 'aria-live': 'polite' });
   const bar = h('button', { class: 'sepet-bar', type: 'button', 'aria-haspopup': 'dialog', hidden: true, onclick: function () { sepetAc(bar); } });
   const topla = function () {
@@ -948,13 +954,6 @@ function menuEkrani(i, sessiz) {
     return { ad: ad, tut: tut };
   };
   const guncelle = function (duyur) {
-    ekleDugmeleri.forEach(function (b) {
-      const q = sp[b.dataset.k] ? sp[b.dataset.k].adet : 0;
-      const yuv = b.classList.contains('yuv');
-      b.classList.toggle('dolu', q > 0);
-      b.textContent = yuv ? (q > 0 ? String(q) : '+') : (q > 0 ? '+ ' + L.ekle + ' (' + q + ')' : '+ ' + L.ekle);
-      b.setAttribute('aria-label', L.ekleAd + ': ' + b.dataset.ad + (q > 0 ? ' (' + q + ' ' + L.listede + ')' : ''));
-    });
     const s = topla();
     bar.hidden = s.ad === 0;
     bar.replaceChildren(h('span', { text: L.garson + ' · ' + L.urun(s.ad) }), h('span', { dir: 'ltr', text: tl(s.tut) }));
@@ -965,11 +964,6 @@ function menuEkrani(i, sessiz) {
     sp[key].adet += say;
     if (sp[key].adet <= 0) delete sp[key];
     guncelle(true);
-  };
-  const ekleBtn = function (key, ad, fy, yuv) {
-    const b = h('button', { class: 'ekle ' + (yuv ? 'yuv' : 'gen'), type: 'button', 'data-k': key, 'data-ad': ad, onclick: function () { ekleOge(key, ad, fy, 1); } });
-    ekleDugmeleri.push(b);
-    return b;
   };
   const sepetAc = function (opener) {
     const d = h('dialog', { class: 'sheet', 'aria-labelledby': 'sp-h', lang: dil, dir: dil === 'ar' ? 'rtl' : 'ltr' });
@@ -1008,7 +1002,8 @@ function menuEkrani(i, sessiz) {
   const detayAc = function (u, k, n, m, fid, opener) {
     const ad = x(u.ad, u.ad2), key = n + '-' + m;
     const d = h('dialog', { class: 'sheet', 'aria-labelledby': 'dt-h', lang: dil, dir: dil === 'ar' ? 'rtl' : 'ltr' });
-    const alj = alerjenEtiket(u, k);
+    const alj = alerjenEtiket(u, k, L.aljSatir);
+    const kal = Number(u.kalori); // yalnız veride varsa gösterilir
     const ekleB = h('button', { class: 'btn-b', type: 'button' });
     const ekleYaz = function () {
       const q = sp[key] ? sp[key].adet : 0;
@@ -1023,8 +1018,8 @@ function menuEkrani(i, sessiz) {
       h('p', { class: 'd-fy', dir: 'ltr', text: tl(u.fiyat) }),
       u.aciklama ? h('p', { class: 'd-ac', text: u.aciklama }) : null,
       u.etiket ? h('span', { class: 'etiket', text: u.etiket }) : null,
-      h('p', { class: 'd-baslik', text: L.alerj }),
-      h('div', { class: 'd-alj' }, alj || h('p', { class: 'lst-not', text: L.alerjYok })),
+      h('div', { class: 'd-alj' }, alj || h('p', { class: 'alj', text: L.alerjYok }),
+        kal > 0 ? h('p', { class: 'd-kal', text: L.kalori + ': ' + kal + ' kcal' }) : null),
       ekleB));
     sheetAc(mw, d, opener);
   };
@@ -1042,25 +1037,23 @@ function menuEkrani(i, sessiz) {
       const fy = h('div', { class: 'u-fy', dir: 'ltr', text: tl(u.fiyat) });
       const ac = u.aciklama ? h('p', { class: 'u-ac', text: u.aciklama }) : null;
       const et = u.etiket ? h('span', { class: 'etiket', text: u.etiket }) : null;
-      const alj = alerjenEtiket(u, k);
+      const alj = alerjenEtiket(u, k, L.aljSatir);
       const ikn = urunIkon(u, k);
       const fid = fotoId(u, k, i.slug);
-      const adMetin = x(u.ad, u.ad2), anahtar = n + '-' + m;
       let el;
       if (tip.yer === 'kart') {
         el = fid
           ? h('div', { class: 'urun uk fotolu', id: 'u-' + n + '-' + m },
-              fotoImg(fid, 'fo-k', 400, 300, null), h('div', { class: 'uk-ust' }, ad, fy), h('div', { class: 'uk-g' }, ac, alj), et, ekleBtn(anahtar, adMetin, u.fiyat, false))
+              fotoImg(fid, 'fo-k', 400, 300, null), h('div', { class: 'uk-ust' }, ad, fy), h('div', { class: 'uk-g' }, ac, alj), et)
           : h('div', { class: 'urun uk', id: 'u-' + n + '-' + m },
-              h('div', { class: 'uk-ust' }, ikKutu(ikn, 40), fy), h('div', { class: 'uk-g' }, ad, ac, alj), et, ekleBtn(anahtar, adMetin, u.fiyat, false));
+              h('div', { class: 'uk-ust' }, ikKutu(ikn, 40), fy), h('div', { class: 'uk-g' }, ad, ac, alj), et);
       } else {
         el = h('div', { class: 'urun l', id: 'u-' + n + '-' + m },
           fid ? fotoImg(fid, 'fo-l', 160, 160, function () { return ikKutu(ikn, 44); }) : ikKutu(ikn, 44),
-          h('div', { class: 'l-g' }, h('div', { class: 'l-sira' }, ad, h('span', { class: 'nokta', 'aria-hidden': 'true' }), fy), ac, alj, et),
-          ekleBtn(anahtar, adMetin, u.fiyat, true));
+          h('div', { class: 'l-g' }, h('div', { class: 'l-sira' }, ad, h('span', { class: 'nokta', 'aria-hidden': 'true' }), fy), ac, alj, et));
       }
       kap.append(el);
-      oge.push({ el: el, metin: katla([u.ad, u.ad2, u.aciklama, u.etiket].filter(Boolean).join(' ')) });
+      oge.push({ el: el, metin: katla([u.ad, u.ad2, u.aciklama, u.etiket].filter(Boolean).join(' ')), alj: alerjenler(u, k).map(function (a) { return a[0]; }) });
     });
     sec.append(kap);
     main.append(sec);
@@ -1068,26 +1061,47 @@ function menuEkrani(i, sessiz) {
   });
   const yokMsj = h('p', { class: 'ara-yok px', role: 'status', hidden: true, text: L.yok });
   main.append(yokMsj);
-  araIn.addEventListener('input', function () {
+  let aljSec = null;
+  // arama metni + gizlenen alerjenler birlikte uygulanır
+  const suz = function () {
     const q = katla(araIn.value).trim();
+    const gizliMi = function (o) { return o.alj.some(function (c) { return gizli.has(c); }); };
     let toplam = 0;
     bolumler.forEach(function (b) {
       let g = 0;
-      b.oge.forEach(function (o) { const ok = !q || o.metin.indexOf(q) >= 0; o.el.hidden = !ok; if (ok) g++; });
+      b.oge.forEach(function (o) { const ok = (!q || o.metin.indexOf(q) >= 0) && !gizliMi(o); o.el.hidden = !ok; if (ok) g++; });
       b.sec.hidden = g === 0; toplam += g;
       if (cipler[b.cip]) cipler[b.cip].hidden = g === 0;
     });
     ustler.forEach(function (e) { e.hidden = !!q; });
-    yokMsj.hidden = !(q && toplam === 0);
-    if (cipBar) mw.style.setProperty('--chip-h', cipBar.parentNode.offsetHeight + 'px');
+    oneOge.forEach(function (o) { o.el.hidden = gizliMi(o); });
+    yokMsj.hidden = toplam !== 0;
+    suzDurum.hidden = gizli.size === 0;
+    if (gizli.size) suzDurum.replaceChildren(L.gizleniyor(gizli.size) + ' · ',
+      h('button', { class: 'lnk', type: 'button', onclick: function () { gizli.clear(); suz(); } }, L.temizF));
+    if (aljSec) aljSec._esitle();
+    cipBoy();
+  };
+  araIn.addEventListener('input', suz);
+  const araKapat = function () { araK.hidden = true; araB.setAttribute('aria-expanded', 'false'); if (araIn.value) { araIn.value = ''; } suz(); };
+  araB.addEventListener('click', function () {
+    if (!araK.hidden) { araKapat(); return; }
+    araK.hidden = false; araB.setAttribute('aria-expanded', 'true'); cipBoy(); araIn.focus();
   });
-  main.append(h('div', { class: 'px' }, alerjenBilgi()));
+  araIn.addEventListener('keydown', function (e) { if (e.key === 'Escape') { araKapat(); araB.focus(); } });
+  aljSec = alerjenBilgi(L, gizli, suz);
+  araK.append(h('button', { class: 'lnk', type: 'button', onclick: function () {
+    aljSec.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
+  } }, L.gizleKisa));
+  main.append(h('div', { class: 'px' }, aljSec));
   menu.append(main);
 
   const dl = h('dl', {});
   if (i.adres) dl.append(h('div', {}, h('dt', { text: L.adres }), h('dd', { text: i.adres })));
   if (i.telefon) dl.append(h('div', {}, h('dt', { text: L.tel }), h('dd', { dir: 'ltr', style: 'text-align:start', text: i.telefon })));
-  menu.append(h('footer', { class: 'alt px' }, dl, h('p', { class: 'imza', text: L.imza })), bar);
+  const bag = baglanAlt(i, L, dl);
+  menu.append(h('footer', { class: 'alt px' }, dl, bag, h('p', { class: 'imza', text: L.imza })), bar);
+  if (gizli.size) suz();
   guncelle(false);
 
   const masa = h('aside', { class: 'masa', 'aria-label': 'Masa kartı önizlemesi', lang: dil },
@@ -1115,8 +1129,8 @@ function menuEkrani(i, sessiz) {
   temizle = function () { if (io) io.disconnect(); clearTimeout(yedek); document.documentElement.style.overflow = ''; };
 
   if (cipBar) {
-    const bar = cipBar.parentNode;
-    mw.style.setProperty('--chip-h', bar.offsetHeight + 'px');
+    const bar = yapiskan;
+    cipBoy();
     const secs = kats.map(function (_, n) { return document.getElementById('kat-' + n); });
     let idx = -1, bekle = false;
     const ayarla = function (n) {
