@@ -213,7 +213,8 @@
       {
        "ad": "Simit Tabağı",
        "aciklama": "Simit, kaşar, domates, söğüş",
-       "fiyat": 200
+       "fiyat": 200,
+       "tukendi": true
       }
      ]
     },
@@ -811,7 +812,8 @@
       {
        "ad": "Kaşarlı Köfte",
        "aciklama": "Kaşar dolgulu",
-       "fiyat": 520
+       "fiyat": 520,
+       "tukendi": true
       }
      ]
     },
@@ -4779,7 +4781,8 @@
       {
        "ad": "Şeftali Nargile",
        "aciklama": "Meyveli",
-       "fiyat": 350
+       "fiyat": 350,
+       "tukendi": true
       },
       {
        "ad": "Karışık Meyve Nargile",

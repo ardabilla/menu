@@ -253,6 +253,14 @@ dialog.sheet[open]{animation:sheetin .22s ease-out}
 .sp-top span:last-child{font-variant-numeric:tabular-nums}
 .sp-not{display:block;width:100%;min-height:64px;margin-top:6px;padding:10px 12px;border-radius:12px;border:1px solid var(--cizgi);background:var(--yuzey);color:var(--yazi);font:400 1rem/1.4 var(--fg);resize:vertical}
 .sp-lbl{display:block;margin-top:14px;font-size:.8125rem;font-weight:700;color:var(--soluk)}
+/* ---------- tükendi, yanına iyi gider, masa kartı notu (yeni öğe yok, var olanın içinde) ---------- */
+.urun.tuk{opacity:.55}
+.anim .rv.tuk{opacity:0}
+.anim .rv.gor.tuk{opacity:.55}
+.urun.tuk .u-fy{font-size:.75rem;font-weight:600;color:var(--soluk)}
+.d-yan{margin:4px 0 0;font-size:.8125rem;color:var(--soluk)}
+.d-yan .lnk{display:inline-block;padding:8px 0;color:var(--yazi)}
+.masa p.masa-not{margin-top:8px;font-size:.75rem;font-weight:400;line-height:1.4;color:var(--soluk)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 
@@ -691,9 +699,9 @@ function dizin() {
 
 /* ---------- menü ekranı ---------- */
 const ETIKET = {
-  tr: { adres: 'Adres', tel: 'Telefon', imza: 'QR menü örneği · Post Atölyesi', oku: 'Menü için okutun', geri: '← Tüm örnekler', one: 'Öne çıkanlar', ara: 'Ara', yol: 'Yol tarifi', say: function (n) { return n + ' ürün'; } },
-  ar: { adres: 'العنوان', tel: 'الهاتف', imza: 'QR menü örneği · Post Atölyesi', oku: 'للقائمة امسح الرمز', geri: '← Tüm örnekler', one: 'الأبرز', ara: 'اتصل', yol: 'الاتجاهات', say: function (n) { return n + ' صنف'; } },
-  en: { adres: 'Address', tel: 'Phone', imza: 'QR menü örneği · Post Atölyesi', oku: 'Scan for the menu', geri: '← Tüm örnekler', one: 'Highlights', ara: 'Call', yol: 'Directions', say: function (n) { return n + (n === 1 ? ' item' : ' items'); } }
+  tr: { tukendi: 'Tükendi', yanina: 'Yanına iyi gider', masaNot: 'Bu kod yalnızca menüyü açar · Açılmazsa basılı menü isteyin', adres: 'Adres', tel: 'Telefon',imza: 'QR menü örneği · Post Atölyesi', oku: 'Menü için okutun', geri: '← Tüm örnekler', one: 'Öne çıkanlar', ara: 'Ara', yol: 'Yol tarifi', say: function (n) { return n + ' ürün'; } },
+  ar: { tukendi: 'نفد', yanina: 'يناسبه', masaNot: 'هذا الرمز يفتح القائمة فقط · إن لم يفتح فاطلب القائمة المطبوعة', adres: 'العنوان',tel: 'الهاتف', imza: 'QR menü örneği · Post Atölyesi', oku: 'للقائمة امسح الرمز', geri: '← Tüm örnekler', one: 'الأبرز', ara: 'اتصل', yol: 'الاتجاهات', say: function (n) { return n + ' صنف'; } },
+  en: { tukendi: 'Sold out', yanina: 'Goes well with', masaNot: 'This code only opens the menu · If it does not open, ask for a printed menu', adres: 'Address',tel: 'Phone', imza: 'QR menü örneği · Post Atölyesi', oku: 'Scan for the menu', geri: '← Tüm örnekler', one: 'Highlights', ara: 'Call', yol: 'Directions', say: function (n) { return n + (n === 1 ? ' item' : ' items'); } }
 };
 const SVG_TEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
 const SVG_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.500-7-11.500a7 7 0 0 1 14 0C19 14.500 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>';
@@ -729,6 +737,41 @@ function alerjenEtiket(u, k, baslik) {
   return h('p', { class: 'alj', text: (baslik || 'Alerjen') + ': ' + as.map(aljAd).join(', ') });
 }
 const aljGizli = {}; // menü başına gizlenen alerjen kodları
+// Saate göre kategori sırası (cihaz saati): yalnız sıra değişir, görünüm aynı. Eşleşen kategori yoksa sıra olduğu gibi kalır.
+function saatSirasi(kats) {
+  const d = new Date(), dk = d.getHours() * 60 + d.getMinutes();
+  const re = dk >= 360 && dk < 690 ? /kahvalti|sabah|gune basla|brunch/
+    : dk >= 690 && dk < 960 ? /ogle|ana yemek|corba|gunun yeme/
+    : dk >= 960 && dk < 1380 ? /aksam|izgara|meze|mangal|kebap|ana yemek/ : null;
+  if (!re) return kats;
+  const one = [], son = [];
+  kats.forEach(function (k) { const a = katla(k.ad); (re.test(a) && !/nargile|tatli|icecek|kahve/.test(a) ? one : son).push(k); });
+  return one.length ? one.concat(son) : kats;
+}
+// "Yanına iyi gider": ürün grubu -> aynı menüde aranacak gruplar (sırayla)
+const YAN = { ana: ['icecek', 'salata'], kahvalti: ['cay', 'kahve'], kahve: ['tatli'], cay: ['tatli'], tatli: ['cay', 'kahve'], nargile: ['cay', 'icecek'], salata: ['icecek'] };
+// önce sade olan önerilir (demli çay, ayran, limonata); yoksa gruptaki diğerleri. [uyan, uymayan]
+const YAN_SADE = {
+  cay: [/\bcay/, /bitki|yesil|\bice\b|buzlu|soguk|meyve|kis cay|adacay/],
+  kahve: [/turk|filtre|americano|latte|cappuc/, /\bice\b|iced|buzlu|soguk|cold|frappe/],
+  icecek: [/ayran|limonata|lemonade|salgam|\bkola|\bcola\b|gazoz|mojito/, /$^/]
+};
+const YAN_KAHVE = /kahve|coffee|espresso|latte|cappuc|capuc|americano|mocha|mocca|macchiato|flat white|filtre|cortado|v60|chemex|cold brew|frappe|doppio|cikolata/;
+// ürünün grubu: önce yalnız ada bakılır; "kahve" yalnız gerçekten kahveyse (ör. "Turkish ..." çevirisi kahve sayılmaz)
+function yanSinif(u, k) {
+  const ad = katla((u.ad || '') + ' ' + (u.ad2 || ''));
+  let g = yanGrup(ikonAdi(u.ad) || (k ? urunIkon(u, k) : ikonAdi(ad)));
+  if (g === 'kahve' && !YAN_KAHVE.test(ad)) g = k ? yanGrup(ikonAdi(k.ad)) : '';
+  if (g === 'kahve' && !YAN_KAHVE.test(ad)) g = '';
+  return g;
+}
+function yanGrup(ad) {
+  if (/^(kebap|burger|pizza|durum|pide|makarna|tavuk|balik|et|kase|patates)$/.test(ad)) return 'ana';
+  if (/^(tatli|baklava|dondurma|kurabiye|bingsu)$/.test(ad)) return 'tatli';
+  if (/^(icecek|mocktail|boba)$/.test(ad)) return 'icecek';
+  if (/^(kahvalti|ekmek)$/.test(ad)) return 'kahvalti';
+  return ad;
+}
 function kampanyaKutu(i, one) {
   const c = i.kampanya || {};
   let baslik = c.baslik, alt = c.alt;
@@ -878,7 +921,8 @@ function menuEkrani(i, sessiz) {
   hdr.insertAdjacentHTML('afterbegin', desenSvg(tip, i.slug));
   menu.append(hdr);
 
-  const kats = i.kategoriler || [];
+  const kats0 = i.kategoriler || [];
+  const kats = saatSirasi(kats0);
   let cipBar = null;
   const cipler = [];
   const gizli = aljGizli[i.slug] || (aljGizli[i.slug] = new Set());
@@ -905,11 +949,11 @@ function menuEkrani(i, sessiz) {
   const main = h('main', {});
   // öne çıkanlar: etiketli ürünler, azsa her kategorinin ilki
   const one = [];
-  kats.forEach(function (k, n) { (k.urunler || []).forEach(function (u, m) { if (u.etiket && ONE_ET.test(katla(u.etiket)) && one.length < 8) one.push([k, u, n, m]); }); });
+  kats.forEach(function (k, n) { (k.urunler || []).forEach(function (u, m) { if (!u.tukendi && u.etiket && ONE_ET.test(katla(u.etiket)) && one.length < 8) one.push([k, u, n, m]); }); });
   if (one.length < 4) kats.forEach(function (k, n) {
     const us = k.urunler || [];
-    let m = us.findIndex(function (u) { return fotoId(u, k, i.slug); });
-    if (m < 0) m = 0;
+    let m = us.findIndex(function (u) { return !u.tukendi && fotoId(u, k, i.slug); });
+    if (m < 0) m = us.findIndex(function (u) { return !u.tukendi; });
     const u = us[m];
     if (u && one.length < 6 && !one.some(function (o) { return o[1] === u; })) one.push([k, u, n, m]);
   });
@@ -999,8 +1043,28 @@ function menuEkrani(i, sessiz) {
     ciz(); d.append(ic);
     sheetAc(mw, d, opener);
   };
-  const detayAc = function (u, k, n, m, fid, opener) {
-    const ad = x(u.ad, u.ad2), key = n + '-' + m;
+  // aynı menüden tek eşleşme; tükenen, alerjen filtresiyle gizlenen ve sade su önerilmez
+  const yanBul = function (u, k) {
+    const hedef = YAN[yanSinif(u, k)];
+    if (!hedef) return null;
+    for (let g = 0; g < hedef.length; g++) {
+      let l = [];
+      kats0.forEach(function (k2) { (k2.urunler || []).forEach(function (u2) {
+        if (u2 === u || u2.tukendi || /^(su|soda)\b|maden suyu/.test(katla(u2.ad))) return;
+        if (yanSinif(u2, null) !== hedef[g]) return;
+        if (alerjenler(u2, k2).some(function (a) { return gizli.has(a[0]); })) return;
+        l.push([u2, k2]);
+      }); });
+      const s = YAN_SADE[hedef[g]];
+      if (s) { const sade = l.filter(function (o) { const a = katla(o[0].ad); return s[0].test(a) && !s[1].test(a); }); if (sade.length) l = sade; }
+      if (l.length) return l[karma(String(u.ad || '')) % l.length];
+    }
+    return null;
+  };
+  const detayAc = function (u, k, fid, opener) {
+    // liste anahtarı özgün kategori sırasına göre: saat değişse de aynı kalır
+    const ad = x(u.ad, u.ad2), key = kats0.indexOf(k) + '-' + (k.urunler || []).indexOf(u);
+    const yan = yanBul(u, k);
     const d = h('dialog', { class: 'sheet', 'aria-labelledby': 'dt-h', lang: dil, dir: dil === 'ar' ? 'rtl' : 'ltr' });
     const alj = alerjenEtiket(u, k, L.aljSatir);
     const kal = Number(u.kalori); // yalnız veride varsa gösterilir
@@ -1015,12 +1079,15 @@ function menuEkrani(i, sessiz) {
       h('div', { class: 'sh-ust' }, h('h2', { id: 'dt-h', text: ad }),
         h('button', { class: 'sh-x', type: 'button', 'aria-label': L.kapat, onclick: function () { sheetKapat(d); } }, '×')),
       fid ? fotoImg(fid, 'fo-d', 800, 500, null) : null,
-      h('p', { class: 'd-fy', dir: 'ltr', text: tl(u.fiyat) }),
+      u.tukendi ? h('p', { class: 'd-kal', text: L.tukendi }) : h('p', { class: 'd-fy', dir: 'ltr', text: tl(u.fiyat) }),
       u.aciklama ? h('p', { class: 'd-ac', text: u.aciklama }) : null,
       u.etiket ? h('span', { class: 'etiket', text: u.etiket }) : null,
       h('div', { class: 'd-alj' }, alj || h('p', { class: 'alj', text: L.alerjYok }),
         kal > 0 ? h('p', { class: 'd-kal', text: L.kalori + ': ' + kal + ' kcal' }) : null),
-      ekleB));
+      yan ? h('p', { class: 'd-yan' }, L.yanina + ': ', h('button', { class: 'lnk', type: 'button', onclick: function () {
+        sheetKapat(d); detayAc(yan[0], yan[1], fotoId(yan[0], yan[1], i.slug), opener);
+      } }, x(yan[0].ad, yan[0].ad2))) : null,
+      u.tukendi ? null : ekleB));
     sheetAc(mw, d, opener);
   };
   main.append(srDurum);
@@ -1033,8 +1100,8 @@ function menuEkrani(i, sessiz) {
     const kap = h('div', { class: tip.yer === 'kart' ? 'izg' : 'lst' });
     const oge = [];
     us.forEach(function (u, m) {
-      const ad = h('h3', { class: 'u-ad' }, h('button', { class: 'u-dugme', type: 'button', 'aria-haspopup': 'dialog', 'aria-label': L.detay + ': ' + x(u.ad, u.ad2), onclick: function (e) { detayAc(u, k, n, m, fotoId(u, k, i.slug), e.currentTarget); } }, x(u.ad, u.ad2)));
-      const fy = h('div', { class: 'u-fy', dir: 'ltr', text: tl(u.fiyat) });
+      const ad = h('h3', { class: 'u-ad' }, h('button', { class: 'u-dugme', type: 'button', 'aria-haspopup': 'dialog', 'aria-label': L.detay + ': ' + x(u.ad, u.ad2), onclick: function (e) { detayAc(u, k, fotoId(u, k, i.slug), e.currentTarget); } }, x(u.ad, u.ad2)));
+      const fy = u.tukendi ? h('div', { class: 'u-fy', text: L.tukendi }) : h('div', { class: 'u-fy', dir: 'ltr', text: tl(u.fiyat) });
       const ac = u.aciklama ? h('p', { class: 'u-ac', text: u.aciklama }) : null;
       const et = u.etiket ? h('span', { class: 'etiket', text: u.etiket }) : null;
       const alj = alerjenEtiket(u, k, L.aljSatir);
@@ -1052,6 +1119,7 @@ function menuEkrani(i, sessiz) {
           fid ? fotoImg(fid, 'fo-l', 160, 160, function () { return ikKutu(ikn, 44); }) : ikKutu(ikn, 44),
           h('div', { class: 'l-g' }, h('div', { class: 'l-sira' }, ad, h('span', { class: 'nokta', 'aria-hidden': 'true' }), fy), ac, alj, et));
       }
+      if (u.tukendi) el.classList.add('tuk');
       kap.append(el);
       oge.push({ el: el, metin: katla([u.ad, u.ad2, u.aciklama, u.etiket].filter(Boolean).join(' ')), alj: alerjenler(u, k).map(function (a) { return a[0]; }) });
     });
@@ -1105,7 +1173,8 @@ function menuEkrani(i, sessiz) {
   guncelle(false);
 
   const masa = h('aside', { class: 'masa', 'aria-label': 'Masa kartı önizlemesi', lang: dil },
-    h('h2', { text: i.ad }), qrKutu(i.slug, 'qr', false), h('p', { text: L.oku }));
+    h('h2', { text: i.ad }), qrKutu(i.slug, 'qr', false), h('p', { text: L.oku }),
+    h('p', { class: 'masa-not', text: L.masaNot }));
   mw.append(menu, masa);
   app.replaceChildren(mw);
   document.title = i.ad + ' · Örnek QR Menü';
