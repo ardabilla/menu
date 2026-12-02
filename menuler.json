@@ -1,0 +1,5985 @@
+{
+ "isletmeler": [
+  {
+   "slug": "lagun",
+   "ad": "Lagün Mangalbaşı & Cafe",
+   "semt": "Gümüşpala",
+   "tur": "Mangalbaşı / kafe",
+   "saat": "",
+   "adres": "İskeçe Cd. No:58, Gümüşpala, Avcılar",
+   "telefon": "0552 671 62 62",
+   "slogan": "Mangalın başında, közde pişen lezzetler",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#8C2F1B",
+    "vurgu": "#D98324",
+    "zemin": "#FBF4EA",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2B1A12",
+    "soluk": "#6E5A4D",
+    "baslik_font": "Abril Fatface",
+    "govde_font": "DM Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Mangal",
+     "urunler": [
+      {
+       "ad": "Adana Kebap",
+       "aciklama": "El kıyması, közlenmiş domates ve biber yanında",
+       "fiyat": 480,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Urfa Kebap",
+       "aciklama": "Acısız kuzu kıyma, soğan sumak salatası",
+       "fiyat": 480
+      },
+      {
+       "ad": "Kuzu Pirzola",
+       "aciklama": "Dört parça, odun közünde, pilav ile",
+       "fiyat": 780,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Tavuk Şiş",
+       "aciklama": "Yoğurtlu marine, közde pişmiş",
+       "fiyat": 400
+      },
+      {
+       "ad": "Mangal Köfte",
+       "aciklama": "Dana köfte, közlenmiş biber, pilav",
+       "fiyat": 455
+      },
+      {
+       "ad": "Karışık Izgara (2 kişilik)",
+       "aciklama": "Kebap, köfte, pirzola, kanat",
+       "fiyat": 1050
+      },
+      {
+       "ad": "Tavuk Kanat",
+       "aciklama": "Közde, hafif acılı sos",
+       "fiyat": 380,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Başlangıçlar",
+     "urunler": [
+      {
+       "ad": "Mercimek Çorbası",
+       "aciklama": "Limon ve kırmızı biberle",
+       "fiyat": 150
+      },
+      {
+       "ad": "Közlenmiş Patlıcan Salatası",
+       "aciklama": "Sarımsaklı yoğurt, nar ekşisi",
+       "fiyat": 180
+      },
+      {
+       "ad": "Çoban Salata",
+       "aciklama": "Domates, salatalık, biber, soğan",
+       "fiyat": 160,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Soğan Halkası",
+       "aciklama": "Çıtır, ev yapımı sos",
+       "fiyat": 170
+      }
+     ]
+    },
+    {
+     "ad": "Yanında",
+     "urunler": [
+      {
+       "ad": "Pilav Üstü Ekmek Arası",
+       "aciklama": "Mangal köfte, sumaklı soğan",
+       "fiyat": 330
+      },
+      {
+       "ad": "Lavaş Dürüm Mangal",
+       "aciklama": "Közde et, domates, biber",
+       "fiyat": 360
+      },
+      {
+       "ad": "Pideli Köfte",
+       "aciklama": "Tereyağlı pide üzerinde",
+       "fiyat": 420
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "urunler": [
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırınlanmış, tarçınlı",
+       "fiyat": 160
+      },
+      {
+       "ad": "Künefe",
+       "aciklama": "Tel kadayıf, hatay peyniri",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Ayran",
+       "aciklama": "Köpüklü",
+       "fiyat": 60
+      },
+      {
+       "ad": "Şalgam",
+       "aciklama": "Acılı ya da acısız",
+       "fiyat": 60
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Közde, lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Naneli, ev yapımı",
+       "fiyat": 110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gol-cafe",
+   "ad": "Göl Cafe",
+   "semt": "Gümüşpala",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "İskeçe Cd. No:54, Gümüşpala, Avcılar",
+   "telefon": "0533 544 61 14",
+   "slogan": "İskeçe Caddesi'nde sakin bir masa",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#1F5F7A",
+    "vurgu": "#E0A458",
+    "zemin": "#F2F8FA",
+    "yuzey": "#FFFFFF",
+    "yazi": "#12303B",
+    "soluk": "#4F6B77",
+    "baslik_font": "Fraunces",
+    "govde_font": "Work Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Göl Kenarı Kahvaltı Tabağı",
+       "aciklama": "Peynir çeşitleri, zeytin, bal, kaymak, yumurta",
+       "fiyat": 390,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Serpme Kahvaltı (2 kişilik)",
+       "aciklama": "Sıcaklar, reçeller, sınırsız çay",
+       "fiyat": 780
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağında, domatesli",
+       "fiyat": 230
+      },
+      {
+       "ad": "Sahanda Sucuklu Yumurta",
+       "aciklama": "Dana sucuk, bakır sahan",
+       "fiyat": 240
+      },
+      {
+       "ad": "Simit Tabağı",
+       "aciklama": "Simit, kaşar, domates, söğüş",
+       "fiyat": 200
+      }
+     ]
+    },
+    {
+     "ad": "Sıcak Kahveler",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Americano",
+       "aciklama": "Uzun, yumuşak içim",
+       "fiyat": 120
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 150
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Sıcak Çikolata",
+       "aciklama": "Bitter çikolata, krema",
+       "fiyat": 170
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk İçecekler",
+     "urunler": [
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu, tatlandırıcı seçmeli",
+       "fiyat": 160
+      },
+      {
+       "ad": "Ev Yapımı Limonata",
+       "aciklama": "Taze nane",
+       "fiyat": 120
+      },
+      {
+       "ad": "Cold Brew",
+       "aciklama": "12 saat demlenmiş",
+       "fiyat": 150,
+       "etiket": "Yeni"
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "urunler": [
+      {
+       "ad": "San Sebastian",
+       "aciklama": "Akışkan merkez",
+       "fiyat": 300
+      },
+      {
+       "ad": "Çikolatalı Sufle",
+       "aciklama": "Sıcak servis, dondurma",
+       "fiyat": 270
+      },
+      {
+       "ad": "Waffle",
+       "aciklama": "Muz, çilek, çikolata sosu",
+       "fiyat": 330
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "by-kordon",
+   "ad": "By KORDON",
+   "semt": "Gümüşpala",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "İskeçe Cd. No:32, Gümüşpala, Avcılar",
+   "telefon": "0534 335 60 04",
+   "slogan": "Kordon kıvamında bir mola",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#1B2A49",
+    "vurgu": "#C8553D",
+    "zemin": "#F7F5F0",
+    "yuzey": "#FFFFFF",
+    "yazi": "#1A2236",
+    "soluk": "#5B6478",
+    "baslik_font": "Sora",
+    "govde_font": "Manrope"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Kordon Tostları",
+     "urunler": [
+      {
+       "ad": "Kaşarlı Tost",
+       "aciklama": "Kalın dilim, kaşar",
+       "fiyat": 190
+      },
+      {
+       "ad": "Sucuklu Tost",
+       "aciklama": "Dana sucuk, kaşar",
+       "fiyat": 230
+      },
+      {
+       "ad": "Kavurmalı Tost",
+       "aciklama": "Kavurma, kaşar, domates",
+       "fiyat": 290,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Karışık Tost",
+       "aciklama": "Sucuk, salam, kaşar",
+       "fiyat": 250
+      }
+     ]
+    },
+    {
+     "ad": "Sandviçler",
+     "urunler": [
+      {
+       "ad": "Tavuklu Sandviç",
+       "aciklama": "Izgara tavuk, marul, ranch",
+       "fiyat": 250
+      },
+      {
+       "ad": "Ton Balıklı Sandviç",
+       "aciklama": "Mısır, marul, turşu",
+       "fiyat": 260
+      },
+      {
+       "ad": "Hellimli Sandviç",
+       "aciklama": "Izgara hellim, roka, domates",
+       "fiyat": 240,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Atıştırmalık",
+     "urunler": [
+      {
+       "ad": "Patates Kızartması",
+       "aciklama": "Baharatlı",
+       "fiyat": 180
+      },
+      {
+       "ad": "Soğan Halkası",
+       "aciklama": "Sos ile",
+       "fiyat": 180
+      },
+      {
+       "ad": "Çıtır Tavuk Tabağı",
+       "aciklama": "Patates ile",
+       "fiyat": 320
+      },
+      {
+       "ad": "Nachos",
+       "aciklama": "Peynir sosu, jalapeno",
+       "fiyat": 260,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Kahveler",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Flat White",
+       "aciklama": "Çift shot, ince süt",
+       "fiyat": 150
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Mocha",
+       "aciklama": "Çikolata, espresso",
+       "fiyat": 170
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 120
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk",
+     "urunler": [
+      {
+       "ad": "Ice Americano",
+       "aciklama": "Buzlu",
+       "fiyat": 140
+      },
+      {
+       "ad": "Frappe",
+       "aciklama": "Karamel ya da vanilya",
+       "fiyat": 180
+      },
+      {
+       "ad": "Çilekli Smoothie",
+       "aciklama": "Taze çilek, yoğurt",
+       "fiyat": 190
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Brownie",
+       "aciklama": "Ceviz, çikolata sosu",
+       "fiyat": 190
+      },
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Frambuaz sos",
+       "fiyat": 250
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "de-kal",
+   "ad": "Cafe De Kal Lounge & Bistro",
+   "semt": "Gümüşpala",
+   "tur": "Kafe / bistro",
+   "saat": "",
+   "adres": "İskeçe Cd. No:26, Gümüşpala, Avcılar",
+   "telefon": "0212 420 02 64",
+   "slogan": "Lounge ve bistro, akşama doğru",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#C9A66B",
+    "vurgu": "#E6C48A",
+    "zemin": "#1F1B24",
+    "yuzey": "#2B2631",
+    "yazi": "#F3EDE4",
+    "soluk": "#BDB3C4",
+    "baslik_font": "Cormorant Garamond",
+    "govde_font": "Josefin Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Başlangıç",
+     "urunler": [
+      {
+       "ad": "Günün Çorbası",
+       "aciklama": "Taze hazırlanır",
+       "fiyat": 160
+      },
+      {
+       "ad": "Mevsim Salata",
+       "aciklama": "Roka, ceviz, nar ekşisi",
+       "fiyat": 240,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Hellim Tava",
+       "aciklama": "Bal ve ceviz ile",
+       "fiyat": 280
+      },
+      {
+       "ad": "Sigara Böreği",
+       "aciklama": "Dört adet, beyaz peynirli",
+       "fiyat": 200
+      }
+     ]
+    },
+    {
+     "ad": "Bistro Tabakları",
+     "urunler": [
+      {
+       "ad": "Tavuk Fajita",
+       "aciklama": "Renkli biber, tortilla",
+       "fiyat": 350
+      },
+      {
+       "ad": "Kremalı Mantarlı Tavuk",
+       "aciklama": "Fırın patates ile",
+       "fiyat": 390,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Biftek Tabağı",
+       "aciklama": "Sote sebze, patates püresi",
+       "fiyat": 690
+      },
+      {
+       "ad": "Köri Soslu Tavuk",
+       "aciklama": "Pilav ile",
+       "fiyat": 360,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Pesto Soslu Makarna",
+       "aciklama": "Parmesan, çam fıstığı",
+       "fiyat": 290,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Burger & Wrap",
+     "urunler": [
+      {
+       "ad": "Bistro Burger",
+       "aciklama": "Dana köfte, cheddar, karamelize soğan",
+       "fiyat": 380
+      },
+      {
+       "ad": "Tavuk Burger",
+       "aciklama": "Çıtır fileto, ranch",
+       "fiyat": 330
+      },
+      {
+       "ad": "Tavuklu Wrap",
+       "aciklama": "Marul, domates, sos",
+       "fiyat": 270
+      }
+     ]
+    },
+    {
+     "ad": "Kahve & Tatlı",
+     "urunler": [
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 150
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Mascarpone, espresso",
+       "fiyat": 250
+      },
+      {
+       "ad": "San Sebastian",
+       "aciklama": "Akışkan merkez",
+       "fiyat": 300
+      }
+     ]
+    },
+    {
+     "ad": "Limonata & Soğuklar",
+     "urunler": [
+      {
+       "ad": "Naneli Limonata",
+       "aciklama": "Taze nane",
+       "fiyat": 120
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pasa-kunefe",
+   "ad": "Paşa Künefe",
+   "semt": "Gümüşpala",
+   "tur": "Tatlıcı",
+   "saat": "",
+   "adres": "Kuruçeşme Cd. No:14/A, Gümüşpala, Avcılar",
+   "telefon": "0212 694 10 49",
+   "slogan": "Sıcak servis, taze hazırlanan tatlılar",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#B4531C",
+    "vurgu": "#F2A93B",
+    "zemin": "#FFF8EC",
+    "yuzey": "#FFFFFF",
+    "yazi": "#3A1F10",
+    "soluk": "#7A5640",
+    "baslik_font": "Playfair Display",
+    "govde_font": "Manrope"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Künefeler",
+     "urunler": [
+      {
+       "ad": "Künefe (Tek Kişilik)",
+       "aciklama": "Tel kadayıf, hatay peyniri, şerbet",
+       "fiyat": 230,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Künefe (2 Kişilik)",
+       "aciklama": "Bol peynirli, sıcak servis",
+       "fiyat": 430
+      },
+      {
+       "ad": "Dondurmalı Künefe",
+       "aciklama": "Yanında vanilya dondurma",
+       "fiyat": 270
+      },
+      {
+       "ad": "Fıstıklı Künefe",
+       "aciklama": "Antep fıstığı serpilmiş",
+       "fiyat": 280,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Kaymaklı Künefe",
+       "aciklama": "Dana kaymak ile",
+       "fiyat": 280
+      }
+     ]
+    },
+    {
+     "ad": "Katmer & Baklava",
+     "urunler": [
+      {
+       "ad": "Antep Katmeri",
+       "aciklama": "Kaymak, fıstık, hamur",
+       "fiyat": 320
+      },
+      {
+       "ad": "Fıstıklı Baklava (4 dilim)",
+       "aciklama": "Tereyağlı, ince yufka",
+       "fiyat": 260
+      },
+      {
+       "ad": "Şöbiyet",
+       "aciklama": "Kaymaklı, fıstıklı",
+       "fiyat": 240
+      },
+      {
+       "ad": "Havuç Dilimi Baklava",
+       "aciklama": "Cevizli",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Sütlü Tatlılar",
+     "urunler": [
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırınlanmış",
+       "fiyat": 150
+      },
+      {
+       "ad": "Kazandibi",
+       "aciklama": "Karamelize",
+       "fiyat": 160
+      },
+      {
+       "ad": "Tavuk Göğsü",
+       "aciklama": "Tarçınlı",
+       "fiyat": 160
+      },
+      {
+       "ad": "Supangle",
+       "aciklama": "Bol çikolatalı",
+       "fiyat": 170
+      },
+      {
+       "ad": "Trileçe",
+       "aciklama": "Karamel sos",
+       "fiyat": 170
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Sahlep",
+       "aciklama": "Tarçınlı, sıcak",
+       "fiyat": 150
+      },
+      {
+       "ad": "Ayran",
+       "aciklama": "Köpüklü",
+       "fiyat": 60
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Ev yapımı",
+       "fiyat": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "kofteci-cengo",
+   "ad": "Köfteci Cengo",
+   "semt": "Gümüşpala",
+   "tur": "Köfteci",
+   "saat": "",
+   "adres": "Kuruçeşme Cd. No:10/B, Gümüşpala, Avcılar",
+   "telefon": "0539 949 30 30",
+   "slogan": "Köfte ve piyaz, ekmek arası ya da porsiyon",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#A32A1F",
+    "vurgu": "#F0B429",
+    "zemin": "#FFF6E5",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2A1410",
+    "soluk": "#6B4E45",
+    "baslik_font": "Oswald",
+    "govde_font": "Source Serif 4"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Köfteler",
+     "urunler": [
+      {
+       "ad": "Ekmek Arası Köfte",
+       "aciklama": "Izgara dana köfte, domates, biber",
+       "fiyat": 325,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Yarım Ekmek Köfte",
+       "aciklama": "Sade ya da soğanlı",
+       "fiyat": 260
+      },
+      {
+       "ad": "Porsiyon Köfte (6 adet)",
+       "aciklama": "Piyaz, biber, domates ile",
+       "fiyat": 455
+      },
+      {
+       "ad": "Porsiyon Köfte (8 adet)",
+       "aciklama": "Büyük porsiyon",
+       "fiyat": 560
+      },
+      {
+       "ad": "Kaşarlı Köfte",
+       "aciklama": "Kaşar dolgulu",
+       "fiyat": 520
+      }
+     ]
+    },
+    {
+     "ad": "Yanında",
+     "urunler": [
+      {
+       "ad": "Piyaz",
+       "aciklama": "Fasulye, soğan, yumurta, sumak",
+       "fiyat": 120
+      },
+      {
+       "ad": "Közlenmiş Biber & Domates",
+       "aciklama": "Köfte yanına",
+       "fiyat": 80
+      },
+      {
+       "ad": "Çoban Salata",
+       "aciklama": "Taze",
+       "fiyat": 140,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Patates Kızartması",
+       "aciklama": "Çıtır",
+       "fiyat": 150
+      },
+      {
+       "ad": "Pilav",
+       "aciklama": "Tereyağlı",
+       "fiyat": 100
+      }
+     ]
+    },
+    {
+     "ad": "Dürüm & Pide",
+     "urunler": [
+      {
+       "ad": "Köfte Dürüm",
+       "aciklama": "Lavaş, soğan, sumak",
+       "fiyat": 350
+      },
+      {
+       "ad": "Köfteli Pide",
+       "aciklama": "Kaşar eklenebilir",
+       "fiyat": 430
+      },
+      {
+       "ad": "Tavuk Dürüm",
+       "aciklama": "Izgara tavuk, marul",
+       "fiyat": 330
+      }
+     ]
+    },
+    {
+     "ad": "Çorba & Tatlı",
+     "urunler": [
+      {
+       "ad": "Mercimek Çorbası",
+       "aciklama": "Limonla",
+       "fiyat": 150
+      },
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırınlanmış",
+       "fiyat": 140
+      },
+      {
+       "ad": "Kemalpaşa Tatlısı",
+       "aciklama": "Kaymak ile",
+       "fiyat": 150
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Ayran",
+       "aciklama": "Soğuk",
+       "fiyat": 60
+      },
+      {
+       "ad": "Şalgam",
+       "aciklama": "Acılı ya da acısız",
+       "fiyat": 60
+      },
+      {
+       "ad": "Kola",
+       "aciklama": "33 cl kutu",
+       "fiyat": 70
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "semiha-sultan",
+   "ad": "Semiha Sultan Cafe",
+   "semt": "Gümüşpala",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Uygar Sk. No:12/A, Gümüşpala, Avcılar",
+   "telefon": "0535 495 14 45",
+   "slogan": "Mahalle kafesi, evde gibi",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#8E3B5B",
+    "vurgu": "#D4A373",
+    "zemin": "#FBF1F3",
+    "yuzey": "#FFFFFF",
+    "yazi": "#3B1F2B",
+    "soluk": "#7A5565",
+    "baslik_font": "Lora",
+    "govde_font": "Work Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Sultan Kahvaltıları",
+     "urunler": [
+      {
+       "ad": "Sultan Kahvaltı Tabağı",
+       "aciklama": "Üç peynir, zeytin, bal, kaymak, reçel, yumurta",
+       "fiyat": 420,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Köy Kahvaltısı (2 kişilik)",
+       "aciklama": "Sıcaklar, bal-kaymak, sınırsız çay",
+       "fiyat": 780
+      },
+      {
+       "ad": "Kaşarlı Mantarlı Omlet",
+       "aciklama": "Taze mantar, kaşar",
+       "fiyat": 260
+      },
+      {
+       "ad": "Pişi (6 adet)",
+       "aciklama": "Bal ya da pekmez ile",
+       "fiyat": 180
+      }
+     ]
+    },
+    {
+     "ad": "Ev Yemekleri",
+     "urunler": [
+      {
+       "ad": "Ev Mantısı",
+       "aciklama": "Yoğurt, tereyağlı sos",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Börek Tabağı",
+       "aciklama": "Günlük, patatesli ya da peynirli",
+       "fiyat": 260
+      },
+      {
+       "ad": "Tavuklu Makarna",
+       "aciklama": "Kremalı",
+       "fiyat": 310
+      },
+      {
+       "ad": "Tost Çeşitleri",
+       "aciklama": "Kaşar, sucuk ya da kavurma",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Pasta & Tatlı",
+     "urunler": [
+      {
+       "ad": "Frambuazlı Cheesecake",
+       "aciklama": "Ev yapımı",
+       "fiyat": 260
+      },
+      {
+       "ad": "Havuçlu Kek",
+       "aciklama": "Cevizli, krem peynir",
+       "fiyat": 200
+      },
+      {
+       "ad": "Sütlü Nuga Pasta",
+       "aciklama": "Dilim",
+       "fiyat": 250,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Profiterol",
+       "aciklama": "Çikolata sos",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Sıcak İçecekler",
+     "urunler": [
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Damla sakızlı seçmeli",
+       "fiyat": 110
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Bitki Çayı",
+       "aciklama": "Ihlamur, adaçayı, kuşburnu",
+       "fiyat": 90
+      },
+      {
+       "ad": "Sahlep",
+       "aciklama": "Tarçınlı",
+       "fiyat": 150
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk İçecekler",
+     "urunler": [
+      {
+       "ad": "Ev Yapımı Limonata",
+       "aciklama": "Taze",
+       "fiyat": 110
+      },
+      {
+       "ad": "Çilekli Milkshake",
+       "aciklama": "Dondurmalı",
+       "fiyat": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "kahve-divani",
+   "ad": "Kahve Divani",
+   "semt": "Gümüşpala",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Manolya Sk. No:2, Gümüşpala, Avcılar",
+   "telefon": "0532 550 72 17",
+   "slogan": "Çekirdekten fincana, her gün taze",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#4B2E1E",
+    "vurgu": "#B07D4F",
+    "zemin": "#F4ECE1",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2A1A11",
+    "soluk": "#6B5646",
+    "baslik_font": "DM Serif Display",
+    "govde_font": "Plus Jakarta Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Espresso Bazlı",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Doppio",
+       "aciklama": "Çift shot",
+       "fiyat": 110
+      },
+      {
+       "ad": "Americano",
+       "aciklama": "Uzun, yumuşak",
+       "fiyat": 120
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 150
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Flat White",
+       "aciklama": "Çift shot, ince süt",
+       "fiyat": 160
+      },
+      {
+       "ad": "Mocha",
+       "aciklama": "Çikolata, espresso",
+       "fiyat": 170,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Caramel Macchiato",
+       "aciklama": "Karamel sos",
+       "fiyat": 180
+      }
+     ]
+    },
+    {
+     "ad": "Demleme",
+     "urunler": [
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 130
+      },
+      {
+       "ad": "V60",
+       "aciklama": "Elle demleme, tek çekirdek",
+       "fiyat": 160,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Chemex (2 kişilik)",
+       "aciklama": "Temiz içimli",
+       "fiyat": 290
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Dibek Kahvesi",
+       "aciklama": "Köpüklü, kadife gibi",
+       "fiyat": 130
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk Kahveler",
+     "urunler": [
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 160
+      },
+      {
+       "ad": "Cold Brew",
+       "aciklama": "12 saat demlenmiş",
+       "fiyat": 160
+      },
+      {
+       "ad": "Frappe",
+       "aciklama": "Vanilya ya da karamel",
+       "fiyat": 180
+      },
+      {
+       "ad": "Espresso Tonic",
+       "aciklama": "Tonik su, limon",
+       "fiyat": 170,
+       "etiket": "Yeni"
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "urunler": [
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Frambuaz soslu",
+       "fiyat": 250
+      },
+      {
+       "ad": "Brownie",
+       "aciklama": "Ceviz",
+       "fiyat": 190
+      },
+      {
+       "ad": "Kurabiye",
+       "aciklama": "Gün içinde fırınlanır",
+       "fiyat": 90
+      },
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Espresso, mascarpone",
+       "fiyat": 250
+      }
+     ]
+    },
+    {
+     "ad": "Çay & Diğer",
+     "urunler": [
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Bitki Çayı",
+       "aciklama": "Seçili çeşitler",
+       "fiyat": 90
+      },
+      {
+       "ad": "Sıcak Çikolata",
+       "aciklama": "Bitter",
+       "fiyat": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "antepli-beyranci",
+   "ad": "Antepli Beyrancı",
+   "semt": "Gümüşpala",
+   "tur": "Kelle paça / beyran",
+   "saat": "24 saat",
+   "adres": "Gümüşpala Mah. E-5 yanyol No:184, Avcılar",
+   "telefon": "0212 590 10 79",
+   "slogan": "Gece gündüz sıcak, beyran ve paça",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#7A1F1F",
+    "vurgu": "#D1A23F",
+    "zemin": "#F8F1E7",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2D1B14",
+    "soluk": "#6A5448",
+    "baslik_font": "Barlow Condensed",
+    "govde_font": "Barlow"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Çorbalar",
+     "urunler": [
+      {
+       "ad": "Beyran Çorbası",
+       "aciklama": "Antep usulü, kuzu eti, pirinç, sarımsak, acı biber",
+       "fiyat": 330,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Kelle Paça",
+       "aciklama": "Sirke ve sarımsak ile",
+       "fiyat": 300
+      },
+      {
+       "ad": "İşkembe Çorbası",
+       "aciklama": "Sarımsaklı, sirkeli",
+       "fiyat": 270
+      },
+      {
+       "ad": "Mercimek Çorbası",
+       "aciklama": "Limonla",
+       "fiyat": 140
+      },
+      {
+       "ad": "Yayla Çorbası",
+       "aciklama": "Naneli",
+       "fiyat": 160
+      }
+     ]
+    },
+    {
+     "ad": "Izgara & Ciğer",
+     "urunler": [
+      {
+       "ad": "Kuzu Ciğer",
+       "aciklama": "Sumaklı soğan, lavaş",
+       "fiyat": 520
+      },
+      {
+       "ad": "Ciğer Dürüm",
+       "aciklama": "Közde",
+       "fiyat": 340
+      },
+      {
+       "ad": "Kuzu Şiş",
+       "aciklama": "Pilav ile",
+       "fiyat": 600
+      },
+      {
+       "ad": "Adana Kebap",
+       "aciklama": "Acılı",
+       "fiyat": 480,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Gece Menüsü",
+     "urunler": [
+      {
+       "ad": "Kelle Söğüş",
+       "aciklama": "Dil, beyin, göz, sirke ve sarımsak",
+       "fiyat": 380
+      },
+      {
+       "ad": "Paça Tavası",
+       "aciklama": "Tereyağlı, çıtır",
+       "fiyat": 330
+      },
+      {
+       "ad": "Sıcak Sandviç (Kokoreç)",
+       "aciklama": "Yarım ekmek",
+       "fiyat": 300
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Gece kahvaltısı",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Yanında",
+     "urunler": [
+      {
+       "ad": "Pilav",
+       "aciklama": "Tereyağlı",
+       "fiyat": 100
+      },
+      {
+       "ad": "Turşu Tabağı",
+       "aciklama": "Karışık",
+       "fiyat": 100
+      },
+      {
+       "ad": "Közlenmiş Biber & Domates",
+       "aciklama": "Yanında",
+       "fiyat": 90
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Ayran",
+       "aciklama": "Köpüklü",
+       "fiyat": 60
+      },
+      {
+       "ad": "Şalgam",
+       "aciklama": "Acılı ya da acısız",
+       "fiyat": 60
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Kola",
+       "aciklama": "Kutu",
+       "fiyat": 70
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pasa-durum",
+   "ad": "Paşa Dürüm Evi",
+   "semt": "Gümüşpala",
+   "tur": "Dürüm",
+   "saat": "",
+   "adres": "Kuruçeşme Cd. Gayretli Sk. No:4 Dük:1, Gümüşpala, Avcılar",
+   "telefon": "0212 590 00 14",
+   "slogan": "Lavaş içinde sıcak sıcak",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#C2410C",
+    "vurgu": "#FACC15",
+    "zemin": "#FFF9EF",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2B1B0E",
+    "soluk": "#735A3F",
+    "baslik_font": "Archivo",
+    "govde_font": "Rubik"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Dürümler",
+     "urunler": [
+      {
+       "ad": "Tavuk Dürüm",
+       "aciklama": "Izgara tavuk, marul, turşu, sos",
+       "fiyat": 310
+      },
+      {
+       "ad": "Et Döner Dürüm",
+       "aciklama": "Dana et, soğan, domates",
+       "fiyat": 400,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Adana Dürüm",
+       "aciklama": "Acılı, sumaklı soğan",
+       "fiyat": 390,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Köfte Dürüm",
+       "aciklama": "Izgara köfte",
+       "fiyat": 350
+      },
+      {
+       "ad": "Ciğer Dürüm",
+       "aciklama": "Kuzu ciğer",
+       "fiyat": 360
+      },
+      {
+       "ad": "Kaşarlı Tavuk Dürüm",
+       "aciklama": "Eritilmiş kaşar",
+       "fiyat": 340
+      }
+     ]
+    },
+    {
+     "ad": "Porsiyonlar",
+     "urunler": [
+      {
+       "ad": "Tavuk Döner Porsiyon",
+       "aciklama": "Pilav, salata",
+       "fiyat": 390
+      },
+      {
+       "ad": "Et Döner Porsiyon",
+       "aciklama": "Pilav, közlenmiş biber",
+       "fiyat": 520
+      },
+      {
+       "ad": "İskender",
+       "aciklama": "Yoğurt, tereyağlı domates sos",
+       "fiyat": 560
+      },
+      {
+       "ad": "Beyti Sarma",
+       "aciklama": "Lavaş sarmalı, yoğurt",
+       "fiyat": 580
+      }
+     ]
+    },
+    {
+     "ad": "Menüler",
+     "urunler": [
+      {
+       "ad": "Dürüm Menü",
+       "aciklama": "Dürüm, patates, ayran",
+       "fiyat": 390
+      },
+      {
+       "ad": "Çift Dürüm Menü",
+       "aciklama": "İki dürüm, patates, iki içecek",
+       "fiyat": 690
+      }
+     ]
+    },
+    {
+     "ad": "Yan Ürünler",
+     "urunler": [
+      {
+       "ad": "Patates Kızartması",
+       "aciklama": "Çıtır",
+       "fiyat": 150
+      },
+      {
+       "ad": "Çoban Salata",
+       "aciklama": "Taze",
+       "fiyat": 130,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Soğan Halkası",
+       "aciklama": "Sos ile",
+       "fiyat": 150
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Ayran",
+       "aciklama": "Köpüklü",
+       "fiyat": 60
+      },
+      {
+       "ad": "Şalgam",
+       "aciklama": "Acılı ya da acısız",
+       "fiyat": 60
+      },
+      {
+       "ad": "Kola",
+       "aciklama": "Kutu",
+       "fiyat": 70
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fazele",
+   "ad": "Cafe Fazele Coffee & More",
+   "semt": "Gümüşpala",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Yeni Yuva Sk. No:31/A, Gümüşpala, Avcılar",
+   "telefon": "0545 856 05 72",
+   "slogan": "Kahve ve daha fazlası",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#4E6E58",
+    "vurgu": "#D98E73",
+    "zemin": "#F5F7F2",
+    "yuzey": "#FFFFFF",
+    "yazi": "#1F2D24",
+    "soluk": "#5A6B60",
+    "baslik_font": "Fraunces",
+    "govde_font": "Nunito Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Fazele Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Fazele Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, domates, salatalık, reçel, yumurta",
+       "fiyat": 380,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Avokadolu Tost",
+       "aciklama": "Poşe yumurta, kepekli ekmek",
+       "fiyat": 320,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Yulaf Bowl",
+       "aciklama": "Meyve, bal, badem",
+       "fiyat": 240,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağında",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Coffee",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Flat White",
+       "aciklama": "Ince süt",
+       "fiyat": 160
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 120
+      },
+      {
+       "ad": "Fındıklı Latte",
+       "aciklama": "Fındık şurubu",
+       "fiyat": 170,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Daha Fazlası",
+     "urunler": [
+      {
+       "ad": "Peynirli Poğaça",
+       "aciklama": "Taze fırın",
+       "fiyat": 90
+      },
+      {
+       "ad": "Kaşarlı Bagel",
+       "aciklama": "Krem peynir, domates",
+       "fiyat": 220
+      },
+      {
+       "ad": "Mini Pizza",
+       "aciklama": "Sucuk ya da sebzeli",
+       "fiyat": 260
+      },
+      {
+       "ad": "Patates Tabağı",
+       "aciklama": "Baharatlı",
+       "fiyat": 170
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "urunler": [
+      {
+       "ad": "Limonlu Cheesecake",
+       "aciklama": "Taze limon kabuğu",
+       "fiyat": 250
+      },
+      {
+       "ad": "Kruvasan",
+       "aciklama": "Tereyağlı",
+       "fiyat": 140
+      },
+      {
+       "ad": "Elmalı Turta",
+       "aciklama": "Tarçınlı",
+       "fiyat": 220
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk",
+     "urunler": [
+      {
+       "ad": "Çilekli Limonata",
+       "aciklama": "Taze çilek",
+       "fiyat": 130
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 160
+      },
+      {
+       "ad": "Smoothie (Muz-Çilek)",
+       "aciklama": "Yoğurtlu",
+       "fiyat": 180
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cafe-mert",
+   "ad": "Cafe Mert",
+   "semt": "Gümüşpala",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Kaynana Sk. No:12, Gümüşpala, Avcılar",
+   "telefon": "0555 563 26 40",
+   "slogan": "Mahallenin kahve molası",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#2F3E75",
+    "vurgu": "#F2B84B",
+    "zemin": "#F6F7FB",
+    "yuzey": "#FFFFFF",
+    "yazi": "#1B2140",
+    "soluk": "#565E80",
+    "baslik_font": "Poppins",
+    "govde_font": "Nunito Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Mert'in Tostları",
+     "urunler": [
+      {
+       "ad": "Kaşarlı Tost",
+       "aciklama": "Kalın dilim",
+       "fiyat": 190
+      },
+      {
+       "ad": "Sucuklu Tost",
+       "aciklama": "Dana sucuk, kaşar",
+       "fiyat": 230
+      },
+      {
+       "ad": "Mert Special Tost",
+       "aciklama": "Sucuk, kaşar, mantar, turşu",
+       "fiyat": 270,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Hellimli Tost",
+       "aciklama": "Domates, roka",
+       "fiyat": 240,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Hafif Yemekler",
+     "urunler": [
+      {
+       "ad": "Tavuk Wrap",
+       "aciklama": "Marul, domates, ranch",
+       "fiyat": 260
+      },
+      {
+       "ad": "Makarna (Arrabbiata)",
+       "aciklama": "Domates, acı biber",
+       "fiyat": 250,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Çıtır Tavuk Menü",
+       "aciklama": "Patates, içecek",
+       "fiyat": 330
+      },
+      {
+       "ad": "Tavuk Salata",
+       "aciklama": "Mısır, marul, çıtır tavuk",
+       "fiyat": 290
+      }
+     ]
+    },
+    {
+     "ad": "Sıcak İçecekler",
+     "urunler": [
+      {
+       "ad": "Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 140
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 140
+      },
+      {
+       "ad": "Sıcak Çikolata",
+       "aciklama": "Krema",
+       "fiyat": 160
+      },
+      {
+       "ad": "Nescafe (Sütlü)",
+       "aciklama": "Klasik",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk İçecekler",
+     "urunler": [
+      {
+       "ad": "Buzlu Çay (Şeftali)",
+       "aciklama": "Ev yapımı",
+       "fiyat": 90
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Naneli",
+       "fiyat": 100
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 150
+      },
+      {
+       "ad": "Milkshake (Çikolata)",
+       "aciklama": "Dondurmalı",
+       "fiyat": 180
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Waffle",
+       "aciklama": "Çikolata, muz, çilek",
+       "fiyat": 320
+      },
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Espresso",
+       "fiyat": 240
+      },
+      {
+       "ad": "Brownie",
+       "aciklama": "Sıcak servis",
+       "fiyat": 180
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mis-tas-firin",
+   "ad": "Mis Taş Fırın & Cafe",
+   "semt": "Gümüşpala",
+   "tur": "Fırın / kafe",
+   "saat": "",
+   "adres": "Gümüşpala Cd. No:47, Avcılar",
+   "telefon": "",
+   "slogan": "Taş fırında, sabah sabah",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#9A5B25",
+    "vurgu": "#E0B060",
+    "zemin": "#FBF3E4",
+    "yuzey": "#FFFFFF",
+    "yazi": "#35200F",
+    "soluk": "#75583E",
+    "baslik_font": "Young Serif",
+    "govde_font": "Outfit"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Fırın Ürünleri",
+     "urunler": [
+      {
+       "ad": "Taş Fırın Ekmek",
+       "aciklama": "Günlük",
+       "fiyat": 25
+      },
+      {
+       "ad": "Simit",
+       "aciklama": "Susamlı",
+       "fiyat": 25
+      },
+      {
+       "ad": "Poğaça (Peynirli)",
+       "aciklama": "Sıcak",
+       "fiyat": 45
+      },
+      {
+       "ad": "Açma",
+       "aciklama": "Tereyağlı",
+       "fiyat": 40
+      },
+      {
+       "ad": "Börek (Dilim)",
+       "aciklama": "Kıymalı ya da peynirli",
+       "fiyat": 120
+      },
+      {
+       "ad": "Sarımsaklı Pide",
+       "aciklama": "Fırından",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Fırın Kahvaltısı",
+       "aciklama": "Peynir, zeytin, bal, sıcak ekmek",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağlı",
+       "fiyat": 220
+      },
+      {
+       "ad": "Sucuklu Yumurta",
+       "aciklama": "Dana sucuk",
+       "fiyat": 230
+      },
+      {
+       "ad": "Kaşarlı Simit Tost",
+       "aciklama": "Simit içinde",
+       "fiyat": 190
+      }
+     ]
+    },
+    {
+     "ad": "Pide & Lahmacun",
+     "urunler": [
+      {
+       "ad": "Lahmacun",
+       "aciklama": "İnce hamur, limon, maydanoz",
+       "fiyat": 130
+      },
+      {
+       "ad": "Kıymalı Pide",
+       "aciklama": "Taş fırın",
+       "fiyat": 320
+      },
+      {
+       "ad": "Kaşarlı Pide",
+       "aciklama": "Eritilmiş kaşar",
+       "fiyat": 300
+      },
+      {
+       "ad": "Kuşbaşılı Pide",
+       "aciklama": "Dana kuşbaşı",
+       "fiyat": 420
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı & Pasta",
+     "urunler": [
+      {
+       "ad": "Fırın Sütlaç",
+       "aciklama": "Taş fırında",
+       "fiyat": 150
+      },
+      {
+       "ad": "Baklava (4 dilim)",
+       "aciklama": "Tereyağlı",
+       "fiyat": 240
+      },
+      {
+       "ad": "Kuru Pasta (100 g)",
+       "aciklama": "Karışık",
+       "fiyat": 110
+      },
+      {
+       "ad": "Revani",
+       "aciklama": "Şerbetli",
+       "fiyat": 130
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 120
+      },
+      {
+       "ad": "Ayran",
+       "aciklama": "Soğuk",
+       "fiyat": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "life-station",
+   "ad": "Life Station Cafe",
+   "semt": "Avcılar",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Merkez Cami Sk. No:1, Avcılar",
+   "telefon": "0212 420 02 45",
+   "slogan": "Merkezde kısa bir durak",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#0F766E",
+    "vurgu": "#F59E0B",
+    "zemin": "#F0FAF8",
+    "yuzey": "#FFFFFF",
+    "yazi": "#10302D",
+    "soluk": "#4B6B67",
+    "baslik_font": "Outfit",
+    "govde_font": "Lora"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Güne Başla",
+     "urunler": [
+      {
+       "ad": "Hızlı Kahvaltı",
+       "aciklama": "Peynir, zeytin, yumurta, reçel, çay",
+       "fiyat": 270
+      },
+      {
+       "ad": "Omlet (Kaşarlı)",
+       "aciklama": "Tereyağında",
+       "fiyat": 220
+      },
+      {
+       "ad": "Simit & Peynir Tabağı",
+       "aciklama": "Taze simit, beyaz peynir, domates",
+       "fiyat": 190
+      },
+      {
+       "ad": "Yulaflı Pancake (3 adet)",
+       "aciklama": "Bal, muz",
+       "fiyat": 260,
+       "etiket": "Yeni"
+      }
+     ]
+    },
+    {
+     "ad": "İstasyon Sandviçleri",
+     "urunler": [
+      {
+       "ad": "Tavuklu Club Sandviç",
+       "aciklama": "Izgara tavuk, hindi füme, marul, üç kat ekmek",
+       "fiyat": 320
+      },
+      {
+       "ad": "Köfteli Sandviç",
+       "aciklama": "Dana köfte, turşu",
+       "fiyat": 300
+      },
+      {
+       "ad": "Peynirli Panini",
+       "aciklama": "Mozzarella, domates, fesleğen",
+       "fiyat": 260,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Hindi Füme Tost",
+       "aciklama": "Kaşar ile",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Ana Yemek",
+     "urunler": [
+      {
+       "ad": "Tavuk Fajita",
+       "aciklama": "Renkli biber, tortilla",
+       "fiyat": 350
+      },
+      {
+       "ad": "Mantı",
+       "aciklama": "Yoğurt, tereyağı, kırmızı biber",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Fettuccine Alfredo",
+       "aciklama": "Mantarlı, kremalı",
+       "fiyat": 330
+      },
+      {
+       "ad": "Hamburger",
+       "aciklama": "Dana köfte, cheddar",
+       "fiyat": 320
+      }
+     ]
+    },
+    {
+     "ad": "Kahve İstasyonu",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 150
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 120
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk & Tatlı",
+     "urunler": [
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 160
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Naneli",
+       "fiyat": 110
+      },
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Böğürtlen sos",
+       "fiyat": 250
+      },
+      {
+       "ad": "Brownie",
+       "aciklama": "Ceviz",
+       "fiyat": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "saklibahce",
+   "ad": "Saklıbahçe Cafe Bistro",
+   "semt": "Avcılar",
+   "tur": "Kafe / bistro",
+   "saat": "",
+   "adres": "Öğretmenler Cd. No:49/A, Ambarlı, Avcılar",
+   "telefon": "0212 694 37 20",
+   "slogan": "Ağaçların altında kahvaltı",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#3F6B3A",
+    "vurgu": "#C9A227",
+    "zemin": "#F4F6EC",
+    "yuzey": "#FFFFFF",
+    "yazi": "#1E2E1B",
+    "soluk": "#5A6B52",
+    "baslik_font": "Lora",
+    "govde_font": "Work Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Bahçe Kahvaltısı",
+     "urunler": [
+      {
+       "ad": "Serpme Kahvaltı (2 kişilik)",
+       "aciklama": "Küçük tabaklar, sıcaklar, çay",
+       "fiyat": 820,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Bahçe Kahvaltı Tabağı (tek kişilik)",
+       "aciklama": "Peynir, zeytin, bal, kaymak, yumurta",
+       "fiyat": 400
+      },
+      {
+       "ad": "Köy Menemeni",
+       "aciklama": "Bakır sahan",
+       "fiyat": 250
+      },
+      {
+       "ad": "Mıhlama",
+       "aciklama": "Kaşar, mısır unu, tereyağı",
+       "fiyat": 280
+      },
+      {
+       "ad": "Kuymak",
+       "aciklama": "Trabzon peyniri ile",
+       "fiyat": 290,
+       "etiket": "Yeni"
+      }
+     ]
+    },
+    {
+     "ad": "Sıcaklar",
+     "urunler": [
+      {
+       "ad": "Sahanda Sucuk",
+       "aciklama": "Dana sucuk, yumurta",
+       "fiyat": 270
+      },
+      {
+       "ad": "Börek Çeşitleri",
+       "aciklama": "Peynirli ve kıymalı",
+       "fiyat": 240
+      },
+      {
+       "ad": "Kaşarlı Gözleme",
+       "aciklama": "Odun ateşinde",
+       "fiyat": 200,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Patatesli Gözleme",
+       "aciklama": "Baharatlı",
+       "fiyat": 190
+      }
+     ]
+    },
+    {
+     "ad": "Bistro",
+     "urunler": [
+      {
+       "ad": "Bistro Salata",
+       "aciklama": "Mevsim yeşillikleri, narenciye sos",
+       "fiyat": 270,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Tavuk Wrap",
+       "aciklama": "Izgara tavuk, sos",
+       "fiyat": 280
+      },
+      {
+       "ad": "Bahçe Makarna",
+       "aciklama": "Kuru domates, roka",
+       "fiyat": 290
+      },
+      {
+       "ad": "Köfte Tabağı",
+       "aciklama": "Pilav, közlenmiş biber",
+       "fiyat": 420
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Ev Yapımı Elmalı Turta",
+       "aciklama": "Tarçın, dondurma",
+       "fiyat": 220
+      },
+      {
+       "ad": "Kabak Tatlısı",
+       "aciklama": "Tahin, ceviz",
+       "fiyat": 190
+      },
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırınlanmış",
+       "fiyat": 160
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Demlik Çay",
+       "aciklama": "İki kişilik",
+       "fiyat": 110
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 120
+      },
+      {
+       "ad": "Taze Sıkma Portakal",
+       "aciklama": "Mevsimlik",
+       "fiyat": 150
+      },
+      {
+       "ad": "Ev Limonatası",
+       "aciklama": "Naneli",
+       "fiyat": 110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fabbrica",
+   "ad": "Fabbrica Cafe & Bar",
+   "semt": "Avcılar",
+   "tur": "Kafe / bar",
+   "saat": "",
+   "adres": "Harmanyeri Sk. No:8, Avcılar",
+   "telefon": "0212 590 81 81",
+   "slogan": "Gündüz kafe, akşam bar-bistro",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#E4572E",
+    "vurgu": "#F2A541",
+    "zemin": "#17181A",
+    "yuzey": "#232528",
+    "yazi": "#F1EFEA",
+    "soluk": "#B3B6BA",
+    "baslik_font": "Space Grotesk",
+    "govde_font": "Work Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Bistro Tabakları",
+     "urunler": [
+      {
+       "ad": "Smash Burger",
+       "aciklama": "Çift köfte, cheddar, turşu, özel sos",
+       "fiyat": 390,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Tavuk Burger",
+       "aciklama": "Çıtır fileto, coleslaw",
+       "fiyat": 340
+      },
+      {
+       "ad": "Fabbrica Pizza",
+       "aciklama": "Mozzarella, sucuk, biber",
+       "fiyat": 380
+      },
+      {
+       "ad": "Margherita Pizza",
+       "aciklama": "Domates, mozzarella, fesleğen",
+       "fiyat": 320,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Köri Soslu Tavuk",
+       "aciklama": "Pilav",
+       "fiyat": 360,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Atıştırmalık",
+     "urunler": [
+      {
+       "ad": "Buffalo Kanat",
+       "aciklama": "Acı sos, ranch",
+       "fiyat": 340,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Parmak Patates",
+       "aciklama": "Parmesanlı",
+       "fiyat": 180
+      },
+      {
+       "ad": "Nachos",
+       "aciklama": "Peynir sosu, jalapeno",
+       "fiyat": 270
+      },
+      {
+       "ad": "Soğan Halkası",
+       "aciklama": "Özel sos",
+       "fiyat": 180
+      },
+      {
+       "ad": "Mozzarella Stick",
+       "aciklama": "Domates sos",
+       "fiyat": 240,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Mocktail",
+     "urunler": [
+      {
+       "ad": "Blue Lagoon (Alkolsüz)",
+       "aciklama": "Mavi curacao şurubu, limon, soda",
+       "fiyat": 230
+      },
+      {
+       "ad": "Pina Colada (Alkolsüz)",
+       "aciklama": "Ananas, hindistan cevizi",
+       "fiyat": 240
+      },
+      {
+       "ad": "Mojito (Alkolsüz)",
+       "aciklama": "Taze nane, misket limonu",
+       "fiyat": 220,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Strawberry Cooler",
+       "aciklama": "Çilek, limon, soda",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Kahve",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Americano",
+       "aciklama": "Uzun içim",
+       "fiyat": 120
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Frambuaz",
+       "fiyat": 260
+      },
+      {
+       "ad": "Brownie & Dondurma",
+       "aciklama": "Sıcak",
+       "fiyat": 240
+      },
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Mascarpone",
+       "fiyat": 250
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iv-papel",
+   "ad": "IV Papel Cafe Restaurant",
+   "semt": "Avcılar",
+   "tur": "Kafe / restoran",
+   "saat": "",
+   "adres": "Cumhuriyet Cd. No:21, Ambarlı, Avcılar",
+   "telefon": "0212 695 56 95",
+   "slogan": "Masada sofra, yemekte sohbet",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#6B2D5C",
+    "vurgu": "#D4A017",
+    "zemin": "#FAF4F8",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2E1A29",
+    "soluk": "#6D5668",
+    "baslik_font": "Cormorant Garamond",
+    "govde_font": "Manrope"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Çorba & Başlangıç",
+     "urunler": [
+      {
+       "ad": "Günün Çorbası",
+       "aciklama": "Taze",
+       "fiyat": 160
+      },
+      {
+       "ad": "Humus",
+       "aciklama": "Pastırma ile servis edilir",
+       "fiyat": 190
+      },
+      {
+       "ad": "Çoban Salata",
+       "aciklama": "Domates, salatalık, biber, soğan",
+       "fiyat": 170,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Sigara Böreği",
+       "aciklama": "Beş adet",
+       "fiyat": 210
+      },
+      {
+       "ad": "Atom",
+       "aciklama": "Yoğurtlu, acılı",
+       "fiyat": 180,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Ana Yemekler",
+     "urunler": [
+      {
+       "ad": "Tavuk Çökertme",
+       "aciklama": "Çıtır patates, yoğurt, sos",
+       "fiyat": 380,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Dana Antrikot",
+       "aciklama": "Sebze, patates",
+       "fiyat": 750
+      },
+      {
+       "ad": "Karışık Izgara",
+       "aciklama": "Kebap, köfte, tavuk",
+       "fiyat": 680
+      },
+      {
+       "ad": "Kremalı Mantarlı Tavuk",
+       "aciklama": "Pilav",
+       "fiyat": 390
+      },
+      {
+       "ad": "Beyti Sarma",
+       "aciklama": "Lavaş, yoğurt, domates sos",
+       "fiyat": 560
+      },
+      {
+       "ad": "Levrek Izgara",
+       "aciklama": "Roka, limon",
+       "fiyat": 620
+      }
+     ]
+    },
+    {
+     "ad": "Makarna & Pizza",
+     "urunler": [
+      {
+       "ad": "Penne Arrabbiata",
+       "aciklama": "Domates, sarımsak, acı biber",
+       "fiyat": 290,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Fettuccine Alfredo",
+       "aciklama": "Kremalı",
+       "fiyat": 330
+      },
+      {
+       "ad": "Karışık Pizza",
+       "aciklama": "Sucuk, mantar, biber",
+       "fiyat": 380
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Künefe",
+       "aciklama": "Sıcak",
+       "fiyat": 240
+      },
+      {
+       "ad": "Sufle",
+       "aciklama": "Dondurma ile",
+       "fiyat": 270
+      },
+      {
+       "ad": "Profiterol",
+       "aciklama": "Çikolata",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "İçecek",
+     "urunler": [
+      {
+       "ad": "Demlik Çay",
+       "aciklama": "Tek kişilik",
+       "fiyat": 100
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 110
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Ayran",
+       "aciklama": "Soğuk",
+       "fiyat": 60
+      },
+      {
+       "ad": "Naneli Limonata",
+       "aciklama": "Ev yapımı",
+       "fiyat": 110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "lobi",
+   "ad": "Lobi Cafe",
+   "semt": "Avcılar",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Çiğdem Cd. No:53, Avcılar",
+   "telefon": "0545 786 20 21",
+   "slogan": "Çiğdem Caddesi'nde buluşma noktası",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#A35505",
+    "vurgu": "#1F6F8B",
+    "zemin": "#FDF6EC",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2C1D0D",
+    "soluk": "#6F5A44",
+    "baslik_font": "Bricolage Grotesque",
+    "govde_font": "Nunito Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Lobi Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Lobi Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, domates, yumurta, çay",
+       "fiyat": 390
+      },
+      {
+       "ad": "Sucuklu Menemen",
+       "aciklama": "Dana sucuk",
+       "fiyat": 270
+      },
+      {
+       "ad": "Beyaz Peynirli Omlet",
+       "aciklama": "Maydanozlu",
+       "fiyat": 210
+      },
+      {
+       "ad": "Kaşarlı Tost",
+       "aciklama": "Kalın dilim",
+       "fiyat": 200
+      }
+     ]
+    },
+    {
+     "ad": "Sandviç & Wrap",
+     "urunler": [
+      {
+       "ad": "Dana Jambonlu Sandviç",
+       "aciklama": "Kaşar, marul",
+       "fiyat": 260
+      },
+      {
+       "ad": "Tavuklu Caesar Wrap",
+       "aciklama": "Parmesan, marul",
+       "fiyat": 280
+      },
+      {
+       "ad": "Ton Balıklı Tost",
+       "aciklama": "Mısır, kaşar",
+       "fiyat": 240
+      },
+      {
+       "ad": "Falafel Wrap",
+       "aciklama": "Humus, turşu",
+       "fiyat": 250,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Sıcak Mutfak",
+     "urunler": [
+      {
+       "ad": "Hamburger",
+       "aciklama": "Dana köfte",
+       "fiyat": 330
+      },
+      {
+       "ad": "Spagetti Bolonez",
+       "aciklama": "Kıymalı domates sos",
+       "fiyat": 300
+      },
+      {
+       "ad": "Ev Mantısı",
+       "aciklama": "Yoğurt",
+       "fiyat": 340
+      },
+      {
+       "ad": "Pilav Üstü Tavuk",
+       "aciklama": "Mantar sos",
+       "fiyat": 290
+      }
+     ]
+    },
+    {
+     "ad": "Kahveler",
+     "urunler": [
+      {
+       "ad": "Americano",
+       "aciklama": "Uzun",
+       "fiyat": 120
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Mocha",
+       "aciklama": "Çikolata",
+       "fiyat": 170
+      },
+      {
+       "ad": "Caramel Latte",
+       "aciklama": "Karamel sos",
+       "fiyat": 170
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk",
+     "urunler": [
+      {
+       "ad": "Ice Mocha",
+       "aciklama": "Buzlu",
+       "fiyat": 180
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Naneli",
+       "fiyat": 110
+      },
+      {
+       "ad": "Frozen Çilek",
+       "aciklama": "Buzlu meyve",
+       "fiyat": 190
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "San Sebastian",
+       "aciklama": "Akışkan",
+       "fiyat": 300
+      },
+      {
+       "ad": "Waffle",
+       "aciklama": "Meyveli",
+       "fiyat": 330
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "lumiere",
+   "ad": "cafe Lumiere",
+   "semt": "Avcılar",
+   "tur": "Kore kafesi",
+   "saat": "",
+   "adres": "Çiğdem Cd. No:52G, Avcılar",
+   "telefon": "0212 695 95 15",
+   "slogan": "Seul'den bir köşe, Çiğdem Caddesi'nde",
+   "diller": [
+    "tr",
+    "en"
+   ],
+   "tema": {
+    "ana": "#C2416B",
+    "vurgu": "#7FB7A4",
+    "zemin": "#FFF5F7",
+    "yuzey": "#FFFFFF",
+    "yazi": "#3A1A26",
+    "soluk": "#7B5563",
+    "baslik_font": "Quicksand",
+    "govde_font": "Nunito Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Bingsu",
+     "ad2": "Shaved Ice",
+     "urunler": [
+      {
+       "ad": "Klasik Bingsu",
+       "ad2": "Classic Bingsu",
+       "aciklama": "Süt buzu, tatlı kırmızı fasulye, mochi",
+       "fiyat": 290,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Çilekli Bingsu",
+       "ad2": "Strawberry Bingsu",
+       "aciklama": "Süt buzu, taze çilek, çilek sos",
+       "fiyat": 310
+      },
+      {
+       "ad": "Mango Bingsu",
+       "ad2": "Mango Bingsu",
+       "aciklama": "Mango küp, mango sos",
+       "fiyat": 320,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Oreo Bingsu",
+       "ad2": "Oreo Bingsu",
+       "aciklama": "Kurabiye parçaları, çikolata sos",
+       "fiyat": 300
+      }
+     ]
+    },
+    {
+     "ad": "Kore Sokak Lezzetleri",
+     "ad2": "Korean Street Food",
+     "urunler": [
+      {
+       "ad": "Tteokbokki",
+       "ad2": "Tteokbokki",
+       "aciklama": "Pirinç keki, gochujang sos",
+       "fiyat": 280,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Peynirli Tteokbokki",
+       "ad2": "Cheesy Tteokbokki",
+       "aciklama": "Mozzarella ile",
+       "fiyat": 320,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Kimbap",
+       "ad2": "Kimbap",
+       "aciklama": "Pirinç, sebze, yumurta, deniz yosunu",
+       "fiyat": 260
+      },
+      {
+       "ad": "Mandu (6 adet)",
+       "ad2": "Mandu (6 pcs)",
+       "aciklama": "Sebze ya da tavuk dolgulu",
+       "fiyat": 240
+      },
+      {
+       "ad": "Kore Usulü Çıtır Tavuk",
+       "ad2": "Korean Fried Chicken",
+       "aciklama": "Tatlı acı sos",
+       "fiyat": 360,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Kore Tostu",
+     "ad2": "Korean Toast",
+     "urunler": [
+      {
+       "ad": "Gilgeori Tost",
+       "ad2": "Gilgeori Toast",
+       "aciklama": "Lahana, yumurta, tatlı sos",
+       "fiyat": 220
+      },
+      {
+       "ad": "Jambonlu Kaşarlı Kore Tostu",
+       "ad2": "Ham and Cheese Korean Toast",
+       "aciklama": "Yumurtalı",
+       "fiyat": 250
+      },
+      {
+       "ad": "Tavuklu Kore Tostu",
+       "ad2": "Chicken Korean Toast",
+       "aciklama": "Mayonez, tatlı sos",
+       "fiyat": 270
+      }
+     ]
+    },
+    {
+     "ad": "Kore Kahvaltısı",
+     "ad2": "Korean Breakfast",
+     "urunler": [
+      {
+       "ad": "Kore Kahvaltı Seti",
+       "ad2": "Korean Breakfast Set",
+       "aciklama": "Pirinç, yumurta, kimchi, deniz yosunu",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Bibimbap",
+       "ad2": "Bibimbap",
+       "aciklama": "Sebzeli, yumurtalı, gochujang",
+       "fiyat": 360,
+       "etiket": "Acı"
+      }
+     ]
+    },
+    {
+     "ad": "Bubble Tea",
+     "urunler": [
+      {
+       "ad": "Taro Bubble Tea",
+       "ad2": "Taro Bubble Tea",
+       "aciklama": "Taro, tapyoka inciler",
+       "fiyat": 190
+      },
+      {
+       "ad": "Çilekli Bubble Tea",
+       "ad2": "Strawberry Bubble Tea",
+       "aciklama": "Taze çilek",
+       "fiyat": 190
+      },
+      {
+       "ad": "Brown Sugar Milk Tea",
+       "ad2": "Brown Sugar Milk Tea",
+       "aciklama": "Karamelize şeker, süt",
+       "fiyat": 200,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Matcha Latte",
+       "ad2": "Matcha Latte",
+       "aciklama": "Japon matcha",
+       "fiyat": 180
+      }
+     ],
+     "ad2": "Bubble Tea"
+    }
+   ]
+  },
+  {
+   "slug": "cafe-zade",
+   "ad": "Cafe Zade",
+   "semt": "Avcılar",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Marmara Cd. Genç İş Merkezi D:1, Avcılar",
+   "telefon": "0212 509 50 56",
+   "slogan": "Zade ile günün tadı",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#5D4037",
+    "vurgu": "#26A69A",
+    "zemin": "#F7F2EE",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2B211D",
+    "soluk": "#6B5C54",
+    "baslik_font": "Libre Baskerville",
+    "govde_font": "Raleway"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Sabah",
+     "urunler": [
+      {
+       "ad": "Zade Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, bal, reçel, yumurta",
+       "fiyat": 400
+      },
+      {
+       "ad": "Peynirli Omlet",
+       "aciklama": "Beyaz peynir, maydanoz",
+       "fiyat": 220
+      },
+      {
+       "ad": "Pankek (3 adet)",
+       "aciklama": "Akçaağaç şurubu, meyve",
+       "fiyat": 260
+      },
+      {
+       "ad": "Simit Seti",
+       "aciklama": "Peynir, domates",
+       "fiyat": 190
+      }
+     ]
+    },
+    {
+     "ad": "Öğle Arası",
+     "urunler": [
+      {
+       "ad": "Tavuk Penne",
+       "aciklama": "Krema ve mantar",
+       "fiyat": 310
+      },
+      {
+       "ad": "Köfteli Sandviç",
+       "aciklama": "Dana köfte",
+       "fiyat": 290
+      },
+      {
+       "ad": "Tavuklu Salata",
+       "aciklama": "Mısır, marul, ranch",
+       "fiyat": 280
+      },
+      {
+       "ad": "Pizza (Küçük)",
+       "aciklama": "Sucuklu ya da sebzeli",
+       "fiyat": 280
+      },
+      {
+       "ad": "Hindi Füme Kruvasan",
+       "aciklama": "Kaşarlı",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Zade Kahveleri",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Cortado",
+       "aciklama": "Eşit süt ve espresso",
+       "fiyat": 130
+      },
+      {
+       "ad": "Zade Special Latte",
+       "aciklama": "Fındık, karamel",
+       "fiyat": 180,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 110
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 120
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk",
+     "urunler": [
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 160
+      },
+      {
+       "ad": "Çilekli Limonata",
+       "aciklama": "Taze",
+       "fiyat": 130
+      },
+      {
+       "ad": "Soğuk Çikolata",
+       "aciklama": "Soğuk süt",
+       "fiyat": 170
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Limonlu",
+       "fiyat": 250
+      },
+      {
+       "ad": "Profiterol",
+       "aciklama": "Çikolata",
+       "fiyat": 230
+      },
+      {
+       "ad": "Havuçlu Kek",
+       "aciklama": "Krem peynir",
+       "fiyat": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "venezia",
+   "ad": "Venezia Cafe Avcılar",
+   "semt": "Avcılar",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Çiğdem Cd. No:85/A, Avcılar",
+   "telefon": "0549 334 54 54",
+   "slogan": "Çiğdem Caddesi'nden İtalya'ya kısa yol",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#1F6B43",
+    "vurgu": "#B3261E",
+    "zemin": "#FBF8F1",
+    "yuzey": "#FFFFFF",
+    "yazi": "#1B2A20",
+    "soluk": "#5C6A60",
+    "baslik_font": "Playfair Display",
+    "govde_font": "Work Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Antipasti",
+     "urunler": [
+      {
+       "ad": "Bruschetta",
+       "aciklama": "Domates, fesleğen, zeytinyağı",
+       "fiyat": 210,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Caprese Salata",
+       "aciklama": "Mozzarella, domates, fesleğen, zeytinyağı",
+       "fiyat": 250,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Carpaccio",
+       "aciklama": "Dana, parmesan, roka",
+       "fiyat": 380
+      },
+      {
+       "ad": "Arancini (4 adet)",
+       "aciklama": "Mozzarella dolgulu pirinç topu",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Pizza",
+     "urunler": [
+      {
+       "ad": "Margherita",
+       "aciklama": "Domates, mozzarella, fesleğen",
+       "fiyat": 320,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Diavola",
+       "aciklama": "Acı sucuk, mozzarella",
+       "fiyat": 380,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Quattro Formaggi",
+       "aciklama": "Dört peynir",
+       "fiyat": 400
+      },
+      {
+       "ad": "Funghi",
+       "aciklama": "Mantar, mozzarella",
+       "fiyat": 360,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Pasta",
+     "urunler": [
+      {
+       "ad": "Spagetti Carbonara",
+       "aciklama": "Hindi bacon, parmesan, yumurta sarısı",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Penne Arrabbiata",
+       "aciklama": "Domates, sarımsak, acı biber",
+       "fiyat": 290,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Fettuccine Alfredo",
+       "aciklama": "Kremalı",
+       "fiyat": 330
+      },
+      {
+       "ad": "Lazanya",
+       "aciklama": "Bolonez, beşamel",
+       "fiyat": 360
+      }
+     ]
+    },
+    {
+     "ad": "Dolci",
+     "urunler": [
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Espresso, mascarpone",
+       "fiyat": 250,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Panna Cotta",
+       "aciklama": "Orman meyveli",
+       "fiyat": 220
+      },
+      {
+       "ad": "Cannoli",
+       "aciklama": "Ricotta dolgulu",
+       "fiyat": 200
+      },
+      {
+       "ad": "Affogato",
+       "aciklama": "Vanilya dondurma, espresso",
+       "fiyat": 190
+      }
+     ]
+    },
+    {
+     "ad": "Caffè",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Macchiato",
+       "aciklama": "Süt lekeli",
+       "fiyat": 110
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 150
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Nane ile",
+       "fiyat": 110
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "eurocaf",
+   "ad": "EUROCAF",
+   "semt": "Avcılar",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Fırın Sk. No:23 D:C, Avcılar",
+   "telefon": "0507 723 36 96",
+   "slogan": "Kahvaltıdan tatlıya, bir fincan çay kadar yakın",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#0B3C5D",
+    "vurgu": "#F6AE2D",
+    "zemin": "#F5F8FA",
+    "yuzey": "#FFFFFF",
+    "yazi": "#10212D",
+    "soluk": "#51626F",
+    "baslik_font": "Plus Jakarta Sans",
+    "govde_font": "Inter"
+   },
+   "fiyat_kaynak": "gercek",
+   "kategoriler": [
+    {
+     "ad": "Kahvaltı & Tost",
+     "urunler": [
+      {
+       "ad": "Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, domates, salatalık, reçel, yumurta",
+       "fiyat": 450,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağlı",
+       "fiyat": 240
+      },
+      {
+       "ad": "Kaşarlı Tost",
+       "aciklama": "Kalın dilim",
+       "fiyat": 220
+      },
+      {
+       "ad": "Sucuklu Kaşarlı Tost",
+       "aciklama": "Dana sucuk",
+       "fiyat": 250
+      },
+      {
+       "ad": "Kavurmalı Tost",
+       "aciklama": "Kaşarla",
+       "fiyat": 300
+      }
+     ]
+    },
+    {
+     "ad": "Çorba & Ana Yemek",
+     "urunler": [
+      {
+       "ad": "Günün Çorbası",
+       "aciklama": "Her gün taze",
+       "fiyat": 150
+      },
+      {
+       "ad": "Kebapçe",
+       "aciklama": "Kebap tabağı",
+       "fiyat": 450
+      },
+      {
+       "ad": "Izgara Köfte",
+       "aciklama": "Pilav ve közlenmiş biber",
+       "fiyat": 450
+      },
+      {
+       "ad": "Izgara Tavuk",
+       "aciklama": "Pilav, salata",
+       "fiyat": 400
+      },
+      {
+       "ad": "Kremalı Mantarlı Tavuk",
+       "aciklama": "Kremalı mantar sos",
+       "fiyat": 450
+      },
+      {
+       "ad": "Bolonez Soslu Makarna",
+       "aciklama": "Kıymalı sos",
+       "fiyat": 350
+      },
+      {
+       "ad": "Mantı",
+       "aciklama": "Yoğurt, tereyağlı sos",
+       "fiyat": 350
+      }
+     ]
+    },
+    {
+     "ad": "Burger & Atıştırmalık",
+     "urunler": [
+      {
+       "ad": "Hamburger",
+       "aciklama": "Dana köfte, marul, domates",
+       "fiyat": 400
+      },
+      {
+       "ad": "Cheese Burger",
+       "aciklama": "Cheddar peyniri",
+       "fiyat": 420
+      },
+      {
+       "ad": "Euro Burger",
+       "aciklama": "Evin özel burgeri",
+       "fiyat": 480,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Ton Balıklı Sandviç",
+       "aciklama": "Marul, mısır",
+       "fiyat": 250
+      },
+      {
+       "ad": "Parmak Dilim Patates",
+       "aciklama": "Çıtır",
+       "fiyat": 250
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "urunler": [
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Mascarpone, kakao",
+       "fiyat": 250
+      },
+      {
+       "ad": "San Sebastian",
+       "aciklama": "Akışkan merkez",
+       "fiyat": 350
+      },
+      {
+       "ad": "Waffle",
+       "aciklama": "Meyve ve çikolata",
+       "fiyat": 400
+      }
+     ]
+    },
+    {
+     "ad": "Sıcak İçecekler",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 100
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 140
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 140
+      },
+      {
+       "ad": "Sıcak Çikolata",
+       "aciklama": "Kremalı",
+       "fiyat": 180
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 60
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "viran",
+   "ad": "Viran Cafe & Restoran",
+   "semt": "Avcılar",
+   "tur": "Kafe / restoran",
+   "saat": "24 saat",
+   "adres": "İskele Cd. No:21, Ambarlı, Avcılar",
+   "telefon": "0212 590 64 16",
+   "slogan": "Gece gündüz sofra hazır",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#7A3E1D",
+    "vurgu": "#E9A23B",
+    "zemin": "#FAF3EA",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2B1A10",
+    "soluk": "#6D5646",
+    "baslik_font": "Spectral",
+    "govde_font": "Rubik"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Viran Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, bal, kaymak, yumurta, sıcaklar",
+       "fiyat": 420,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Domatesli ya da soğanlı",
+       "fiyat": 240
+      },
+      {
+       "ad": "Sucuklu Yumurta",
+       "aciklama": "Dana sucuk",
+       "fiyat": 250
+      },
+      {
+       "ad": "Kaşarlı Tost",
+       "aciklama": "Kalın dilim",
+       "fiyat": 210
+      }
+     ]
+    },
+    {
+     "ad": "Çorbalar & Ana Yemek",
+     "urunler": [
+      {
+       "ad": "Mercimek Çorbası",
+       "aciklama": "Limon ile",
+       "fiyat": 150
+      },
+      {
+       "ad": "Tavuk Çökertme",
+       "aciklama": "Çıtır patates",
+       "fiyat": 380
+      },
+      {
+       "ad": "Karışık Izgara",
+       "aciklama": "Kebap, köfte, kanat",
+       "fiyat": 680
+      },
+      {
+       "ad": "Izgara Köfte",
+       "aciklama": "Pilav ile",
+       "fiyat": 430
+      },
+      {
+       "ad": "Etli Güveç",
+       "aciklama": "Fırında",
+       "fiyat": 520
+      },
+      {
+       "ad": "Mantı",
+       "aciklama": "Yoğurtlu",
+       "fiyat": 340
+      }
+     ]
+    },
+    {
+     "ad": "Gece Menüsü",
+     "urunler": [
+      {
+       "ad": "Gece Tostu",
+       "aciklama": "Sucuk, kaşar, kavurma",
+       "fiyat": 280
+      },
+      {
+       "ad": "Tavuk Wrap",
+       "aciklama": "Sos ile",
+       "fiyat": 280
+      },
+      {
+       "ad": "Patates Tabağı",
+       "aciklama": "Baharatlı",
+       "fiyat": 180
+      },
+      {
+       "ad": "Kaşarlı Gözleme",
+       "aciklama": "Sıcak",
+       "fiyat": 200
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı & Kahve",
+     "urunler": [
+      {
+       "ad": "Künefe",
+       "aciklama": "Sıcak",
+       "fiyat": 240
+      },
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırın",
+       "fiyat": 150
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 110
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk İçecekler",
+     "urunler": [
+      {
+       "ad": "Ayran",
+       "aciklama": "Soğuk",
+       "fiyat": 60
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Taze",
+       "fiyat": 110
+      },
+      {
+       "ad": "Kola",
+       "aciklama": "Kutu",
+       "fiyat": 70
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "parem",
+   "ad": "Parem Bakery",
+   "semt": "Avcılar",
+   "tur": "Fırın / kafe",
+   "saat": "",
+   "adres": "Reşit Paşa Cd. No:116, Cihangir, Avcılar",
+   "telefon": "0533 303 76 90",
+   "slogan": "Fırından taze, her sabah",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#A8512F",
+    "vurgu": "#E5B25D",
+    "zemin": "#FFF7ED",
+    "yuzey": "#FFFFFF",
+    "yazi": "#3A2216",
+    "soluk": "#7A5C48",
+    "baslik_font": "Epilogue",
+    "govde_font": "Source Serif 4"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Fırın",
+     "urunler": [
+      {
+       "ad": "Tereyağlı Kruvasan",
+       "aciklama": "Katmanlı",
+       "fiyat": 120
+      },
+      {
+       "ad": "Çikolatalı Kruvasan",
+       "aciklama": "Bitter çikolata",
+       "fiyat": 140
+      },
+      {
+       "ad": "Ekşi Mayalı Ekmek",
+       "aciklama": "Uzun fermantasyon",
+       "fiyat": 130,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Poğaça (Peynirli)",
+       "aciklama": "Sıcak",
+       "fiyat": 50
+      },
+      {
+       "ad": "Simit",
+       "aciklama": "Susamlı",
+       "fiyat": 30
+      },
+      {
+       "ad": "Çörek (Zeytinli)",
+       "aciklama": "Taze",
+       "fiyat": 60
+      },
+      {
+       "ad": "Bagel",
+       "aciklama": "Tohumlu",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Parem Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, reçel, yumurta, sıcak ekmek",
+       "fiyat": 390
+      },
+      {
+       "ad": "Avokado Tost",
+       "aciklama": "Ekşi maya, poşe yumurta",
+       "fiyat": 320,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Kruvasan Sandviç",
+       "aciklama": "Kaşar, hindi",
+       "fiyat": 250
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağlı",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Pasta & Tatlı",
+     "urunler": [
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Böğürtlen",
+       "fiyat": 250
+      },
+      {
+       "ad": "Éclair",
+       "aciklama": "Vanilya kremalı",
+       "fiyat": 140
+      },
+      {
+       "ad": "Tart (Meyveli)",
+       "aciklama": "Mevsim meyvesi",
+       "fiyat": 180
+      },
+      {
+       "ad": "Kurabiye (100 g)",
+       "aciklama": "Karışık",
+       "fiyat": 100
+      }
+     ]
+    },
+    {
+     "ad": "Kahve",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 90
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Flat White",
+       "aciklama": "Ince süt",
+       "fiyat": 160
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 110
+      },
+      {
+       "ad": "Bardak Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "now-garden",
+   "ad": "Now Garden Cafe & Restaurant",
+   "semt": "Avcılar",
+   "tur": "Kafe / restoran",
+   "saat": "",
+   "adres": "Fatih Sk. No:4C, Avcılar",
+   "telefon": "",
+   "slogan": "Bahçede, şimdi",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#2E7D5B",
+    "vurgu": "#E76F51",
+    "zemin": "#F3F9F4",
+    "yuzey": "#FFFFFF",
+    "yazi": "#17301F",
+    "soluk": "#4F6D58",
+    "baslik_font": "Urbanist",
+    "govde_font": "Lora"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Bahçe Kahvaltısı",
+     "urunler": [
+      {
+       "ad": "Garden Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, mevsim yeşillik, yumurta",
+       "fiyat": 410,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Serpme Kahvaltı (2 kişilik)",
+       "aciklama": "Sıcaklar ve reçeller",
+       "fiyat": 800
+      },
+      {
+       "ad": "Avokadolu Yumurta",
+       "aciklama": "Ekşi maya ekmeği",
+       "fiyat": 300,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağlı",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Salata & Hafif",
+     "urunler": [
+      {
+       "ad": "Garden Salata",
+       "aciklama": "Nar, ceviz, roka",
+       "fiyat": 280,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Ton Balıklı Salata",
+       "aciklama": "Mısır, zeytin",
+       "fiyat": 320
+      },
+      {
+       "ad": "Hellimli Salata",
+       "aciklama": "Izgara hellim",
+       "fiyat": 310,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Bowl (Tavuklu)",
+       "aciklama": "Bulgur, sebze",
+       "fiyat": 330
+      }
+     ]
+    },
+    {
+     "ad": "Restoran",
+     "urunler": [
+      {
+       "ad": "Köri Soslu Tavuk",
+       "aciklama": "Pilav",
+       "fiyat": 360
+      },
+      {
+       "ad": "Mantı",
+       "aciklama": "Yoğurt",
+       "fiyat": 340
+      },
+      {
+       "ad": "Izgara Köfte",
+       "aciklama": "Pilav, közlenmiş biber",
+       "fiyat": 430
+      },
+      {
+       "ad": "Fırın Makarna",
+       "aciklama": "Peynirli",
+       "fiyat": 300
+      },
+      {
+       "ad": "Somon Izgara",
+       "aciklama": "Sebze",
+       "fiyat": 680
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırın",
+       "fiyat": 160
+      },
+      {
+       "ad": "San Sebastian",
+       "aciklama": "Akışkan",
+       "fiyat": 300
+      },
+      {
+       "ad": "Limonlu Tart",
+       "aciklama": "Merengli",
+       "fiyat": 210
+      }
+     ]
+    },
+    {
+     "ad": "İçecek",
+     "urunler": [
+      {
+       "ad": "Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 110
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 150
+      },
+      {
+       "ad": "Taze Limonata",
+       "aciklama": "Naneli",
+       "fiyat": 110
+      },
+      {
+       "ad": "Soğuk Çay",
+       "aciklama": "Şeftali",
+       "fiyat": 90
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gogga",
+   "ad": "Gogga Cumhuriyet",
+   "semt": "Esenyurt",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "1988. Sk. No:2 B No:14, Cumhuriyet, Esenyurt",
+   "telefon": "0552 699 02 40",
+   "slogan": "Cumhuriyet'in kalabalık masası",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#5B3FA6",
+    "vurgu": "#F4B63F",
+    "zemin": "#F8F6FC",
+    "yuzey": "#FFFFFF",
+    "yazi": "#231B38",
+    "soluk": "#5F5878",
+    "baslik_font": "Syne",
+    "govde_font": "Inter"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Gogga Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, domates, salatalık, yumurta, reçel",
+       "fiyat": 360,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağında",
+       "fiyat": 210
+      },
+      {
+       "ad": "Sucuklu Yumurta",
+       "aciklama": "Dana sucuk",
+       "fiyat": 230
+      },
+      {
+       "ad": "Kaşarlı Omlet",
+       "aciklama": "Maydanozlu",
+       "fiyat": 200
+      },
+      {
+       "ad": "Pişi (6 adet)",
+       "aciklama": "Bal, pekmez",
+       "fiyat": 160
+      }
+     ]
+    },
+    {
+     "ad": "Tostlar & Wrap",
+     "urunler": [
+      {
+       "ad": "Karışık Tost",
+       "aciklama": "Sucuk, kaşar, salam",
+       "fiyat": 220
+      },
+      {
+       "ad": "Kavurmalı Tost",
+       "aciklama": "Kavurma, kaşar",
+       "fiyat": 270
+      },
+      {
+       "ad": "Tavuk Wrap",
+       "aciklama": "Marul, domates, sos",
+       "fiyat": 240
+      },
+      {
+       "ad": "Hellimli Wrap",
+       "aciklama": "Roka, domates",
+       "fiyat": 230,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Ana Yemekler",
+     "urunler": [
+      {
+       "ad": "Hamburger",
+       "aciklama": "Dana köfte",
+       "fiyat": 290
+      },
+      {
+       "ad": "Çıtır Tavuk Tabağı",
+       "aciklama": "Patates, sos",
+       "fiyat": 310
+      },
+      {
+       "ad": "Spagetti Napoliten",
+       "aciklama": "Domates, fesleğen",
+       "fiyat": 260,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Kremalı Mantarlı Makarna",
+       "aciklama": "Parmesan",
+       "fiyat": 280
+      },
+      {
+       "ad": "Mantı",
+       "aciklama": "Yoğurtlu",
+       "fiyat": 310
+      }
+     ]
+    },
+    {
+     "ad": "Kahve & Sıcaklar",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 80
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 130
+      },
+      {
+       "ad": "Mocha",
+       "aciklama": "Çikolata",
+       "fiyat": 150
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      },
+      {
+       "ad": "Çay",
+       "aciklama": "Demli",
+       "fiyat": 40
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk & Tatlı",
+     "urunler": [
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 140
+      },
+      {
+       "ad": "Frozen Çilek",
+       "aciklama": "Buzlu",
+       "fiyat": 170
+      },
+      {
+       "ad": "Oreolu Milkshake",
+       "aciklama": "Dondurma",
+       "fiyat": 170,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Waffle",
+       "aciklama": "Muz, çilek",
+       "fiyat": 290
+      },
+      {
+       "ad": "San Sebastian",
+       "aciklama": "Akışkan",
+       "fiyat": 270
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "phuket-garden",
+   "ad": "Phuket Garden Cafe & Restaurant",
+   "semt": "Esenyurt",
+   "tur": "Kafe / restoran",
+   "saat": "",
+   "adres": "1993. Sk. No:47, Cumhuriyet, Esenyurt",
+   "telefon": "0542 120 12 49",
+   "slogan": "Bahçede kahvaltı, tabakta biraz Uzak Doğu",
+   "diller": [
+    "tr",
+    "en"
+   ],
+   "tema": {
+    "ana": "#0E7C66",
+    "vurgu": "#E9B44C",
+    "zemin": "#F3FAF6",
+    "yuzey": "#FFFFFF",
+    "yazi": "#123329",
+    "soluk": "#4A6A5E",
+    "baslik_font": "Marcellus",
+    "govde_font": "Lato"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Bahçe Kahvaltısı",
+     "ad2": "Garden Breakfast",
+     "urunler": [
+      {
+       "ad": "Garden Kahvaltı Tabağı",
+       "ad2": "Garden Breakfast Plate",
+       "aciklama": "Peynir, zeytin, bal, kaymak, yumurta, çay",
+       "fiyat": 380,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Serpme Kahvaltı (2 kişilik)",
+       "ad2": "Spread Breakfast (for 2)",
+       "aciklama": "Sıcaklar ve reçeller",
+       "fiyat": 740
+      },
+      {
+       "ad": "Menemen",
+       "ad2": "Turkish Scrambled Eggs",
+       "aciklama": "Tereyağında",
+       "fiyat": 220
+      },
+      {
+       "ad": "Kaşarlı Omlet",
+       "ad2": "Cheese Omelette",
+       "aciklama": "Maydanozlu",
+       "fiyat": 200
+      },
+      {
+       "ad": "Sahanda Sucuk",
+       "ad2": "Sausage and Eggs",
+       "aciklama": "Dana sucuk",
+       "fiyat": 240
+      }
+     ]
+    },
+    {
+     "ad": "Uzak Doğu Esintisi",
+     "ad2": "Asian Touch",
+     "urunler": [
+      {
+       "ad": "Pad Thai (Tavuklu)",
+       "ad2": "Chicken Pad Thai",
+       "aciklama": "Pirinç noodle, fıstık, limon",
+       "fiyat": 310,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Tavuklu Yeşil Köri",
+       "ad2": "Chicken Green Curry",
+       "aciklama": "Hindistan cevizi sütü, pilav",
+       "fiyat": 330,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Sebzeli Wok Noodle",
+       "ad2": "Vegetable Wok Noodle",
+       "aciklama": "Soya sos, susam",
+       "fiyat": 270,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Tavuklu Sushi Rulo (8 adet)",
+       "ad2": "Chicken Sushi Roll (8 pcs)",
+       "aciklama": "Salatalık, avokado",
+       "fiyat": 340
+      },
+      {
+       "ad": "Bahar Rulo (4 adet)",
+       "ad2": "Spring Rolls (4 pcs)",
+       "aciklama": "Sebzeli, tatlı acı sos",
+       "fiyat": 200,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Ana Yemekler",
+     "ad2": "Mains",
+     "urunler": [
+      {
+       "ad": "Izgara Köfte",
+       "ad2": "Grilled Meatballs",
+       "aciklama": "Pilav, közlenmiş biber",
+       "fiyat": 390
+      },
+      {
+       "ad": "Izgara Tavuk",
+       "ad2": "Grilled Chicken",
+       "aciklama": "Pilav, salata",
+       "fiyat": 350
+      },
+      {
+       "ad": "Mantı",
+       "ad2": "Turkish Dumplings",
+       "aciklama": "Yoğurt, tereyağı",
+       "fiyat": 310
+      },
+      {
+       "ad": "Hamburger",
+       "ad2": "Burger",
+       "aciklama": "Dana köfte",
+       "fiyat": 300
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "ad2": "Desserts",
+     "urunler": [
+      {
+       "ad": "Mango Sticky Rice",
+       "ad2": "Mango Sticky Rice",
+       "aciklama": "Mango, tatlı pirinç, hindistan cevizi sütü",
+       "fiyat": 240,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Cheesecake",
+       "ad2": "Cheesecake",
+       "aciklama": "Frambuaz",
+       "fiyat": 240
+      },
+      {
+       "ad": "Künefe",
+       "ad2": "Kunefe",
+       "aciklama": "Sıcak servis",
+       "fiyat": 220
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "ad2": "Drinks",
+     "urunler": [
+      {
+       "ad": "Çay",
+       "ad2": "Tea",
+       "aciklama": "Demli",
+       "fiyat": 40
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "ad2": "Turkish Coffee",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      },
+      {
+       "ad": "Latte",
+       "ad2": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Tayland Usulü Buzlu Çay",
+       "ad2": "Thai Iced Tea",
+       "aciklama": "Sütlü, buzlu",
+       "fiyat": 150,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Limonata",
+       "ad2": "Lemonade",
+       "aciklama": "Naneli",
+       "fiyat": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "black-diamond",
+   "ad": "Black Diamond",
+   "semt": "Esenyurt",
+   "tur": "Restoran (öğle yemeği)",
+   "saat": "",
+   "adres": "Nazım Hikmet Blv. No:66, Esenyurt",
+   "telefon": "0535 717 68 23",
+   "slogan": "Öğle yemeği, her gün farklı sofra",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#C9A84C",
+    "vurgu": "#E0C068",
+    "zemin": "#0E0E10",
+    "yuzey": "#1A1A1E",
+    "yazi": "#F5F1E8",
+    "soluk": "#B8B2A7",
+    "baslik_font": "Cormorant Garamond",
+    "govde_font": "Rubik"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Günün Yemekleri",
+     "urunler": [
+      {
+       "ad": "Günün Çorbası",
+       "aciklama": "Her gün farklı",
+       "fiyat": 110
+      },
+      {
+       "ad": "Günün Ana Yemeği",
+       "aciklama": "Pilav ve salata ile",
+       "fiyat": 230,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Etli Kuru Fasulye",
+       "aciklama": "Pilav ile",
+       "fiyat": 240
+      },
+      {
+       "ad": "Tavuk Sote",
+       "aciklama": "Pilav ile",
+       "fiyat": 230
+      },
+      {
+       "ad": "Etli Nohut",
+       "aciklama": "Pilav ile",
+       "fiyat": 240
+      },
+      {
+       "ad": "Karnıyarık",
+       "aciklama": "Kıymalı, pilav ile",
+       "fiyat": 250
+      }
+     ]
+    },
+    {
+     "ad": "Izgaralar",
+     "urunler": [
+      {
+       "ad": "Izgara Köfte",
+       "aciklama": "Pilav, közlenmiş biber, domates",
+       "fiyat": 330
+      },
+      {
+       "ad": "Tavuk Şiş",
+       "aciklama": "Pilav, salata",
+       "fiyat": 310
+      },
+      {
+       "ad": "Adana Kebap",
+       "aciklama": "Acılı",
+       "fiyat": 380,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Karışık Izgara",
+       "aciklama": "Kebap, köfte, tavuk, pirzola",
+       "fiyat": 720
+      },
+      {
+       "ad": "Kuzu Pirzola",
+       "aciklama": "Közde",
+       "fiyat": 590
+      }
+     ]
+    },
+    {
+     "ad": "Set Menü",
+     "urunler": [
+      {
+       "ad": "Öğle Menüsü (Çorba + Ana + İçecek)",
+       "aciklama": "Günün çorbası, günün yemeği, ayran",
+       "fiyat": 290,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Izgara Menü (Köfte + Çorba + Salata)",
+       "aciklama": "Izgara köfte, çorba, çoban salata",
+       "fiyat": 390
+      },
+      {
+       "ad": "Tavuk Menü",
+       "aciklama": "Tavuk şiş, çorba, salata",
+       "fiyat": 360
+      }
+     ]
+    },
+    {
+     "ad": "Yan Ürünler",
+     "urunler": [
+      {
+       "ad": "Pilav",
+       "aciklama": "Tereyağlı",
+       "fiyat": 80
+      },
+      {
+       "ad": "Çoban Salata",
+       "aciklama": "Taze",
+       "fiyat": 110,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Cacık",
+       "aciklama": "Naneli",
+       "fiyat": 90
+      },
+      {
+       "ad": "Soğan Salatası",
+       "aciklama": "Sumaklı",
+       "fiyat": 70
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı & İçecek",
+     "urunler": [
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırın",
+       "fiyat": 130
+      },
+      {
+       "ad": "Baklava (3 dilim)",
+       "aciklama": "Tereyağlı",
+       "fiyat": 190
+      },
+      {
+       "ad": "Ayran",
+       "aciklama": "Soğuk",
+       "fiyat": 50
+      },
+      {
+       "ad": "Çay",
+       "aciklama": "Demli",
+       "fiyat": 35
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "yesil-cafe",
+   "ad": "Yeşil Cafe",
+   "semt": "Esenyurt",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "1980. Sk. No:21/A, Cumhuriyet, Esenyurt",
+   "telefon": "0534 611 92 28",
+   "slogan": "Yeşil bir mola, mahallede",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#2F6B2F",
+    "vurgu": "#E5A93D",
+    "zemin": "#F5F9EE",
+    "yuzey": "#FFFFFF",
+    "yazi": "#1D2E1A",
+    "soluk": "#55694F",
+    "baslik_font": "Quicksand",
+    "govde_font": "Work Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Yeşil Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Yeşil Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, salatalık, domates, yumurta",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağında",
+       "fiyat": 200
+      },
+      {
+       "ad": "Sucuklu Menemen",
+       "aciklama": "Dana sucuk",
+       "fiyat": 240
+      },
+      {
+       "ad": "Peynirli Gözleme",
+       "aciklama": "Yaprak ince",
+       "fiyat": 170,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Simit & Çay",
+       "aciklama": "Taze simit, bardak çay",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Hafif Atıştırmalık",
+     "urunler": [
+      {
+       "ad": "Tavuklu Salata",
+       "aciklama": "Mısır, marul",
+       "fiyat": 260
+      },
+      {
+       "ad": "Yeşil Salata",
+       "aciklama": "Roka, nar ekşisi",
+       "fiyat": 200,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Kaşarlı Tost",
+       "aciklama": "Kalın",
+       "fiyat": 190
+      },
+      {
+       "ad": "Hindi Füme Sandviç",
+       "aciklama": "Kaşar",
+       "fiyat": 230
+      },
+      {
+       "ad": "Patates Kızartması",
+       "aciklama": "Çıtır",
+       "fiyat": 150
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk & Ferah",
+     "urunler": [
+      {
+       "ad": "Yeşil Elma Limonata",
+       "aciklama": "Taze",
+       "fiyat": 110,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Naneli Limonata",
+       "aciklama": "Ev yapımı",
+       "fiyat": 100
+      },
+      {
+       "ad": "Buzlu Çay (Limon)",
+       "aciklama": "Ev yapımı",
+       "fiyat": 80
+      },
+      {
+       "ad": "Çilekli Smoothie",
+       "aciklama": "Taze",
+       "fiyat": 150
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 140
+      }
+     ]
+    },
+    {
+     "ad": "Sıcak İçecekler",
+     "urunler": [
+      {
+       "ad": "Çay",
+       "aciklama": "Demli",
+       "fiyat": 35
+      },
+      {
+       "ad": "Yeşil Çay",
+       "aciklama": "Taze demlenmiş",
+       "fiyat": 70
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Bitki Çayı",
+       "aciklama": "Ihlamur, adaçayı",
+       "fiyat": 80
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı",
+     "urunler": [
+      {
+       "ad": "Ev Yapımı Kek (Dilim)",
+       "aciklama": "Günün keki",
+       "fiyat": 120
+      },
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Limonlu",
+       "fiyat": 220
+      },
+      {
+       "ad": "Brownie",
+       "aciklama": "Ceviz",
+       "fiyat": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "zala",
+   "ad": "Zala Lounge",
+   "semt": "Esenyurt",
+   "tur": "Nargile kafe",
+   "saat": "",
+   "adres": "Necip Fazıl Kısakürek Cd. No:4B, Piri Reis, Esenyurt",
+   "telefon": "0535 744 04 04",
+   "slogan": "Nargile, sohbet ve serin içecekler",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#D4AF37",
+    "vurgu": "#3FB5A5",
+    "zemin": "#101820",
+    "yuzey": "#1A2733",
+    "yazi": "#EDE6D6",
+    "soluk": "#A9B7C2",
+    "baslik_font": "Josefin Sans",
+    "govde_font": "Nunito Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Nargile",
+     "urunler": [
+      {
+       "ad": "Elma Nargile",
+       "aciklama": "Klasik elma aroması",
+       "fiyat": 350
+      },
+      {
+       "ad": "Nane Nargile",
+       "aciklama": "Ferah nane",
+       "fiyat": 350
+      },
+      {
+       "ad": "Çifte Elma Nargile",
+       "aciklama": "İki elmalı karışım",
+       "fiyat": 360
+      },
+      {
+       "ad": "Üzüm Nargile",
+       "aciklama": "Hafif tatlı",
+       "fiyat": 350
+      },
+      {
+       "ad": "Şeftali Nargile",
+       "aciklama": "Meyveli",
+       "fiyat": 350
+      },
+      {
+       "ad": "Karışık Meyve Nargile",
+       "aciklama": "Mevsim aromaları",
+       "fiyat": 370,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Kömür Yenileme",
+       "aciklama": "Taze kömür",
+       "fiyat": 60
+      }
+     ]
+    },
+    {
+     "ad": "Mocktail",
+     "urunler": [
+      {
+       "ad": "Mojito (Alkolsüz)",
+       "aciklama": "Nane, misket limonu, soda",
+       "fiyat": 190
+      },
+      {
+       "ad": "Blue Lagoon (Alkolsüz)",
+       "aciklama": "Mavi şurup, limon, soda",
+       "fiyat": 200
+      },
+      {
+       "ad": "Strawberry Daiquiri (Alkolsüz)",
+       "aciklama": "Çilek, buz",
+       "fiyat": 200
+      },
+      {
+       "ad": "Pina Colada (Alkolsüz)",
+       "aciklama": "Ananas, hindistan cevizi",
+       "fiyat": 210,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Passion Fruit Fizz",
+       "aciklama": "Passion meyvesi, soda",
+       "fiyat": 200,
+       "etiket": "Yeni"
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk İçecekler",
+     "urunler": [
+      {
+       "ad": "Naneli Limonata",
+       "aciklama": "Ev yapımı",
+       "fiyat": 100
+      },
+      {
+       "ad": "Ice Tea (Şeftali)",
+       "aciklama": "Buzlu",
+       "fiyat": 90
+      },
+      {
+       "ad": "Kola",
+       "aciklama": "Kutu",
+       "fiyat": 70
+      },
+      {
+       "ad": "Soda",
+       "aciklama": "Şişe",
+       "fiyat": 50
+      },
+      {
+       "ad": "Taze Portakal Suyu",
+       "aciklama": "Sıkma",
+       "fiyat": 130
+      }
+     ]
+    },
+    {
+     "ad": "Kahve & Çay",
+     "urunler": [
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum ile",
+       "fiyat": 100
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 80
+      },
+      {
+       "ad": "Demlik Çay",
+       "aciklama": "Tek kişilik",
+       "fiyat": 90
+      },
+      {
+       "ad": "Sahlep",
+       "aciklama": "Tarçınlı",
+       "fiyat": 130
+      }
+     ]
+    },
+    {
+     "ad": "Atıştırmalık",
+     "urunler": [
+      {
+       "ad": "Patates Kızartması",
+       "aciklama": "Baharatlı",
+       "fiyat": 150
+      },
+      {
+       "ad": "Soğan Halkası",
+       "aciklama": "Özel sos",
+       "fiyat": 150
+      },
+      {
+       "ad": "Çıtır Tavuk Tabağı",
+       "aciklama": "Sos ile",
+       "fiyat": 280
+      },
+      {
+       "ad": "Tost Karışık",
+       "aciklama": "Sucuk, kaşar",
+       "fiyat": 210
+      },
+      {
+       "ad": "Nachos",
+       "aciklama": "Peynir sosu",
+       "fiyat": 240
+      },
+      {
+       "ad": "Meyve Tabağı",
+       "aciklama": "Mevsim meyveleri",
+       "fiyat": 280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gua-coffee",
+   "ad": "Gua Coffee Cumhuriyet",
+   "semt": "Esenyurt",
+   "tur": "Kahveci",
+   "saat": "",
+   "adres": "1988. Sk. No:2, Cumhuriyet, Esenyurt",
+   "telefon": "0545 401 14 31",
+   "slogan": "Çekirdek, fincan, sohbet",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#3E2F28",
+    "vurgu": "#C58B4E",
+    "zemin": "#F3EEE8",
+    "yuzey": "#FFFFFF",
+    "yazi": "#231913",
+    "soluk": "#675A50",
+    "baslik_font": "Space Grotesk",
+    "govde_font": "Inter"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Espresso",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 80
+      },
+      {
+       "ad": "Doppio",
+       "aciklama": "Çift shot",
+       "fiyat": 100
+      },
+      {
+       "ad": "Americano",
+       "aciklama": "Uzun içim",
+       "fiyat": 110
+      },
+      {
+       "ad": "Cortado",
+       "aciklama": "Eşit süt ve espresso",
+       "fiyat": 120
+      },
+      {
+       "ad": "Flat White",
+       "aciklama": "İnce süt",
+       "fiyat": 140
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 130
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      }
+     ]
+    },
+    {
+     "ad": "Özel Kahveler",
+     "urunler": [
+      {
+       "ad": "Gua Latte",
+       "aciklama": "Fındık, karamel, espresso",
+       "fiyat": 160,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Mocha",
+       "aciklama": "Çikolata",
+       "fiyat": 150
+      },
+      {
+       "ad": "Spanish Latte",
+       "aciklama": "Yoğunlaştırılmış süt",
+       "fiyat": 160,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Pistachio Latte",
+       "aciklama": "Antep fıstığı kreması",
+       "fiyat": 180,
+       "etiket": "Yeni"
+      }
+     ]
+    },
+    {
+     "ad": "Demleme & Türk",
+     "urunler": [
+      {
+       "ad": "V60",
+       "aciklama": "Elle demleme",
+       "fiyat": 150
+      },
+      {
+       "ad": "Filtre Kahve",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 110
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      },
+      {
+       "ad": "Dibek Kahvesi",
+       "aciklama": "Köpüklü",
+       "fiyat": 120
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk Kahve",
+     "urunler": [
+      {
+       "ad": "Ice Americano",
+       "aciklama": "Buzlu",
+       "fiyat": 120
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 140
+      },
+      {
+       "ad": "Cold Brew",
+       "aciklama": "12 saat demlenmiş",
+       "fiyat": 150
+      },
+      {
+       "ad": "Frappe",
+       "aciklama": "Vanilya",
+       "fiyat": 160
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı & Kurabiye",
+     "urunler": [
+      {
+       "ad": "Cookie",
+       "aciklama": "Çikolata parçalı",
+       "fiyat": 80
+      },
+      {
+       "ad": "Brownie",
+       "aciklama": "Ceviz",
+       "fiyat": 160
+      },
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Frambuaz",
+       "fiyat": 220
+      },
+      {
+       "ad": "Tiramisu",
+       "aciklama": "Espresso",
+       "fiyat": 220
+      },
+      {
+       "ad": "Kruvasan",
+       "aciklama": "Tereyağlı",
+       "fiyat": 130
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hoka",
+   "ad": "Hoka Cafe Restaurant",
+   "semt": "Esenyurt",
+   "tur": "İran restoranı",
+   "saat": "",
+   "adres": "Beylikdüzü Cd., Esenyurt",
+   "telefon": "0506 626 73 97",
+   "slogan": "Kebap, pilav ve safran, İran sofrasından",
+   "diller": [
+    "tr",
+    "en"
+   ],
+   "tema": {
+    "ana": "#1B6B73",
+    "vurgu": "#E5A823",
+    "zemin": "#FBF6EA",
+    "yuzey": "#FFFFFF",
+    "yazi": "#17292B",
+    "soluk": "#526769",
+    "baslik_font": "Alegreya",
+    "govde_font": "Alegreya Sans"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Kebaplar",
+     "ad2": "Kebabs",
+     "urunler": [
+      {
+       "ad": "Çelo Kebap (Kubide)",
+       "ad2": "Chelo Kebab (Koobideh)",
+       "aciklama": "Kıyma şiş, safranlı pilav, közlenmiş domates",
+       "fiyat": 340,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Çelo Kebap (Barg)",
+       "ad2": "Chelo Barg",
+       "aciklama": "İnce dilimlenmiş kuzu bonfile",
+       "fiyat": 520
+      },
+      {
+       "ad": "Cücce Kebap",
+       "ad2": "Joojeh Kebab",
+       "aciklama": "Safranlı tavuk, pilav",
+       "fiyat": 330
+      },
+      {
+       "ad": "Karışık Kebap",
+       "ad2": "Mixed Kebab",
+       "aciklama": "Kubide ve cücce birlikte",
+       "fiyat": 520
+      }
+     ]
+    },
+    {
+     "ad": "Pilavlar & Yahniler",
+     "ad2": "Rice and Stews",
+     "urunler": [
+      {
+       "ad": "Zereşk Polo Ba Morg",
+       "ad2": "Zereshk Polo with Chicken",
+       "aciklama": "Kuru barberis, safranlı tavuk, pilav",
+       "fiyat": 330,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Gorme Sebzi",
+       "ad2": "Ghormeh Sabzi",
+       "aciklama": "Otlu, kırmızı fasulyeli, kuru limonlu et yahnisi",
+       "fiyat": 340
+      },
+      {
+       "ad": "Fesenjan",
+       "ad2": "Fesenjan",
+       "aciklama": "Ceviz ve nar ekşisi soslu tavuk",
+       "fiyat": 360
+      },
+      {
+       "ad": "Bagali Polo",
+       "ad2": "Baghali Polo",
+       "aciklama": "Bakla ve dereotlu pilav",
+       "fiyat": 310
+      },
+      {
+       "ad": "Tahdig",
+       "ad2": "Tahdig",
+       "aciklama": "Çıtır pilav dibi",
+       "fiyat": 120
+      }
+     ]
+    },
+    {
+     "ad": "Başlangıçlar",
+     "ad2": "Starters",
+     "urunler": [
+      {
+       "ad": "Kaşk-e Bademcan",
+       "ad2": "Kashk-e Bademjan",
+       "aciklama": "Patlıcan, kaşk, nane",
+       "fiyat": 180,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Mast-o Hıyar",
+       "ad2": "Mast-o Khiar",
+       "aciklama": "Yoğurt, salatalık, nane",
+       "fiyat": 120,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Salad-e Şirazi",
+       "ad2": "Shirazi Salad",
+       "aciklama": "Domates, salatalık, soğan, limon",
+       "fiyat": 130,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Aş Reşte",
+       "ad2": "Ash Reshteh",
+       "aciklama": "Erişte, nohut, mercimek çorbası",
+       "fiyat": 170,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı & İçecek",
+     "ad2": "Dessert and Drinks",
+     "urunler": [
+      {
+       "ad": "Dugh",
+       "ad2": "Doogh",
+       "aciklama": "Naneli, soda ile yoğurt içeceği",
+       "fiyat": 70
+      },
+      {
+       "ad": "Safranlı Sütlü Pirinç (Şole Zerd)",
+       "ad2": "Saffron Rice Pudding (Sholeh Zard)",
+       "aciklama": "Safran, gül suyu, tarçın",
+       "fiyat": 170
+      },
+      {
+       "ad": "Bastani Sonnati",
+       "ad2": "Saffron Ice Cream (Bastani)",
+       "aciklama": "Safran ve fıstıklı dondurma",
+       "fiyat": 180
+      },
+      {
+       "ad": "İran Çayı",
+       "ad2": "Persian Tea",
+       "aciklama": "Kesme şekerle",
+       "fiyat": 50
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "ad2": "Turkish Coffee",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dubai-cafe",
+   "ad": "Dubai Cafe Restaurant",
+   "semt": "Esenyurt",
+   "tur": "Kafe / restoran",
+   "saat": "",
+   "adres": "Necip Fazıl Kısakürek Cd. No:76, Esenyurt",
+   "telefon": "0553 523 81 14",
+   "slogan": "Türk ve Arap sofrası bir arada",
+   "diller": [
+    "tr",
+    "ar"
+   ],
+   "tema": {
+    "ana": "#7A5A12",
+    "vurgu": "#C99A2E",
+    "zemin": "#FBF7EE",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2A2210",
+    "soluk": "#6B5C3A",
+    "baslik_font": "Playfair Display",
+    "govde_font": "Cairo"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Kahvaltı",
+     "ad2": "الفطور",
+     "urunler": [
+      {
+       "ad": "Türk Kahvaltı Tabağı",
+       "ad2": "فطور تركي",
+       "aciklama": "Peynir, zeytin, domates, salatalık, yumurta, reçel",
+       "fiyat": 380,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "ad2": "منمن",
+       "aciklama": "Domates ve yumurta",
+       "fiyat": 210
+      },
+      {
+       "ad": "Fuul Medames",
+       "ad2": "فول مدمس",
+       "aciklama": "Baklagil, zeytinyağı, limon",
+       "fiyat": 180,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Labne Tabağı",
+       "ad2": "لبنة",
+       "aciklama": "Zeytinyağı, nane",
+       "fiyat": 170,
+       "etiket": "Vejetaryen"
+      }
+     ]
+    },
+    {
+     "ad": "Mezeler",
+     "ad2": "المقبلات",
+     "urunler": [
+      {
+       "ad": "Humus",
+       "ad2": "حمص",
+       "aciklama": "Nohut, tahin, zeytinyağı",
+       "fiyat": 150,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Mutabbal",
+       "ad2": "متبل",
+       "aciklama": "Közlenmiş patlıcan, tahin",
+       "fiyat": 160,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Tabule",
+       "ad2": "تبولة",
+       "aciklama": "Maydanoz, bulgur, domates, limon",
+       "fiyat": 150,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Fattuş",
+       "ad2": "فتوش",
+       "aciklama": "Çıtır ekmek, sumak, salata",
+       "fiyat": 170,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Falafel (6 adet)",
+       "ad2": "فلافل",
+       "aciklama": "Nohut köftesi, tahin sos",
+       "fiyat": 180,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Mercimek Çorbası",
+       "ad2": "شوربة عدس",
+       "aciklama": "Limon ile",
+       "fiyat": 110
+      }
+     ]
+    },
+    {
+     "ad": "Izgaralar",
+     "ad2": "المشاوي",
+     "urunler": [
+      {
+       "ad": "Karışık Izgara",
+       "ad2": "مشاوي مشكلة",
+       "aciklama": "Kebap, köfte, şiş tavuk",
+       "fiyat": 720,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Şiş Tavuk",
+       "ad2": "شيش طاووق",
+       "aciklama": "Sarımsaklı sos",
+       "fiyat": 340
+      },
+      {
+       "ad": "Adana Kebap",
+       "ad2": "كباب أضنة",
+       "aciklama": "Acılı",
+       "fiyat": 380,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Kuzu Pirzola",
+       "ad2": "ريش غنم",
+       "aciklama": "Közde",
+       "fiyat": 580
+      },
+      {
+       "ad": "Izgara Köfte",
+       "ad2": "كفتة مشوية",
+       "aciklama": "Pilav, domates",
+       "fiyat": 340
+      }
+     ]
+    },
+    {
+     "ad": "Şavurma & Dürüm",
+     "ad2": "الشاورما واللفائف",
+     "urunler": [
+      {
+       "ad": "Tavuk Şavurma",
+       "ad2": "شاورما دجاج",
+       "aciklama": "Sarımsaklı sos, turşu",
+       "fiyat": 220
+      },
+      {
+       "ad": "Et Şavurma",
+       "ad2": "شاورما لحم",
+       "aciklama": "Tahin sos, domates",
+       "fiyat": 290
+      },
+      {
+       "ad": "Şavurma Tabağı",
+       "ad2": "صحن شاورما",
+       "aciklama": "Pilav, salata, patates",
+       "fiyat": 380
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "ad2": "الحلويات",
+     "urunler": [
+      {
+       "ad": "Künefe",
+       "ad2": "كنافة",
+       "aciklama": "Sıcak, şerbetli",
+       "fiyat": 220,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Baklava (4 dilim)",
+       "ad2": "بقلاوة",
+       "aciklama": "Fıstıklı",
+       "fiyat": 220
+      },
+      {
+       "ad": "Muhallebi",
+       "ad2": "مهلبية",
+       "aciklama": "Gül suyu, fıstık",
+       "fiyat": 140
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "ad2": "المشروبات",
+     "urunler": [
+      {
+       "ad": "Arap Kahvesi",
+       "ad2": "قهوة عربية",
+       "aciklama": "Kakule ile",
+       "fiyat": 90
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "ad2": "قهوة تركية",
+       "aciklama": "Lokum ile",
+       "fiyat": 100
+      },
+      {
+       "ad": "Çay",
+       "ad2": "شاي",
+       "aciklama": "Demli",
+       "fiyat": 35
+      },
+      {
+       "ad": "Naneli Limonata",
+       "ad2": "ليمون بالنعناع",
+       "aciklama": "Taze",
+       "fiyat": 100
+      },
+      {
+       "ad": "Taze Portakal Suyu",
+       "ad2": "عصير برتقال طازج",
+       "aciklama": "Sıkma",
+       "fiyat": 130
+      },
+      {
+       "ad": "Ayran",
+       "ad2": "عيران",
+       "aciklama": "Soğuk",
+       "fiyat": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nevada",
+   "ad": "Nevada Coffee",
+   "semt": "Esenyurt",
+   "tur": "Kahveci",
+   "saat": "",
+   "adres": "Mardinn Hotel, Nazım Hikmet Blv. No:80A, Esenyurt",
+   "telefon": "",
+   "slogan": "Otelin içinde, kahvenin keyfi",
+   "diller": [
+    "tr",
+    "en"
+   ],
+   "tema": {
+    "ana": "#1D3B53",
+    "vurgu": "#D08C60",
+    "zemin": "#F4F6F8",
+    "yuzey": "#FFFFFF",
+    "yazi": "#14222E",
+    "soluk": "#566574",
+    "baslik_font": "Sora",
+    "govde_font": "Inter"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Espresso Bazlı",
+     "ad2": "Espresso Based",
+     "urunler": [
+      {
+       "ad": "Espresso",
+       "ad2": "Espresso",
+       "aciklama": "Tek shot",
+       "fiyat": 80
+      },
+      {
+       "ad": "Americano",
+       "ad2": "Americano",
+       "aciklama": "Uzun içim",
+       "fiyat": 110
+      },
+      {
+       "ad": "Cappuccino",
+       "ad2": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 130
+      },
+      {
+       "ad": "Latte",
+       "ad2": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Flat White",
+       "ad2": "Flat White",
+       "aciklama": "İnce süt",
+       "fiyat": 140
+      },
+      {
+       "ad": "Mocha",
+       "ad2": "Mocha",
+       "aciklama": "Çikolata",
+       "fiyat": 150
+      },
+      {
+       "ad": "Caramel Macchiato",
+       "ad2": "Caramel Macchiato",
+       "aciklama": "Karamel sos",
+       "fiyat": 160,
+       "etiket": "Şefin önerisi"
+      }
+     ]
+    },
+    {
+     "ad": "Demleme",
+     "ad2": "Brewed",
+     "urunler": [
+      {
+       "ad": "Filtre Kahve",
+       "ad2": "Filter Coffee",
+       "aciklama": "Günün çekirdeği",
+       "fiyat": 110
+      },
+      {
+       "ad": "V60",
+       "ad2": "V60",
+       "aciklama": "Elle demleme",
+       "fiyat": 150
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "ad2": "Turkish Coffee",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk Kahveler",
+     "ad2": "Iced Coffee",
+     "urunler": [
+      {
+       "ad": "Ice Latte",
+       "ad2": "Iced Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 140
+      },
+      {
+       "ad": "Cold Brew",
+       "ad2": "Cold Brew",
+       "aciklama": "12 saat demlenmiş",
+       "fiyat": 150,
+       "etiket": "Yeni"
+      },
+      {
+       "ad": "Frappe",
+       "ad2": "Frappe",
+       "aciklama": "Vanilya",
+       "fiyat": 160
+      }
+     ]
+    },
+    {
+     "ad": "Tatlı & Atıştırmalık",
+     "ad2": "Sweets and Bites",
+     "urunler": [
+      {
+       "ad": "Cheesecake",
+       "ad2": "Cheesecake",
+       "aciklama": "Böğürtlen",
+       "fiyat": 220
+      },
+      {
+       "ad": "Tiramisu",
+       "ad2": "Tiramisu",
+       "aciklama": "Mascarpone",
+       "fiyat": 220
+      },
+      {
+       "ad": "Kruvasan",
+       "ad2": "Croissant",
+       "aciklama": "Tereyağlı",
+       "fiyat": 130
+      },
+      {
+       "ad": "Kaşarlı Tost",
+       "ad2": "Cheese Toast",
+       "aciklama": "Kalın dilim",
+       "fiyat": 190
+      },
+      {
+       "ad": "Hindi Füme Sandviç",
+       "ad2": "Smoked Turkey Sandwich",
+       "aciklama": "Kaşar, marul",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Çay & Sıcaklar",
+     "ad2": "Tea and Hot Drinks",
+     "urunler": [
+      {
+       "ad": "Çay",
+       "ad2": "Tea",
+       "aciklama": "Demli",
+       "fiyat": 35
+      },
+      {
+       "ad": "Bitki Çayı",
+       "ad2": "Herbal Tea",
+       "aciklama": "Ihlamur, adaçayı",
+       "fiyat": 80
+      },
+      {
+       "ad": "Sıcak Çikolata",
+       "ad2": "Hot Chocolate",
+       "aciklama": "Krema",
+       "fiyat": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "balkon",
+   "ad": "Balkon Cafe",
+   "semt": "Esenyurt",
+   "tur": "Kafe",
+   "saat": "",
+   "adres": "Atatürk Blv. No:84, Esenyurt",
+   "telefon": "",
+   "slogan": "Atatürk Bulvarı'nda balkon keyfi",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#BE3A4D",
+    "vurgu": "#EDAE49",
+    "zemin": "#FFF8F2",
+    "yuzey": "#FFFFFF",
+    "yazi": "#2E1A1D",
+    "soluk": "#7A5258",
+    "baslik_font": "Poppins",
+    "govde_font": "Rubik"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Balkon Kahvaltı",
+     "urunler": [
+      {
+       "ad": "Balkon Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, yumurta, reçel, bal",
+       "fiyat": 350,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağında",
+       "fiyat": 200
+      },
+      {
+       "ad": "Kaşarlı Mantarlı Omlet",
+       "aciklama": "Taze mantar",
+       "fiyat": 220
+      },
+      {
+       "ad": "Sucuklu Sahan Yumurta",
+       "aciklama": "Dana sucuk",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Balkon Sandviçleri",
+     "urunler": [
+      {
+       "ad": "Tavuklu Sandviç",
+       "aciklama": "Izgara tavuk, marul",
+       "fiyat": 240
+      },
+      {
+       "ad": "Karışık Tost",
+       "aciklama": "Sucuk, kaşar",
+       "fiyat": 210
+      },
+      {
+       "ad": "Falafel Wrap",
+       "aciklama": "Humus, turşu",
+       "fiyat": 230,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Ton Balıklı Tost",
+       "aciklama": "Kaşar",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Mutfak",
+     "urunler": [
+      {
+       "ad": "Tavuk Sote",
+       "aciklama": "Pilav",
+       "fiyat": 290
+      },
+      {
+       "ad": "Fırın Makarna",
+       "aciklama": "Peynirli",
+       "fiyat": 250
+      },
+      {
+       "ad": "Hamburger",
+       "aciklama": "Dana köfte",
+       "fiyat": 290
+      },
+      {
+       "ad": "Çıtır Tavuk & Patates",
+       "aciklama": "Sos ile",
+       "fiyat": 300
+      }
+     ]
+    },
+    {
+     "ad": "Kahve & Çay",
+     "urunler": [
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Cappuccino",
+       "aciklama": "İkili köpük",
+       "fiyat": 130
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      },
+      {
+       "ad": "Çay",
+       "aciklama": "Demli",
+       "fiyat": 35
+      },
+      {
+       "ad": "Sıcak Çikolata",
+       "aciklama": "Krema",
+       "fiyat": 150
+      }
+     ]
+    },
+    {
+     "ad": "Soğuk & Tatlı",
+     "urunler": [
+      {
+       "ad": "Çilekli Limonata",
+       "aciklama": "Taze çilek",
+       "fiyat": 120
+      },
+      {
+       "ad": "Ice Latte",
+       "aciklama": "Buzlu",
+       "fiyat": 140
+      },
+      {
+       "ad": "Milkshake (Vanilya)",
+       "aciklama": "Dondurma",
+       "fiyat": 170
+      },
+      {
+       "ad": "Waffle",
+       "aciklama": "Meyve, çikolata",
+       "fiyat": 280
+      },
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Frambuaz",
+       "fiyat": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "berra",
+   "ad": "Berra Cafe & Restaurant",
+   "semt": "Esenyurt",
+   "tur": "Kafe / restoran",
+   "saat": "",
+   "adres": "1985. Sk. No:5, Ihlamur Park içi, Esenyurt",
+   "telefon": "0544 760 34 21",
+   "slogan": "Ihlamur Park'ta ağaç gölgesinde sofra",
+   "diller": [
+    "tr"
+   ],
+   "tema": {
+    "ana": "#556B2F",
+    "vurgu": "#C8742B",
+    "zemin": "#F7F8EE",
+    "yuzey": "#FFFFFF",
+    "yazi": "#232D12",
+    "soluk": "#5E6A45",
+    "baslik_font": "Fraunces",
+    "govde_font": "Manrope"
+   },
+   "fiyat_kaynak": "ornek",
+   "kategoriler": [
+    {
+     "ad": "Park Kahvaltısı",
+     "urunler": [
+      {
+       "ad": "Berra Kahvaltı Tabağı",
+       "aciklama": "Peynir, zeytin, yumurta, reçel, bal, çay",
+       "fiyat": 360,
+       "etiket": "Şefin önerisi"
+      },
+      {
+       "ad": "Serpme Kahvaltı (2 kişilik)",
+       "aciklama": "Sıcaklar, reçeller",
+       "fiyat": 720
+      },
+      {
+       "ad": "Kuymak",
+       "aciklama": "Trabzon peyniri",
+       "fiyat": 250
+      },
+      {
+       "ad": "Menemen",
+       "aciklama": "Tereyağlı",
+       "fiyat": 200
+      },
+      {
+       "ad": "Sahanda Sucuk",
+       "aciklama": "Dana sucuk",
+       "fiyat": 230
+      }
+     ]
+    },
+    {
+     "ad": "Restoran",
+     "urunler": [
+      {
+       "ad": "Izgara Köfte",
+       "aciklama": "Pilav, közlenmiş biber",
+       "fiyat": 380
+      },
+      {
+       "ad": "Tavuk Şiş",
+       "aciklama": "Pilav",
+       "fiyat": 340
+      },
+      {
+       "ad": "Karışık Izgara",
+       "aciklama": "Kebap, köfte, tavuk",
+       "fiyat": 680
+      },
+      {
+       "ad": "Mantı",
+       "aciklama": "Yoğurt",
+       "fiyat": 310
+      },
+      {
+       "ad": "Etli Güveç",
+       "aciklama": "Fırında",
+       "fiyat": 460
+      }
+     ]
+    },
+    {
+     "ad": "Salata & Makarna",
+     "urunler": [
+      {
+       "ad": "Mevsim Salata",
+       "aciklama": "Taze",
+       "fiyat": 190,
+       "etiket": "Vejetaryen"
+      },
+      {
+       "ad": "Tavuklu Salata",
+       "aciklama": "Mısır",
+       "fiyat": 260
+      },
+      {
+       "ad": "Penne Arrabbiata",
+       "aciklama": "Acı biber",
+       "fiyat": 250,
+       "etiket": "Acı"
+      },
+      {
+       "ad": "Kremalı Tavuk Makarna",
+       "aciklama": "Mantarlı",
+       "fiyat": 290
+      }
+     ]
+    },
+    {
+     "ad": "Tatlılar",
+     "urunler": [
+      {
+       "ad": "Künefe",
+       "aciklama": "Sıcak",
+       "fiyat": 220
+      },
+      {
+       "ad": "Sütlaç",
+       "aciklama": "Fırın",
+       "fiyat": 140
+      },
+      {
+       "ad": "Cheesecake",
+       "aciklama": "Limonlu",
+       "fiyat": 220
+      }
+     ]
+    },
+    {
+     "ad": "İçecekler",
+     "urunler": [
+      {
+       "ad": "Demlik Çay",
+       "aciklama": "Tek kişilik",
+       "fiyat": 90
+      },
+      {
+       "ad": "Türk Kahvesi",
+       "aciklama": "Lokum",
+       "fiyat": 100
+      },
+      {
+       "ad": "Latte",
+       "aciklama": "Süt köpüklü",
+       "fiyat": 130
+      },
+      {
+       "ad": "Limonata",
+       "aciklama": "Naneli",
+       "fiyat": 100
+      },
+      {
+       "ad": "Ayran",
+       "aciklama": "Soğuk",
+       "fiyat": 50
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

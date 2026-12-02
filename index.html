@@ -1,0 +1,867 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Örnek QR Menüler</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta charset="utf-8">
+<style>
+:root{
+  --bg:#f5f4f0;--yuz:#ffffff;--yaz:#1d1c1a;--sol:#5f5b54;--cizgi:#dedbd3;
+  --vur:#1f4fbf;--vur-yaz:#ffffff;--odak:#1f4fbf;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#16161a;--yuz:#202026;--yaz:#f1efea;--sol:#a8a49b;--cizgi:#34343c;
+    --vur:#8fb0ff;--vur-yaz:#10131c;--odak:#8fb0ff;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#16161a;--yuz:#202026;--yaz:#f1efea;--sol:#a8a49b;--cizgi:#34343c;
+  --vur:#8fb0ff;--vur-yaz:#10131c;--odak:#8fb0ff;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);-webkit-text-size-adjust:100%}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--odak);outline-offset:2px}
+.mw :focus-visible{outline-color:var(--odak)}
+
+/* ---------- Satıcı ekranı ---------- */
+.dz{min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--yaz);
+  font:400 1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:max(28px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(40px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.dz-in{max-width:1040px;margin:0 auto}
+.dz h1{font-size:clamp(1.75rem,6vw,2.5rem);line-height:1.1;margin:0 0 10px;letter-spacing:-.01em}
+.dz-ac{margin:0 0 24px;color:var(--sol);max-width:60ch}
+.sekmeler{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0}
+.sekme{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--cizgi);background:var(--yuz);color:var(--yaz);cursor:pointer;font-weight:600;font-size:.9375rem;transition:background .15s,color .15s}
+.sekme[aria-pressed="true"]{background:var(--yaz);color:var(--bg);border-color:var(--yaz)}
+.sekme small{font-weight:400;opacity:.75;margin-left:6px}
+.semt{margin:0 0 36px}
+.semt h2{font-size:1.125rem;margin:0 0 14px;display:flex;align-items:baseline;gap:10px}
+.semt h2 span{font-size:.8125rem;color:var(--sol);font-weight:400}
+.izgara{display:grid;grid-template-columns:1fr;gap:14px;margin:0;padding:0;list-style:none}
+@media (min-width:640px){.izgara{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.izgara{grid-template-columns:repeat(3,1fr)}}
+.kart{position:relative;background:var(--yuz);border:1px solid var(--cizgi);border-radius:16px;padding:0;display:flex;flex-direction:column;gap:0;min-width:0;overflow:hidden;transition:border-color .2s ease-out,transform .2s ease-out}
+.kart:hover{border-color:var(--sol)}
+.kart:active{transform:scale(.98)}
+.kart-g{padding:14px;display:flex;flex-direction:column;gap:12px}
+.kk{--fb:Georgia,"Times New Roman",serif;position:relative;height:96px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;background:var(--ana);color:var(--ana-yazi);border-bottom:3px solid var(--vurgu)}
+.kk>*:not(.desen){position:relative}
+.kk .mono{width:56px;height:56px;font-size:1.25rem}
+.kk-ik{display:flex;gap:6px}
+.kk-ik span{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--ana-yazi) 40%,transparent);background:color-mix(in srgb,var(--ana-yazi) 12%,transparent)}
+.kk-ik svg{width:20px;height:20px}
+.kart-ust{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.kart-ust>div:first-child{min-width:0}
+.kart h3{margin:0;font-size:1.125rem;line-height:1.25;overflow-wrap:anywhere}
+.kart-alt{margin:2px 0 0;color:var(--sol);font-size:.875rem}
+.rozet{display:inline-block;margin-top:8px;padding:2px 10px;border-radius:999px;font-size:.75rem;font-weight:700;background:var(--vur);color:var(--vur-yaz)}
+.kq{flex:none;width:68px;height:68px;border-radius:8px;overflow:hidden;background:#fff;border:1px solid var(--cizgi)}
+.kq svg{display:block;width:100%;height:100%}
+.kq.bos{display:grid;place-items:center;border:1.5px dashed var(--sol);font-size:.6875rem;color:var(--sol);background:transparent;text-align:center;line-height:1.15}
+.ac-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;background:var(--yaz);color:var(--bg);text-decoration:none;font-weight:700;font-size:.9375rem}
+.ac-btn::after{content:"";position:absolute;inset:0;border-radius:16px}
+.ac-btn:focus-visible{outline-offset:3px}
+.hata{padding:24px;border:1px dashed var(--sol);border-radius:12px;color:var(--yaz)}
+
+/* ---------- Menü ekranı ---------- */
+.mw{
+  --ana:#1f3a5f;--vurgu:#c8963e;--zemin:#faf8f4;--yuzey:#ffffff;--yazi:#1c1b19;--soluk:#6b665e;
+  --ana-yazi:#fff;--vurgu-yazi:#7a5410;--vurgu-ust:#111;--cizgi:rgb(128 128 128 / .28);--odak:var(--vurgu-yazi);
+  --fb:Georgia,serif;--fg:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --pl:max(20px,env(safe-area-inset-left,0px));--pr:max(20px,env(safe-area-inset-right,0px));
+  min-height:100vh;min-height:100dvh;color:var(--yazi);font-family:var(--fg);font-size:1rem;line-height:1.45;
+  background:color-mix(in srgb,var(--zemin) 90%,var(--yazi));
+  display:flex;flex-direction:column;align-items:center;
+  padding-bottom:max(24px,env(safe-area-inset-bottom,0px))
+}
+.menu{width:100%;max-width:480px;background:var(--zemin);position:relative;overflow:clip}
+.px{padding-left:var(--pl);padding-right:var(--pr)}
+.serit{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--yuzey);color:var(--yazi);font-size:.75rem;line-height:1.35;border-bottom:1px solid var(--cizgi);padding-top:2px;padding-bottom:2px}
+.serit button{flex:none;width:44px;height:44px;border:0;background:transparent;color:inherit;font-size:1.25rem;cursor:pointer;border-radius:8px}
+.ust{position:relative;overflow:hidden;background:var(--ana);color:var(--ana-yazi);--odak:var(--ana-yazi);padding-top:6px;padding-bottom:28px;border-bottom:4px solid var(--vurgu)}
+.desen{position:absolute;inset:0;width:100%;height:100%;color:var(--ana-yazi);opacity:.17;pointer-events:none;-webkit-mask-image:linear-gradient(165deg,#000 10%,rgb(0 0 0 / .25) 85%);mask-image:linear-gradient(165deg,#000 10%,rgb(0 0 0 / .25) 85%)}
+.ust>*:not(.desen){position:relative}
+.kimlik{display:flex;align-items:center;gap:16px;margin-top:12px}
+.tip-kart .kimlik{flex-direction:column;text-align:center;gap:12px}
+.kimlik>div{min-width:0}
+.mono{flex:none;display:grid;place-items:center;width:72px;height:72px;background:var(--vurgu);color:var(--vurgu-ust);font-family:var(--fb);font-weight:700;font-size:1.75rem;line-height:1;letter-spacing:-.02em;box-shadow:0 0 0 3px var(--ana),0 0 0 5px color-mix(in srgb,var(--ana-yazi) 55%,transparent)}
+.sk-daire{border-radius:50%}.sk-kare{border-radius:22%}.sk-kemer{border-radius:50% 50% 14% 14%}
+.sk-altigen{border-radius:0;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);box-shadow:none}
+.tip-kart .mono{width:80px;height:80px;font-size:2rem}
+.ck-sira{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.tip-kart .ck-sira,.tip-kart .eylem{justify-content:center}
+.ck{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;font-size:.8125rem;font-weight:600;background:color-mix(in srgb,var(--ana-yazi) 14%,transparent);border:1px solid color-mix(in srgb,var(--ana-yazi) 38%,transparent)}
+.eylem{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;font-weight:700;font-size:.9375rem;text-decoration:none;border:1.5px solid var(--ana-yazi);color:var(--ana-yazi);background:transparent;transition:transform .15s ease-out,background .15s ease-out}
+.btn.bir{background:var(--vurgu);color:var(--vurgu-ust);border-color:var(--vurgu)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.ik{flex:none;display:grid;place-items:center;width:var(--b,44px);height:var(--b,44px);border-radius:30%;color:var(--vurgu-yazi);background:color-mix(in srgb,var(--vurgu) 16%,var(--yuzey));border:1px solid color-mix(in srgb,var(--vurgu) 32%,transparent)}
+.ik svg{width:62%;height:62%}
+.ust-sira{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.geri{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-size:.8125rem;text-decoration:underline;text-underline-offset:3px}
+.dil{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.dil button{min-height:36px;min-width:44px;padding:0 12px;border:0;background:transparent;color:inherit;font-size:.8125rem;font-weight:700;cursor:pointer}
+.dil button[aria-pressed="true"]{background:var(--ana-yazi);color:var(--ana)}
+.ad{font-family:var(--fb);font-weight:700;font-size:clamp(1.75rem,8.5vw,2.375rem);line-height:1.05;margin:0;overflow-wrap:anywhere;letter-spacing:-.02em}
+.tip-kart .ad{font-size:clamp(2.25rem,11vw,3.25rem)}
+.slogan{margin:10px 0 0;font-size:1rem;max-width:32ch}
+.tip-kart .slogan{margin-left:auto;margin-right:auto}
+.cipler{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--zemin);border-bottom:1px solid var(--cizgi)}
+.cip-kap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cip-kap::-webkit-scrollbar{display:none}
+.cip{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--cizgi);background:transparent;color:var(--yazi);font-family:var(--fg);font-weight:600;font-size:.875rem;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
+.cip[aria-current="true"]{background:var(--ana);color:var(--ana-yazi);border-color:var(--ana)}
+.kat{padding-top:26px;scroll-margin-top:calc(var(--chip-h,56px) + env(safe-area-inset-top,0px))}
+.kat-bas{display:flex;align-items:center;gap:12px}
+.kat-bas h2{margin:0;flex:1;min-width:0;font-family:var(--fb);font-weight:700;font-size:1.5rem;line-height:1.2;color:var(--yazi);letter-spacing:-.01em;overflow-wrap:anywhere}
+.say{flex:none;font-size:.8125rem;font-weight:600;color:var(--soluk);padding:2px 10px;border-radius:999px;border:1px solid var(--cizgi)}
+.ayrac{display:flex;align-items:center;gap:8px;margin:10px 0 4px}
+.ayrac::before,.ayrac::after{content:"";flex:1;height:1px;background:var(--vurgu);opacity:.55}
+.ayrac::before{flex:0 0 24px}
+.ayrac i{width:7px;height:7px;transform:rotate(45deg);background:var(--vurgu)}
+.izg{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:10px}
+@media (max-width:339px){.izg{grid-template-columns:1fr}}
+.uk{display:flex;flex-direction:column;gap:8px;min-width:0;padding:12px;border-radius:16px;background:var(--yuzey);border:1px solid var(--cizgi);transition:transform .15s ease-out,background .15s ease-out}
+.uk-ust{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.uk .u-fy{font-size:.9375rem;padding-top:2px}
+.uk .u-ad{font-size:.9375rem}
+.uk .u-ac{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.uk .etiket{margin-top:auto;align-self:flex-start}
+.uk-g{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.urun:active{transform:scale(.98)}
+.lst{display:block}
+.urun.l{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid var(--cizgi);transition:transform .15s ease-out}
+.urun.l:last-child{border-bottom:0}
+.l-g{flex:1;min-width:0}
+.l-sira{display:flex;align-items:flex-end;gap:8px}
+.l-sira .u-ad{flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
+.nokta{flex:1;min-width:12px;margin-bottom:.4em;border-bottom:2px dotted color-mix(in srgb,var(--soluk) 70%,transparent)}
+.isaret{box-shadow:0 0 0 2px var(--vurgu)}
+.one{padding-top:20px}
+.one-bas{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.one-bas svg{width:20px;height:20px;color:var(--vurgu-yazi);flex:none}
+.one-bas h2{margin:0;font-family:var(--fb);font-weight:700;font-size:1.25rem;color:var(--yazi)}
+.sirit-k{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin-left:calc(-1 * var(--pl));margin-right:calc(-1 * var(--pr));padding:2px var(--pr) 8px var(--pl);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sirit-k::-webkit-scrollbar{display:none}
+.oc{flex:none;scroll-snap-align:start;width:148px;min-height:176px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:start;padding:14px;border-radius:20px;border:1px solid color-mix(in srgb,var(--vurgu) 40%,transparent);background:color-mix(in srgb,var(--vurgu) 10%,var(--yuzey));color:var(--yazi);font-family:var(--fg);cursor:pointer;transition:transform .15s ease-out}
+.oc:active{transform:scale(.97)}
+.oc .ik{--b:64px}
+.oc-ad{font-size:.9375rem;font-weight:700;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.oc-fy{margin-top:auto;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums}
+.oc-et{font-size:.75rem;font-weight:700;color:var(--vurgu-yazi)}
+.anim .rv{opacity:0;transform:translateY(12px);transition:opacity .35s ease-out var(--gec,0s),transform .35s ease-out var(--gec,0s)}
+.anim .rv.gor{opacity:1;transform:none}
+.etiket{display:inline-block;margin-top:7px;padding:2px 9px;border-radius:999px;font-size:.75rem;font-weight:700;line-height:1.4;color:var(--vurgu-yazi);background:color-mix(in srgb,var(--vurgu) 16%,var(--yuzey));border:1px solid color-mix(in srgb,var(--vurgu) 50%,transparent)}
+.u-ad{margin:0;font-size:1rem;font-weight:700;line-height:1.3;color:var(--yazi)}
+.u-ac{margin:3px 0 0;font-size:.8125rem;line-height:1.45;color:var(--soluk)}
+.u-fy{flex:none;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--yazi);text-align:end}
+.alt{margin-top:32px;background:var(--yuzey);border-top:1px solid var(--cizgi);padding-top:22px;padding-bottom:26px;font-size:.875rem}
+.alt dl{margin:0;display:grid;gap:12px}
+.alt dt{font-size:.75rem;color:var(--soluk);font-weight:600}
+.alt dd{margin:2px 0 0;user-select:text;-webkit-user-select:text;color:var(--yazi)}
+.imza{margin:22px 0 0;font-size:.75rem;color:var(--soluk);text-align:center}
+.masa{width:calc(100% - 32px);max-width:480px;margin:24px 16px 0;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:20px;padding:24px;text-align:center}
+.masa h2{margin:0;font-family:var(--fb);font-size:1.5rem;line-height:1.15;color:var(--yazi);overflow-wrap:anywhere}
+.masa p{margin:0;font-weight:600;color:var(--yazi)}
+.qr{width:200px;height:200px;margin:18px auto 14px;background:#fff;border-radius:12px;overflow:hidden}
+.qr svg{display:block;width:100%;height:100%}
+.qr.bos{display:grid;place-items:center;padding:14px;border:2px dashed var(--soluk);background:transparent;color:var(--soluk);font-size:.875rem;font-weight:600}
+@media (min-width:900px){
+  .mw{flex-direction:row;align-items:flex-start;justify-content:center;gap:48px;padding:32px 24px}
+  .menu{border-radius:22px;box-shadow:0 1px 3px rgb(0 0 0 / .12),0 16px 48px rgb(0 0 0 / .14)}
+  .masa{position:sticky;top:32px;width:290px;margin:0}
+}
+/* ---------- örnek fotoğraflar ---------- */
+.fo{display:block;object-fit:cover;background:color-mix(in srgb,var(--vurgu) 14%,var(--yuzey,#eee))}
+.fo-l{flex:none;width:76px;height:76px;border-radius:14px}
+.fo-k{width:100%;aspect-ratio:4/3;height:auto;border-radius:12px}
+.uk.fotolu{padding:8px 8px 12px}
+.uk.fotolu .uk-ust,.uk.fotolu .uk-g,.uk.fotolu .etiket{margin-left:4px;margin-right:4px}
+.oc.fotolu{padding:0 0 12px;overflow:hidden;width:156px}
+.oc.fotolu>*:not(.fo){margin-left:12px;margin-right:12px}
+.oc .fo{width:100%;height:108px;border-radius:0}
+.kapakli{background-size:cover;background-position:center}
+.kk.kapakli{height:112px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div id="app"><p style="font:1rem system-ui,sans-serif;padding:24px">Yükleniyor…</p></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" onerror="document.write('&lt;script src=&quot;https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js&quot;&gt;&lt;\/script&gt;')"></script>
+<script src="fotolar.js"></script>
+<script>
+// Yayından sonra QR'ların göstereceği adres burada doldurulur (örn. 'https://.../index.html'). Boşsa QR yerine yer tutucu çıkar.
+// https adresinden (GitHub Pages vb.) açılınca QR o adresi gösterir; dosyadan/yerelde açılırsa QR yer tutucu çıkar.
+const TEMEL_URL = (function () {
+  const h = location.hostname;
+  const yerel = /^(localhost|127\.0\.0\.1)$/.test(h) || /(^|\.)claude\.ai$/.test(h) || /(^|\.)anthropic\.com$/.test(h) || /(^|\.)claudeusercontent\.com$/.test(h);
+  if (location.protocol === 'https:' && h && !yerel) return location.origin + location.pathname;
+  return '';
+})();
+
+(function () {
+'use strict';
+const app = document.getElementById('app');
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let veri = null, dil = 'tr', aktif = null, temizle = null;
+const seritKapali = {};
+const yuklenenFont = new Set();
+
+/* ---------- yardımcılar ---------- */
+function h(tag, attrs) {
+  const e = document.createElement(tag);
+  for (const k in (attrs || {})) {
+    const v = attrs[k];
+    if (v == null || v === false) continue;
+    if (k === 'class') e.className = v;
+    else if (k === 'text') e.textContent = v;
+    else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? '' : v);
+  }
+  for (let i = 2; i < arguments.length; i++) {
+    [].concat(arguments[i]).forEach(function (c) {
+      if (c == null || c === false) return;
+      e.append(c.nodeType ? c : document.createTextNode(c));
+    });
+  }
+  return e;
+}
+function tl(n) {
+  if (typeof n !== 'number' || !isFinite(n)) return '';
+  const tam = Number.isInteger(n);
+  const s = (tam ? String(n) : n.toFixed(2)).split('.');
+  return s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (s[1] ? ',' + s[1] : '') + ' ₺';
+}
+function urunSayisi(i) { return (i.kategoriler || []).reduce(function (t, k) { return t + (k.urunler || []).length; }, 0); }
+function menuUrl(slug) { return TEMEL_URL + '#' + slug; }
+
+/* ---------- renk ---------- */
+function rgb(c) {
+  const m = typeof c === 'string' && c.trim().match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if (!m) return null;
+  let s = m[1];
+  if (s.length === 3) s = s.replace(/./g, '$&$&');
+  return [0, 2, 4].map(function (i) { return parseInt(s.substr(i, 2), 16); });
+}
+function lum(c) {
+  const f = function (v) { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); };
+  return .2126 * f(c[0]) + .7152 * f(c[1]) + .0722 * f(c[2]);
+}
+function oran(a, b) { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
+function hex(c) { return '#' + c.map(function (v) { return Math.round(v).toString(16).padStart(2, '0'); }).join(''); }
+function enIyi(bg) { return oran([255, 255, 255], bg) >= oran([17, 17, 17], bg) ? [255, 255, 255] : [17, 17, 17]; }
+// fg, tüm zeminlerde min orana ulaşana dek en iyi okunur uca doğru karıştırılır
+function okunur(fg, bgs, min) {
+  const ok = function (c) { return bgs.every(function (b) { return oran(c, b) >= min; }); };
+  if (ok(fg)) return fg;
+  const hedef = enIyi(bgs[0]);
+  for (let t = .1; t <= 1.001; t += .1) {
+    const c = fg.map(function (v, i) { return v + (hedef[i] - v) * t; });
+    if (ok(c)) return c;
+  }
+  return hedef;
+}
+function temaHesapla(t) {
+  const v = { ana: '#1f3a5f', vurgu: '#c8963e', zemin: '#faf8f4', yuzey: '#ffffff', yazi: '#1c1b19', soluk: '#6b665e' };
+  const c = {};
+  Object.keys(v).forEach(function (k) { c[k] = rgb(t[k]) || rgb(v[k]); });
+  const yazi = okunur(c.yazi, [c.zemin, c.yuzey], 4.5);
+  const soluk = okunur(c.soluk, [c.zemin, c.yuzey], 4.5);
+  const anaYazi = enIyi(c.ana);
+  const vurguYazi = okunur(c.vurgu, [c.yuzey, c.zemin], 4.5);
+  return { ana: hex(c.ana), vurgu: hex(c.vurgu), zemin: hex(c.zemin), yuzey: hex(c.yuzey),
+    yazi: hex(yazi), soluk: hex(soluk), anaYazi: hex(anaYazi), vurguYazi: hex(vurguYazi) };
+}
+
+/* ---------- font ---------- */
+const SERIF = /(serif|playfair|lora|merriweather|cormorant|baskerville|abril|bodoni|crimson|garamond|fraunces|spectral|cinzel|gelasio)/i;
+function fontAdi(a) { return typeof a === 'string' && /^[\w ]{2,40}$/.test(a.trim()) ? a.trim() : ''; }
+function fontYukle(ad) {
+  if (!ad || yuklenenFont.has(ad)) return;
+  yuklenenFont.add(ad);
+  const fam = ad.replace(/ +/g, '+');
+  const link = h('link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + fam + ':wght@400;600;700&display=swap' });
+  link.addEventListener('error', function () {
+    link.remove(); // bu ailede 600/700 yoksa yalın istek
+    document.head.append(h('link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=' + fam + '&display=swap' }));
+  }, { once: true });
+  document.head.append(link);
+}
+function yigin(ad, baslik) {
+  const yedek = baslik ? (SERIF.test(ad) && !/sans/i.test(ad) ? 'Georgia,"Times New Roman",serif' : 'system-ui,"Segoe UI",Roboto,sans-serif')
+                       : 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+  return ad ? '"' + ad + '",' + yedek : yedek;
+}
+
+/* ---------- QR ---------- */
+function qrSvg(url) {
+  try {
+    if (typeof qrcode !== 'function') return '';
+    const q = qrcode(0, 'M'); q.addData(url); q.make();
+    const n = q.getModuleCount(); let d = '';
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) d += 'M' + (c + 4) + ' ' + (r + 4) + 'h1v1h-1z';
+    const w = n + 8;
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' ' + w + '" role="img" aria-label="QR kod" shape-rendering="crispEdges"><rect width="' + w + '" height="' + w + '" fill="#fff"/><path d="' + d + '" fill="#111"/></svg>';
+  } catch (e) { return ''; }
+}
+function qrKutu(slug, sinif, kucuk) {
+  const svg = TEMEL_URL ? qrSvg(menuUrl(slug)) : '';
+  if (svg) { const k = h('div', { class: sinif }); k.innerHTML = svg; return k; }
+  return h('div', { class: sinif + ' bos', 'aria-label': 'QR yer tutucu' }, kucuk ? 'QR sonra' : 'Yayından sonra QR eklenecek');
+}
+
+/* ---------- simgeler (çizgi SVG, 24x24) ---------- */
+const IC = {
+  kahve: '<path d="M5 10h11v4.5A4.5 4.5 0 0 1 11.5 19h-2A4.5 4.5 0 0 1 5 14.5z"/><path d="M16 11h1.5a2.3 2.3 0 0 1 0 4.6H16M4 21.5h13M8 3.5v3M11 3.5v3M14 3.5v3"/>',
+  cay: '<path d="M7 4h10c0 6.5-1.2 10.5-3.2 12.5h-3.6C8.2 14.500 7 10.500 7 4zM7.4 9h9.200M12 16.500v3.500M8 20.500h8"/>',
+  kebap: '<g transform="rotate(-45 12 12)"><path d="M1.500 12h21"/><rect x="4.500" y="8" width="4" height="8" rx="1.500"/><rect x="10" y="8.500" width="4" height="7" rx="1.500"/><rect x="15.500" y="8" width="4" height="8" rx="1.500"/></g>',
+  burger: '<path d="M4 10.500a8 6.500 0 0 1 16 0zM8 6.500h.01M12 5.500h.01M16 6.500h.01M3 13.500h18M4 16.500c2 2 3.500-1.500 5.500 0s3.500 1.500 5 0 3.500 1.500 5.500 0M5 19.500h14a1 1 0 0 0 1-1V17H4v1.500a1 1 0 0 0 1 1z"/>',
+  pizza: '<path d="M12 21.500 3.500 6.500a17 17 0 0 1 17 0z"/><circle cx="10" cy="9.500" r="1.300"/><circle cx="14.500" cy="10.500" r="1.300"/><circle cx="12" cy="15" r="1.200"/>',
+  tatli: '<path d="M4 20.500h16v-6.500H4zM6 14v-4h12v4M12 10V6.500M12 2.500c1.200 1.200 1.200 2.300 0 3-1.200-.7-1.200-1.800 0-3zM8 17.200c1.300 1 2.700 1 4 0s2.700-1 4 0"/>',
+  baklava: '<path d="M12 3l9 9-9 9-9-9zM7.500 7.500l9 9M16.500 7.500l-9 9"/><circle cx="12" cy="12" r="1.500"/>',
+  dondurma: '<path d="M8 12.500 12 22l4-9.500zM6.500 12.500a5.500 5.500 0 1 1 11 0zM10 16l2.500 4M13.500 15.500l-1.800 4"/>',
+  salata: '<path d="M3 12.500h18a9 8 0 0 1-18 0zM7 12.500c-.5-3 1.500-5.500 4-5.500 1.500 0 2 1.500.5 3.500M12 12.500c0-3 2-5 5.500-5 .5 3.500-1.500 5-5.500 5z"/>',
+  corba: '<path d="M3 11.500h18a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8zM8 3.500c-1 1.200 1 2.200 0 3.500M12 3.500c-1 1.200 1 2.200 0 3.500M16 3.500c-1 1.200 1 2.200 0 3.500M8 21.500h8"/>',
+  kahvalti: '<circle cx="12" cy="12" r="9"/><path d="M7.500 12.500c-.5-3 2-5 5-4.500s4.500 3 3 5.500-5 3.500-7 1.500c-.5-.5-.9-1.500-1-2.500z"/><circle cx="12" cy="11.500" r="1.800"/>',
+  icecek: '<path d="M6 7.500h12l-1.500 12.500a1.500 1.500 0 0 1-1.500 1.300H9A1.500 1.500 0 0 1 7.500 20zM6.800 12.500h10.400M13 7.500l1.700-5h3.300"/>',
+  ekmek: '<path d="M5 11a4 4 0 0 1 2.500-7h9A4 4 0 0 1 19 11v8.500a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1zM9 12.500v4.500M12 12.500v4.500M15 12.500v4.500"/>',
+  makarna: '<path d="M2.500 14.500h19a9.500 7 0 0 1-19 0zM6.500 14.500C6.500 10.500 9.500 8 12 8s5.500 2.500 5.500 6.500M9.500 14.500c0-2.500 1-4 2.500-4s2.500 1.500 2.500 4M12 3v3.500"/>',
+  balik: '<path d="M3 12c3-5 8.500-6 13-3l5-3v12l-5-3c-4.500 3-10 2-13-3zM8 11.200h.01M12 8.500c1 2 1 5 0 7"/>',
+  tavuk: '<path d="M14 3.500a6.500 6.500 0 0 1 6 6.500c0 3.500-2.800 6-6 6-1.400 0-2.600-.5-3.500-1.300L8 17.200M8 17.200l-1.500 1.500"/><circle cx="5" cy="19" r="1.600"/><circle cx="7.200" cy="20.800" r="1.400"/>',
+  nargile: '<path d="M10.500 3h3M12 3v3M9 6h6l-1 4h-4zM8 10.500h8M12 10.500v3M7 17a5 4 0 0 1 10 0v1a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3zM17 14c3 0 4 2 4 5.500"/>',
+  durum: '<g transform="rotate(-35 12 12)"><rect x="2.500" y="8" width="19" height="8" rx="4"/><path d="M8 8c1.200 2 1.200 6 0 8M13 8c1.200 2 1.200 6 0 8"/></g>',
+  pide: '<path d="M2 12c4-6.500 16-6.500 20 0-4 6.500-16 6.500-20 0zM6 12h12M8.500 9.800c2-1 5-1 7 0"/>',
+  et: '<path d="M4.500 10c0-4.500 5.500-6.500 10-4.500 4.500 2 7 5.500 4.500 9.500s-5.500 5.500-9.500 4.500S4.500 14.500 4.500 10z"/><path d="M12.500 9.500c2-.5 3.500.5 3.500 2.500"/><circle cx="9" cy="14" r="1.700"/>',
+  patates: '<path d="M5.500 10.500h13l-1.500 11H7zM8 10.500 9 4M11 10.500V3M14 10.500l.5-6.500M16.500 10.500l1-5"/>',
+  mocktail: '<path d="M4 4.500h16L12 13zM12 13v7.500M8 20.500h8M16 4.500l3-2.500"/><circle cx="8.500" cy="7" r=".6"/>',
+  boba: '<path d="M6 8h12l-1.500 12.500h-9zM5 8h14M12 8V2.500"/><circle cx="9.500" cy="17.500" r=".9"/><circle cx="12.500" cy="18" r=".9"/><circle cx="15" cy="16.500" r=".9"/>',
+  bingsu: '<path d="M3.500 14.500h17a8.500 6 0 0 1-17 0zM6 14.500C6 9.500 8.500 6 12 6s6 3.500 6 8.500M9.500 10.500l1.500 1.500M13.500 9.500l1 2"/>',
+  kurabiye: '<circle cx="12" cy="12" r="8.500"/><path d="M9 9h.01M14.500 8.500h.01M8.500 14h.01M13 13.500h.01M16 15h.01M12 17h.01"/>',
+  kase: '<path d="M3 12.500h18a9 8 0 0 1-18 0zM7 12.500a5 5 0 0 1 10 0M12 6V4.500"/>',
+  tabak: '<circle cx="12" cy="12" r="5.500"/><circle cx="12" cy="12" r="2.500"/><path d="M3.500 3.500v5a1.500 1.500 0 0 0 3 0v-5M5 10v10.500M20.500 3.500c-2 1-2.500 4.500-2.500 8h2.500M20.500 3.500v17"/>'
+};
+function katla(s) {
+  return String(s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/ş/g, 's').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/[âàá]/g, 'a').replace(/[îì]/g, 'i').replace(/û/g, 'u');
+}
+const KURAL = [
+  ['boba', /bubble|boba/], ['bingsu', /bingsu|buzlu/], ['dondurma', /dondurma|gelato|sorbe|affogato|ice cream/],
+  ['nargile', /nargile|hookah|shisha/], ['baklava', /kunefe|baklava|katmer|kadayif|sobiyet|kunafa/],
+  ['pizza', /pizza|margher|pepperoni/], ['burger', /burger|slider/],
+  ['durum', /tost|sandvic|sandwich|wrap|durum|toast|lavas|doner|shawarma|panini|bagel|kumru/],
+  ['pide', /pide|lahmacun|kusleme/],
+  ['makarna', /makarna|spagetti|spaghetti|penne|fettuc|tagliat|ravioli|noodle|ramen|lazanya|lasagna|linguine|carbonara|bolonez|rigatoni|gnocchi|pasta (al|con)/],
+  ['patates', /patates|fries|cips|onion ring|sogan halka|atistirmalik|snack|nugget/],
+  ['salata', /salata|salad|caesar|sezar|coban|roka/],
+  ['corba', /corba|beyran|paca\b|mercimek|soup|tarhana|kelle/],
+  ['kahvalti', /kahvalti|yumurta|menemen|omlet|sahan|sucuklu|\begg|breakfast|serpme|sabah|gune basla|brunch/],
+  ['kebap', /kebap|kebab|\bsis\b|adana|urfa|mangal|shish|tikka/],
+  ['tavuk', /tavuk|pilic|chicken|kanat|wings|hindi/],
+  ['balik', /balik|somon|levrek|cipura|karides|fish|salmon|shrimp|kalamar|calamari|midye|hamsi/],
+  ['et', /kofte|biftek|bonfile|steak|\bet\b|etli|antrikot|kuzu|pirzola|kavurma|ciger|sucuk|kiyma|meatball|lamb|beef|izgara|grill/],
+  ['ekmek', /ekmek|simit|pogaca|borek|croissant|kruvasan|acma|focaccia|gevrek|bread|firin/],
+  ['kurabiye', /kurabiye|cookie|biskuvi|lokum|macaron|granola/],
+  ['tatli', /tatli|\bpasta\b|cheesecake|tiramisu|brownie|sufle|profiterol|\btart|\bkek|cake|waffle|krep|crepe|muffin|donut|trilece|san sebastian|mousse|panna|dolci|sutlac|kazandibi|puding|dessert/],
+  ['cay', /\bcay|\btea\b|ihlamur|bitki|sahlep|salep|matcha|kusburnu|adacayi/],
+  ['kahve', /kahve|coffee|espresso|latte|cappuc|capuc|americano|mocha|mocca|macchiato|flat white|filtre|cortado|turk|v60|chemex|cold brew|frappe|nescafe|cezve|caffe|cikolata|chocolate|\bcaffe/],
+  ['mocktail', /mocktail|kokteyl|cocktail|limonata|mojito|spritz|lemonade|smoothie|frozen|sangria|churchill/],
+  ['icecek', /soguk|\bice\b|ayran|gazoz|\bkola|cola|soda|\bsu\b|meyve su|juice|shake|fanta|sprite|salgam|enerji|icecek|detox|drink|bevera/],
+  ['kase', /meze|humus|mutabbal|tabule|falafel|ezme|cacik|haydari|pilav|yahni|guvec|ev yemek|musakka|dolma|sarma|fasulye|nohut|\bkuru\b|manti|yemek/]
+];
+function ikonAdi(metin) {
+  const f = katla(metin);
+  for (let n = 0; n < KURAL.length; n++) if (KURAL[n][1].test(f)) return KURAL[n][0];
+  return '';
+}
+function simge(ad) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + (IC[ad] || IC.tabak) + '</svg>'; }
+function ikKutu(ad, b) {
+  const k = h('span', { class: 'ik', 'aria-hidden': 'true' });
+  if (b) k.style.setProperty('--b', b + 'px');
+  k.innerHTML = simge(ad);
+  return k;
+}
+function urunIkon(u, kat) { return ikonAdi((u.ad || '') + ' ' + (u.ad2 || '')) || ikonAdi(kat.ad) || ikonAdi(u.aciklama) || 'tabak'; }
+function katIkon(k) {
+  return ikonAdi(k.ad + ' ' + (k.ad2 || '')) || ((k.urunler || [])[0] ? urunIkon(k.urunler[0], k) : 'tabak');
+}
+
+/* ---------- örnek fotoğraflar (fotolar.js) ---------- */
+// Sıra önemli: özel olan önce. Eşleşme yoksa fotoğraf yerine simge kalır (yanlış fotoğraf göstermemek için).
+const FOTO_KURAL = [
+  ['nargile', /nargile|hookah|shisha/],
+  ['turk', /turk kahve|dibek|menengic|osmanli kahve|cezve|turkish coffee|arap kahve/],
+  ['yok', /buzlu cay|ice ?tea|soguk cay|ayran|salgam|\bdugh\b/],
+  ['boba', /bubble|boba|milk tea/],
+  ['simit', /simit|gevrek/],
+  ['kunefe', /kunefe|katmer|kunafa/],
+  ['brownie', /brownie/],
+  ['sutlac', /sole zerd|sutlu pirinc|sticky rice/],
+  ['sogukkahve', /(\bice\b|\biced\b|buzlu|soguk|cold).{0,20}(latte|kahve|americano|mocha|mocca|brew|coffee|macchiato|espresso)|(latte|americano|mocha|mocca|macchiato|coffee|kahve).{0,12}(\bice\b|\biced\b|buzlu|soguk)|cold brew/],
+  ['frappe', /frappe|frappuccino|milkshake|\bshake\b/],
+  ['matcha', /matcha/],
+  ['sicakcik', /sicak cikolata|hot chocolate|sahlep|salep|beyaz cikolata|cikolata \(sicak\)/],
+  ['espresso', /espresso|ristretto|cortado|macchiato|doppio|lungo/],
+  ['filtre', /filtre|v60|chemex|pour over|demleme|americano|aeropress|french press/],
+  ['latte', /latte|cappuc|capuc|flat white|mocha|mocca|nescafe|caffe|kahve|coffee/],
+  ['bitki', /ihlamur|bitki|adacay|kusburnu|yesil cay|papatya|melisa|kis cayi|herbal|nane limon|meyve cayi|ada cayi/],
+  ['boba', /bubble|boba/],
+  ['cay', /\bcay|\btea\b|semaver/],
+  ['bingsu', /bingsu/],
+  ['dondurma', /dondurma|gelato|sorbe|ice cream|affogato/],
+  ['limonata', /limonata|mojito|mocktail|kokteyl|cocktail|lemonade|spritz|blue lagoon|pina colada|churchill/],
+  ['smoothie', /smoothie|detox|frozen/],
+  ['meyvesuyu', /portakal suyu|meyve suyu|juice|nar suyu|taze sikma|havuc suyu|elma suyu/],
+  ['kola', /\bkola|\bcola|fanta|sprite|gazoz|enerji icecegi|red ?bull|ice ?tea|soguk cay|schweppes/],
+  ['su', /^su\b|\bsu \(|maden suyu|soda|sise su|pet su/],
+  ['tiramisu', /tiramisu/],
+  ['cheesecake', /cheesecake|san sebastian|cheese cake/],
+  ['brownie', /brownie/],
+  ['sufle', /sufle|souffle|lava cake|lav kek|volkan/],
+  ['sutlac', /sutlac|kazandibi|puding|muhallebi|trilece|keskul|tavuk gogsu|supangle|magnolia|panna cotta/],
+  ['waffle', /waffle|wafel/],
+  ['krep', /krep|crepe|pankek|pancake/],
+  ['kunefe', /kunefe|katmer|kunafa/],
+  ['baklava', /baklava|sobiyet|kadayif|fistik sarma|burma|tulumba|sekerpare/],
+  ['kurabiye', /kurabiye|cookie|macaron/],
+  ['kruvasan', /kruvasan|croissant/],
+  ['simit', /simit|gevrek/],
+  ['pasta', /\bpasta\b|\bkek\b|cake|mozaik|profiterol|\btart\b|ekler|cupcake|muffin|tatli tabagi/],
+  ['yumurta', /menemen|omlet|sahan|yumurta|\begg|shakshuka|kayseri usulu/],
+  ['kahvalti', /kahvalti|serpme|breakfast|brunch/],
+  ['doner', /doner|shawarma|iskender|gyro/],
+  ['tost', /tost|sandvic|sandwich|panini|kumru|\bclub\b|bagel|toast|ayvalik/],
+  ['durum', /durum|wrap|lavas|tantuni|burrito|quesadilla/],
+  ['burger', /burger|slider/],
+  ['pizza', /pizza|margherita|pepperoni|calzone/],
+  ['makarna', /makarna|penne|spagetti|spaghetti|fettuc|ravioli|lazanya|lasagna|noodle|linguine|carbonara|alfredo|bolonez|arrabbiata|rigatoni|gnocchi|pasta al|pasta con|tagliatelle/],
+  ['salata', /salata|salad|caesar|sezar|coban|roka|gavurdagi|shirazi|sirazi/],
+  ['beyran', /beyran|paca|kelle|tirit/],
+  ['corba', /corba|soup|mercimek|ezogelin|tarhana|yayla/],
+  ['iran', /koobideh|kubide|chelo|cheloo|joojeh|jujeh|zereshk|tahdig|gorme|ghormeh|polo\b|kabab|fesencan|fesenjan|barg/],
+  ['kebap', /kebap|kebab|\bsis\b|adana|urfa|beyti|ali nazik|testi|cop sis|patlican kebap|kuzu sis/],
+  ['kofte', /kofte|meatball|cig kofte/],
+  ['tavuk', /tavuk|pilic|chicken|kanat|wings|snitzel|schnitzel|nugget/],
+  ['balik', /balik|somon|levrek|cipura|karides|fish|salmon|shrimp|kalamar|calamari|midye|hamsi|alabalik/],
+  ['izgara', /biftek|bonfile|steak|antrikot|pirzola|kuzu|\bet\b|izgara|grill|kavurma|ciger|mangal|kasarli kofte|karisik|mixed/],
+  ['pide', /pide|lahmacun|kusbasili|kiymali/],
+  ['kumpir', /kumpir/],
+  ['patates', /patates|fries|cips|sogan halka|onion ring|citir/],
+  ['manti', /manti|dumpling/],
+  ['kore', /kimbap|gimbap|tteok|bibimbap|ramyeon|ramen|korean|kore|corn ?dog|japchae|bulgogi/],
+  ['falafel', /falafel/],
+  ['humus', /humus|hummus|mutabbal|tabule|baba ganus|muhammara/],
+  ['meze', /meze|ezme|haydari|cacik|ordovr|antipasti|peynir tabagi|tabak$/],
+  ['pilav', /pilav|\brice\b|pirinc/],
+  ['firin', /pogaca|borek|acma|focaccia|ekmek|catal|firin|pide ekmek|gozleme/]
+];
+function fotoAnahtar(metin) {
+  const f = katla(metin);
+  for (let n = 0; n < FOTO_KURAL.length; n++) if (FOTO_KURAL[n][1].test(f)) return FOTO_KURAL[n][0];
+  return '';
+}
+function fotoId(u, k, slug) {
+  const F = window.FOTOLAR || {};
+  const ka = k ? fotoAnahtar(k.ad + ' ' + (k.ad2 || '')) : '';
+  // kategori adına yalnız güvenli gruplarda düşülür (ör. "Kahvaltı" altındaki "Pişi")
+  let a = fotoAnahtar((u.ad || '') + ' ' + (u.ad2 || '')) || (/^(kahvalti|pizza|burger|nargile|bingsu|pide|makarna|kore)$/.test(ka) ? ka : '');
+  if (ka === 'sogukkahve' && /^(latte|espresso|filtre)$/.test(a)) a = 'sogukkahve';
+  const liste = F[a];
+  if (!liste || !liste.length) return '';
+  // aynı menüde aynı gruptan ürünler sırayla farklı fotoğraf alır; aynı ürün hep aynı fotoğrafı alır
+  if (fotoHafiza.has(u)) return fotoHafiza.get(u);
+  const s = fotoSay[a] = (fotoSay[a] || 0) + 1;
+  const id = liste[(karma((slug || '') + '|' + a) + s - 1) % liste.length];
+  fotoHafiza.set(u, id);
+  return id;
+}
+let fotoSay = {}, fotoHafiza = new Map();
+function fotoSifirla() { fotoSay = {}; fotoHafiza = new Map(); }
+function fotoSrc(id, w, hh) { return 'https://images.unsplash.com/photo-' + id + '?w=' + w + '&h=' + hh + '&fit=crop&crop=entropy&q=60&auto=format'; }
+function fotoImg(id, sinif, w, hh, yedek) {
+  const im = h('img', { class: 'fo ' + sinif, src: fotoSrc(id, w, hh), alt: '', loading: 'lazy', decoding: 'async', width: String(w / 2), height: String(hh / 2) });
+  im.addEventListener('error', function () { if (yedek) im.replaceWith(yedek()); else im.remove(); }, { once: true });
+  return im;
+}
+const TIP_FOTO = { mangal: 'kebap', nargile: 'nargile', tatli: 'kunefe', firin: 'firin', kore: 'kore', iran: 'iran', arap: 'humus', italyan: 'pizza', burger: 'burger', kahvalti: 'kahvalti', bistro: 'tabak', kafe: 'latte' };
+function kapakId(i, tip) {
+  const F = window.FOTOLAR || {};
+  const kats = i.kategoriler || [];
+  // önce imza/öne çıkan ürün, sonra işletme türü
+  for (let n = 0; n < kats.length; n++) for (const u of (kats[n].urunler || [])) {
+    if (u.etiket && /sefin|imza|populer|favori|oner/.test(katla(u.etiket))) { const id = fotoId(u, kats[n], i.slug); if (id) return id; }
+  }
+  const l = F[TIP_FOTO[tip.ad]] || F.tabak || [];
+  return l.length ? l[karma(i.slug) % l.length] : '';
+}
+function kapakYap(el, id, renk) {
+  if (!id) return;
+  const c = rgb(renk) || [0, 0, 0];
+  const r = 'rgb(' + c.join(' ') + ' / ';
+  el.classList.add('kapakli');
+  el.style.backgroundImage = 'linear-gradient(180deg,' + r + '.86),' + r + '.93)),url("' + fotoSrc(id, 960, 640) + '")';
+}
+
+/* ---------- türe göre desen / şekil / yerleşim ---------- */
+const DESENLER = { // [en, boy, çizim]
+  bean: [44, 44, '<g transform="rotate(35 22 22)"><ellipse cx="22" cy="22" rx="6" ry="10"/><path d="M22 12c-4.500 3.500 4.500 6.500 0 10s4.500 6.500 0 10"/></g>'],
+  mangal: [48, 56, '<path d="M24 10c5 6 8 10 8 15a8 8 0 0 1-16 0c0-4 2.500-5.500 4-9 1 2.500 2.500 3 4 3-1.500-3.500-1.500-6 0-9z"/><path d="M6 46h12M30 46h12"/>'],
+  nargile: [56, 28, '<path d="M0 8c7-8 14-8 21 0s14 8 21 0 10-6 14-3M0 22c7-8 14-8 21 0s14 8 21 0 10-6 14-3"/>'],
+  tatli: [32, 32, '<path d="M16 1l15 15-15 15L1 16zM16 9l7 7-7 7-7-7z"/>'],
+  bugday: [40, 60, '<path d="M20 56V10M20 18c-6-1-9-5-9-9 6 0 9 4 9 9zM20 18c6-1 9-5 9-9-6 0-9 4-9 9zM20 32c-6-1-9-5-9-9 6 0 9 4 9 9zM20 32c6-1 9-5 9-9-6 0-9 4-9 9zM20 46c-6-1-9-5-9-9 6 0 9 4 9 9zM20 46c6-1 9-5 9-9-6 0-9 4-9 9z"/>'],
+  dalga: [40, 20, '<circle cx="20" cy="20" r="18"/><circle cx="20" cy="20" r="12"/><circle cx="20" cy="20" r="6"/><circle cx="0" cy="10" r="18"/><circle cx="0" cy="10" r="12"/><circle cx="0" cy="10" r="6"/><circle cx="40" cy="10" r="18"/><circle cx="40" cy="10" r="12"/><circle cx="40" cy="10" r="6"/>'],
+  geo: [44, 44, '<rect x="9" y="9" width="26" height="26"/><rect x="9" y="9" width="26" height="26" transform="rotate(45 22 22)"/><circle cx="22" cy="22" r="4"/>'],
+  arap: [44, 44, '<path d="M22 2c6 8 15 10 20 20-5 10-14 12-20 20C16 34 7 32 2 22 7 12 16 10 22 2z"/><circle cx="22" cy="22" r="5"/>'],
+  italyan: [28, 28, '<g fill="currentColor" stroke="none"><rect width="14" height="14" fill-opacity=".7"/><rect x="14" y="14" width="14" height="14" fill-opacity=".7"/><rect x="14" width="14" height="14" fill-opacity=".25"/><rect y="14" width="14" height="14" fill-opacity=".25"/></g>'],
+  gunes: [52, 52, '<circle cx="26" cy="26" r="6"/><path d="M26 12v-5M26 40v5M12 26H7M40 26h5M16 16l-3.500-3.500M36 36l3.500 3.500M36 16l3.500-3.500M16 36l-3.500 3.500"/>'],
+  nokta: [28, 28, '<g fill="currentColor" stroke="none"><circle cx="7" cy="7" r="2.200"/><circle cx="21" cy="21" r="2.200"/><ellipse cx="21" cy="7" rx="2.200" ry="1.200" transform="rotate(30 21 7)"/><ellipse cx="7" cy="21" rx="2.200" ry="1.200" transform="rotate(-30 7 21)"/></g>'],
+  yaprak: [44, 44, '<path d="M22 40C11 34 9 20 22 6c13 14 11 28 0 34zM22 40V14M22 26l-5-4M22 31l6-5"/>']
+};
+const TIPLER = {
+  mangal: ['mangal', 'daire', 'liste'], nargile: ['nargile', 'kemer', 'liste'], tatli: ['tatli', 'kare', 'kart'],
+  firin: ['bugday', 'daire', 'kart'], kore: ['dalga', 'altigen', 'kart'], iran: ['geo', 'kemer', 'liste'],
+  arap: ['arap', 'kemer', 'liste'], italyan: ['italyan', 'kare', 'kart'], burger: ['nokta', 'altigen', 'kart'],
+  kahvalti: ['gunes', 'daire', 'kart'], bistro: ['yaprak', 'kare', 'liste'], kafe: ['bean', 'daire', 'kart']
+};
+function tipBul(i) {
+  const tur = katla(i.tur), ad = katla(i.ad + ' ' + i.slug);
+  const kn = (i.kategoriler || []).map(function (k) { return katla(k.ad); });
+  const kt = kn.join(' '), tu = tur + ' ' + ad;
+  let t;
+  if (/nargile/.test(tu)) t = 'nargile';
+  else if (/\biran/.test(tur)) t = 'iran';
+  else if (/\bkore/.test(tu)) t = 'kore';
+  else if (/dubai|arap|lubnan|suriye/.test(tu)) t = 'arap';
+  else if (/firin/.test(tur)) t = 'firin';
+  else if (/tatli|kunefe/.test(tu)) t = 'tatli';
+  else if (/mangal|kebap|kofteci|durum|beyran|kelle|paca/.test(tu)) t = 'mangal';
+  else if (/pizza|antipasti/.test(kt)) t = 'italyan';
+  else if (/burger/.test(kt)) t = 'burger';
+  else if (kn[0] && /kahvalti|sabah|gune/.test(kn[0])) t = 'kahvalti';
+  else if (/restoran|bistro/.test(tur)) t = 'bistro';
+  else t = 'kafe';
+  const c = TIPLER[t];
+  const yer = (/restoran/.test(tur) && c[2] === 'kart') ? 'liste' : c[2];
+  return { ad: t, desen: c[0], sekil: c[1], yer: yer };
+}
+function karma(s) { let n = 7; for (let k = 0; k < s.length; k++) n = (n * 31 + s.charCodeAt(k)) >>> 0; return n; }
+let desenNo = 0;
+function desenSvg(tip, slug) {
+  const d = DESENLER[tip.desen];
+  const id = 'dz' + (++desenNo);
+  const don = tip.desen === 'italyan' || tip.desen === 'dalga' ? 0 : [0, -14, 14, 28][karma(slug) % 4];
+  return '<svg class="desen" aria-hidden="true" focusable="false"><defs><pattern id="' + id + '" width="' + d[0] + '" height="' + d[1] + '" patternUnits="userSpaceOnUse" patternTransform="rotate(' + don + ')"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">' + d[2] + '</g></pattern></defs><rect width="100%" height="100%" fill="url(#' + id + ')"/></svg>';
+}
+function harfler(ad) {
+  const atla = /^(cafe|kafe|lounge|bistro|bar|restaurant|restoran|by|the|ve|de|&)$/i;
+  const tum = String(ad || '').split(/\s+/).filter(Boolean);
+  let k = tum.filter(function (w) { return !atla.test(w); });
+  if (!k.length) k = tum;
+  const up = function (s) { return s.toLocaleUpperCase('tr'); };
+  if (k.length >= 2) return up(k[0].charAt(0)) + up(k[1].charAt(0));
+  const w = k[0] || '?';
+  return up(w.charAt(0)) + (w.length > 2 ? w.charAt(1).toLocaleLowerCase('tr') : '');
+}
+function monoKutu(i, tip) { return h('div', { class: 'mono sk-' + tip.sekil, 'aria-hidden': 'true', text: harfler(i.ad) }); }
+function ustVars(el, t) {
+  const v = { ana: t.ana, vurgu: t.vurgu, 'ana-yazi': t.anaYazi, 'vurgu-ust': hex(enIyi(rgb(t.vurgu))), 'vurgu-yazi': t.vurguYazi, yuzey: t.yuzey, 'fb': 'var(--fb)' };
+  Object.keys(v).forEach(function (k) { if (k !== 'fb') el.style.setProperty('--' + k, v[k]); });
+}
+
+/* ---------- satıcı ekranı ---------- */
+let semtSecili = '';
+function dizin() {
+  aktif = null;
+  document.title = 'Örnek QR Menüler';
+  document.body.style.background = '';
+  const list = veri.isletmeler || [];
+  const semtler = [];
+  list.forEach(function (i) { if (semtler.indexOf(i.semt) < 0) semtler.push(i.semt); });
+  if (semtSecili && semtler.indexOf(semtSecili) < 0) semtSecili = '';
+
+  const sek = h('div', { class: 'sekmeler', role: 'group', 'aria-label': 'Semt' });
+  [''].concat(semtler).forEach(function (s) {
+    const say = s ? list.filter(function (i) { return i.semt === s; }).length : list.length;
+    sek.append(h('button', { class: 'sekme', type: 'button', 'aria-pressed': String(semtSecili === s),
+      onclick: function () { semtSecili = s; dizin(); } }, s || 'Tümü', h('small', { text: String(say) })));
+  });
+
+  const govde = h('div', {});
+  semtler.filter(function (s) { return !semtSecili || s === semtSecili; }).forEach(function (s) {
+    const grup = list.filter(function (i) { return i.semt === s; });
+    const ul = h('ul', { class: 'izgara' });
+    grup.forEach(function (i) {
+      const t = temaHesapla(i.tema || {});
+      const tip = tipBul(i);
+      const kk = h('div', { class: 'kk', 'aria-hidden': 'true' }, monoKutu(i, tip));
+      ustVars(kk, t);
+      kapakYap(kk, kapakId(i, tip), t.ana);
+      kk.insertAdjacentHTML('afterbegin', desenSvg(tip, i.slug));
+      const ikr = h('div', { class: 'kk-ik' });
+      (i.kategoriler || []).slice(0, 3).forEach(function (k) { const s = h('span'); s.innerHTML = simge(katIkon(k)); ikr.append(s); });
+      kk.append(ikr);
+      const kat = (i.kategoriler || []).length;
+      ul.append(h('li', { class: 'kart' },
+        kk,
+        h('div', { class: 'kart-g' },
+        h('div', { class: 'kart-ust' },
+          h('div', {},
+            h('h3', { text: i.ad }),
+            h('p', { class: 'kart-alt', text: i.tur + ' · ' + urunSayisi(i) + ' ürün · ' + kat + ' kategori' }),
+            i.fiyat_kaynak === 'gercek' ? h('span', { class: 'rozet', text: 'Gerçek fiyat' }) : null),
+          qrKutu(i.slug, 'kq', true)),
+        h('a', { class: 'ac-btn', href: '#' + encodeURIComponent(i.slug), 'aria-label': i.ad + ' menüsünü aç' }, 'Menüyü aç'))));
+    });
+    govde.append(h('section', { class: 'semt' }, h('h2', {}, s, h('span', { text: grup.length + ' işletme' })), ul));
+  });
+
+  app.replaceChildren(h('div', { class: 'dz' }, h('div', { class: 'dz-in' },
+    h('h1', { text: 'Örnek QR Menüler' }),
+    h('p', { class: 'dz-ac', text: 'Ziyarette işletmenin kartına dokun, menüyü telefonda göster. Fiyatlar örnek; menü fotoğrafı gelince gerçeğiyle değişir.' }),
+    sek, govde)));
+}
+
+/* ---------- menü ekranı ---------- */
+const ETIKET = {
+  tr: { adres: 'Adres', tel: 'Telefon', imza: 'QR menü örneği · Post Atölyesi', oku: 'Menü için okutun', geri: '← Tüm örnekler', one: 'Öne çıkanlar', ara: 'Ara', yol: 'Yol tarifi', say: function (n) { return n + ' ürün'; } },
+  ar: { adres: 'العنوان', tel: 'الهاتف', imza: 'QR menü örneği · Post Atölyesi', oku: 'للقائمة امسح الرمز', geri: '← Tüm örnekler', one: 'الأبرز', ara: 'اتصل', yol: 'الاتجاهات', say: function (n) { return n + ' صنف'; } },
+  en: { adres: 'Address', tel: 'Phone', imza: 'QR menü örneği · Post Atölyesi', oku: 'Scan for the menu', geri: '← Tüm örnekler', one: 'Highlights', ara: 'Call', yol: 'Directions', say: function (n) { return n + (n === 1 ? ' item' : ' items'); } }
+};
+const SVG_TEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
+const SVG_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.500-7-11.500a7 7 0 0 1 14 0C19 14.500 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>';
+const SVG_YILDIZ = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.600 5.600 6 .8-4.400 4.200 1.100 6L12 16.700 6.700 19.600l1.100-6L3.400 9.400l6-.8z"/></svg>';
+const ONE_ET = /sefin|populer|yeni|favori|oner|imza|ozel/;
+function menuEkrani(i, sessiz) {
+  fotoSifirla();
+  const t = temaHesapla(i.tema || {});
+  const bf = fontAdi(i.tema && i.tema.baslik_font), gf = fontAdi(i.tema && i.tema.govde_font);
+  fontYukle(bf); fontYukle(gf);
+  const diller = i.diller || ['tr'];
+  const d2 = diller.length > 1 ? diller[1] : null;
+  if (dil !== 'tr' && dil !== d2) dil = 'tr';
+  if (dil === 'ar') fontYukle('Cairo');
+  const L = ETIKET[dil] || ETIKET.tr;
+  const x = function (a, b) { return dil !== 'tr' && b ? b : a; };
+  const arEk = dil === 'ar' ? ',"Cairo"' : '';
+
+  const mw = h('div', { class: 'mw' });
+  const v = { ana: t.ana, vurgu: t.vurgu, zemin: t.zemin, yuzey: t.yuzey, yazi: t.yazi, soluk: t.soluk, 'ana-yazi': t.anaYazi, 'vurgu-yazi': t.vurguYazi, 'vurgu-ust': hex(enIyi(rgb(t.vurgu))) };
+  Object.keys(v).forEach(function (k) { mw.style.setProperty('--' + k, v[k]); });
+  mw.style.setProperty('--fb', yigin(bf, true).replace(/^("[^"]+")/, '$1' + arEk));
+  mw.style.setProperty('--fg', yigin(gf, false).replace(/^("[^"]+")/, '$1' + arEk));
+  document.body.style.background = t.zemin;
+
+  const menu = h('div', { class: 'menu', dir: dil === 'ar' ? 'rtl' : 'ltr', lang: dil });
+
+  if (!seritKapali[i.slug]) {
+    const gercek = i.fiyat_kaynak === 'gercek';
+    menu.append(h('div', { class: 'serit px', role: 'note' },
+      h('span', { text: gercek ? 'Fiyatlar işletmenin kendi sitesinden alındı (02.12.2026). Fotoğraflar örnektir.' : 'Örnek menü: ürün, fiyat ve fotoğraflar temsilidir; sizin menünüz ve fotoğraflarınızla güncellenir.' }),
+      h('button', { type: 'button', 'aria-label': 'Şeridi kapat', onclick: function () { seritKapali[i.slug] = true; menuYenile(i, true); } }, '×')));
+  }
+
+  const sira = h('div', { class: 'ust-sira' }, h('a', { class: 'geri', href: '#' }, L.geri));
+  if (d2) {
+    const dugme = function (kod, yazi, lang) {
+      return h('button', { type: 'button', lang: lang, 'aria-pressed': String(dil === kod), onclick: function () { if (dil !== kod) { dil = kod; menuYenile(i, true); } } }, yazi);
+    };
+    sira.append(h('div', { class: 'dil', role: 'group', 'aria-label': 'Dil / Language' },
+      dugme('tr', 'TR', 'tr'), d2 === 'ar' ? dugme('ar', 'العربية', 'ar') : dugme('en', 'EN', 'en')));
+  }
+  const tip = tipBul(i);
+  menu.className = 'menu tip-' + (tip.yer === 'kart' ? 'kart' : 'liste');
+  const chips = h('div', { class: 'ck-sira' });
+  [i.semt, i.tur, i.saat].filter(Boolean).forEach(function (c) { chips.append(h('span', { class: 'ck', text: c })); });
+  const eylem = h('div', { class: 'eylem' });
+  const tel = String(i.telefon || '').replace(/[^\d+]/g, '');
+  if (tel.length >= 7) { const a = h('a', { class: 'btn bir', href: 'tel:' + tel }); a.innerHTML = SVG_TEL; a.append(L.ara); eylem.append(a); }
+  if (i.adres) { const a = h('a', { class: 'btn', target: '_blank', rel: 'noopener', href: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(i.ad + ', ' + i.adres) }); a.innerHTML = SVG_PIN; a.append(L.yol); eylem.append(a); }
+  const hdr = h('header', { class: 'ust px' }, sira,
+    h('div', { class: 'kimlik' }, monoKutu(i, tip),
+      h('div', {}, h('h1', { class: 'ad', text: i.ad }), i.slogan ? h('p', { class: 'slogan', text: i.slogan }) : null)),
+    chips, eylem.children.length ? eylem : null);
+  kapakYap(hdr, kapakId(i, tip), t.ana);
+  hdr.insertAdjacentHTML('afterbegin', desenSvg(tip, i.slug));
+  menu.append(hdr);
+
+  const kats = i.kategoriler || [];
+  let cipBar = null;
+  const cipler = [];
+  if (kats.length) {
+    cipBar = h('div', { class: 'cip-kap px' });
+    kats.forEach(function (k, n) {
+      const b = h('button', { class: 'cip', type: 'button', 'data-n': n, onclick: function () {
+        const s = document.getElementById('kat-' + n);
+        if (s) s.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
+      } }, x(k.ad, k.ad2));
+      cipler.push(b); cipBar.append(b);
+    });
+    menu.append(h('nav', { class: 'cipler', 'aria-label': 'Kategoriler' }, cipBar));
+  }
+
+  const main = h('main', {});
+  // öne çıkanlar: etiketli ürünler, azsa her kategorinin ilki
+  const one = [];
+  kats.forEach(function (k, n) { (k.urunler || []).forEach(function (u, m) { if (u.etiket && ONE_ET.test(katla(u.etiket)) && one.length < 8) one.push([k, u, n, m]); }); });
+  if (one.length < 4) kats.forEach(function (k, n) {
+    const us = k.urunler || [];
+    let m = us.findIndex(function (u) { return fotoId(u, k, i.slug); });
+    if (m < 0) m = 0;
+    const u = us[m];
+    if (u && one.length < 6 && !one.some(function (o) { return o[1] === u; })) one.push([k, u, n, m]);
+  });
+  // fotolu kart yeterliyse yalnız onları göster (karışık şerit görünmesin)
+  const oneF = one.filter(function (o) { return fotoId(o[1], o[0], i.slug); });
+  if (oneF.length >= 3) one.splice(0, one.length, ...oneF);
+  if (one.length >= 3) {
+    const sirit = h('div', { class: 'sirit-k' });
+    one.forEach(function (o) {
+      const k = o[0], u = o[1];
+      const fid = fotoId(u, k, i.slug);
+      sirit.append(h('button', { class: 'oc' + (fid ? ' fotolu' : ''), type: 'button', onclick: function () {
+        const el = document.getElementById('u-' + o[2] + '-' + o[3]);
+        if (!el) return;
+        el.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'center' });
+        el.classList.add('isaret'); setTimeout(function () { el.classList.remove('isaret'); }, 1500);
+      } }, fid ? fotoImg(fid, '', 312, 216, null) : ikKutu(urunIkon(u, k)),
+        h('span', { class: 'oc-ad', text: x(u.ad, u.ad2) }),
+        u.etiket ? h('span', { class: 'oc-et', text: u.etiket }) : null,
+        h('span', { class: 'oc-fy', dir: 'ltr', text: tl(u.fiyat) })));
+    });
+    const sy = h('span'); sy.innerHTML = SVG_YILDIZ;
+    main.append(h('section', { class: 'one px', 'aria-labelledby': 'one-h' },
+      h('div', { class: 'one-bas' }, sy.firstChild, h('h2', { id: 'one-h', text: L.one })), sirit));
+  }
+  kats.forEach(function (k, n) {
+    const us = k.urunler || [];
+    const ik = h('span', { class: 'ik', 'aria-hidden': 'true' }); ik.style.setProperty('--b', '40px'); ik.innerHTML = simge(katIkon(k));
+    const sec = h('section', { class: 'kat px', id: 'kat-' + n, 'aria-labelledby': 'kh-' + n },
+      h('div', { class: 'kat-bas' }, ik, h('h2', { id: 'kh-' + n, text: x(k.ad, k.ad2) }), h('span', { class: 'say', text: L.say(us.length) })),
+      h('div', { class: 'ayrac', 'aria-hidden': 'true' }, h('i')));
+    const kap = h('div', { class: tip.yer === 'kart' ? 'izg' : 'lst' });
+    us.forEach(function (u, m) {
+      const ad = h('h3', { class: 'u-ad', text: x(u.ad, u.ad2) });
+      const fy = h('div', { class: 'u-fy', dir: 'ltr', text: tl(u.fiyat) });
+      const ac = u.aciklama ? h('p', { class: 'u-ac', text: u.aciklama }) : null;
+      const et = u.etiket ? h('span', { class: 'etiket', text: u.etiket }) : null;
+      const ikn = urunIkon(u, k);
+      const fid = fotoId(u, k, i.slug);
+      if (tip.yer === 'kart') {
+        kap.append(fid
+          ? h('div', { class: 'urun uk fotolu', id: 'u-' + n + '-' + m },
+              fotoImg(fid, 'fo-k', 400, 300, null), h('div', { class: 'uk-ust' }, ad, fy), h('div', { class: 'uk-g' }, ac), et)
+          : h('div', { class: 'urun uk', id: 'u-' + n + '-' + m },
+              h('div', { class: 'uk-ust' }, ikKutu(ikn, 40), fy), h('div', { class: 'uk-g' }, ad, ac), et));
+      } else {
+        kap.append(h('div', { class: 'urun l', id: 'u-' + n + '-' + m },
+          fid ? fotoImg(fid, 'fo-l', 160, 160, function () { return ikKutu(ikn, 44); }) : ikKutu(ikn, 44),
+          h('div', { class: 'l-g' }, h('div', { class: 'l-sira' }, ad, h('span', { class: 'nokta', 'aria-hidden': 'true' }), fy), ac, et)));
+      }
+    });
+    sec.append(kap);
+    main.append(sec);
+  });
+  menu.append(main);
+
+  const dl = h('dl', {});
+  if (i.adres) dl.append(h('div', {}, h('dt', { text: L.adres }), h('dd', { text: i.adres })));
+  if (i.telefon) dl.append(h('div', {}, h('dt', { text: L.tel }), h('dd', { dir: 'ltr', style: 'text-align:start', text: i.telefon })));
+  menu.append(h('footer', { class: 'alt px' }, dl, h('p', { class: 'imza', text: L.imza })));
+
+  const masa = h('aside', { class: 'masa', 'aria-label': 'Masa kartı önizlemesi', lang: dil },
+    h('h2', { text: i.ad }), qrKutu(i.slug, 'qr', false), h('p', { text: L.oku }));
+  mw.append(menu, masa);
+  app.replaceChildren(mw);
+  document.title = i.ad + ' · Örnek QR Menü';
+
+  // kaydırınca yumuşak belirme (hareket azaltma açıksa ya da dil değişiminde kapalı)
+  let io = null, yedek = 0;
+  const rvler = menu.querySelectorAll('.urun,.kat-bas,.one-bas');
+  document.addEventListener('touchstart', function () {}, { passive: true, once: true }); // iOS :active
+  if (!REDUCED && !sessiz && 'IntersectionObserver' in window && rvler.length) {
+    menu.classList.add('anim');
+    const ac = function (e) {
+      e.classList.add('gor');
+      setTimeout(function () { e.classList.remove('rv', 'gor'); }, 800);
+    };
+    io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { io.unobserve(en.target); ac(en.target); } });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    rvler.forEach(function (e, n) { e.classList.add('rv'); e.style.setProperty('--gec', ((n % 4) * 0.04) + 's'); io.observe(e); });
+    yedek = setTimeout(function () { rvler.forEach(function (e) { if (e.classList.contains('rv')) ac(e); }); }, 3500);
+  }
+  temizle = function () { if (io) io.disconnect(); clearTimeout(yedek); };
+
+  if (cipBar) {
+    const bar = cipBar.parentNode;
+    mw.style.setProperty('--chip-h', bar.offsetHeight + 'px');
+    const secs = kats.map(function (_, n) { return document.getElementById('kat-' + n); });
+    let idx = -1, bekle = false;
+    const ayarla = function (n) {
+      idx = n;
+      cipler.forEach(function (c, m) { if (m === n) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current'); });
+      const c = cipler[n], cr = c.getBoundingClientRect(), br = cipBar.getBoundingClientRect();
+      const fark = (cr.left + cr.width / 2) - (br.left + br.width / 2);
+      if (Math.abs(fark) > 4) cipBar.scrollBy({ left: fark, behavior: REDUCED ? 'auto' : 'smooth' });
+    };
+    const bak = function () {
+      bekle = false;
+      const cizgi = bar.getBoundingClientRect().bottom + 12;
+      let k = 0;
+      secs.forEach(function (s, n) { if (s.getBoundingClientRect().top <= cizgi) k = n; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) k = secs.length - 1;
+      if (k !== idx) ayarla(k);
+    };
+    const onScroll = function () { if (!bekle) { bekle = true; requestAnimationFrame(bak); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    const once = temizle;
+    temizle = function () { once(); window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); };
+    bak();
+  }
+}
+function menuYenile(i) { // dil/şerit değişince kaydırmayı koruyarak yeniden çiz
+  const y = window.scrollY;
+  if (temizle) { temizle(); temizle = null; }
+  menuEkrani(i, true);
+  window.scrollTo(0, y);
+}
+
+/* ---------- yönlendirme ---------- */
+function slugAl() {
+  try { return decodeURIComponent(location.hash.replace(/^#/, '')); } catch (e) { return ''; }
+}
+function render() {
+  if (temizle) { temizle(); temizle = null; }
+  const slug = slugAl();
+  if (!slug) dizin();
+  else {
+    const i = (veri.isletmeler || []).find(function (m) { return m.slug === slug; });
+    if (!i) {
+      aktif = null;
+      app.replaceChildren(h('div', { class: 'dz' }, h('div', { class: 'dz-in' },
+        h('p', { class: 'hata', text: 'Bu menü bulunamadı: ' + slug }),
+        h('p', {}, h('a', { href: '#' }, '← Tüm örnekler')))));
+    } else {
+      if (aktif !== slug) { dil = 'tr'; aktif = slug; }
+      menuEkrani(i);
+    }
+  }
+  window.scrollTo(0, 0);
+}
+
+fetch('menuler.json', { cache: 'no-store' })
+  .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(function (j) {
+    veri = j;
+    window.addEventListener('hashchange', render);
+    render();
+  })
+  .catch(function (e) {
+    app.replaceChildren(h('div', { class: 'dz' }, h('div', { class: 'dz-in' },
+      h('h1', { text: 'Örnek QR Menüler' }),
+      h('p', { class: 'hata', text: location.protocol === 'file:' ? 'Bu sayfa dosyadan açıldı. Menüleri görmek için yayın adresinden açın.' : 'Menü verisi yüklenemedi (menuler.json). ' + (e && e.message ? e.message : '') }))));
+  });
+})();
+</script>
+
+</html>
