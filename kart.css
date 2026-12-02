@@ -1,0 +1,107 @@
+/* Masa kartı yüzleri. Bütün ölçüler mm; kutu = kesim ölçüsü + her kenarda 3 mm taşma.
+   Kesim çizgisi kutunun 3 mm içindedir; yazı ve QR kesimden en az 5 mm içeride durur. */
+.yz{position:relative;overflow:hidden;box-sizing:border-box;background:var(--zemin);color:var(--yazi);
+  font-family:var(--fg);font-size:8pt;line-height:1.3;text-align:left;font-synthesis:none;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:none;text-size-adjust:none}
+.yz *{box-sizing:border-box;margin:0}
+.yz>*{position:absolute}
+.yz .panel{background:var(--ana)}
+.yz .pa{color:var(--ana-yazi)}
+.yz .mono{display:grid;place-items:center;background:var(--vurgu);color:var(--vurgu-ust);font-family:var(--fb);font-weight:700;line-height:1;letter-spacing:-.02em;
+  box-shadow:0 0 0 .5mm var(--ana),0 0 0 .8mm var(--halka)}
+.yz .ad{display:flex;align-items:flex-end;font-family:var(--fb);font-weight:700;line-height:1.05;letter-spacing:-.015em}
+.yz .ad span{display:block;width:100%}
+.yz .tek{white-space:nowrap}
+.yz .tek span{display:inline-block}
+.yz .tur.pa{color:var(--ana-soluk)}
+.yz .cagri{font-family:var(--fb);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.yz .qr{background:#fff}
+.yz .qr svg{display:block;width:100%;height:100%}
+.yz .qr.bos{display:grid;place-items:center;font-size:6pt;color:#000;border:.2mm solid #000}
+.yz .adres{font-family:Consolas,"Cascadia Mono",ui-monospace,Menlo,monospace;line-height:1.3}
+.yz .guven,.yz .ipucu{color:var(--soluk)}
+.yz .guven.pa{color:var(--ana-yazi)}
+.yz .yorum{font-family:var(--fb);font-weight:700;line-height:1.18;letter-spacing:-.01em}
+.yz .imza{font-size:4.5pt;line-height:1;color:var(--soluk);white-space:nowrap}
+.yz .bilgi{display:flex;flex-direction:column}
+.yz .b{display:flex;flex-direction:column}
+.yz .bl{color:var(--soluk)}
+.yz .bd{overflow-wrap:anywhere}
+
+/* --- b) Pleksi stand kartı: 100 × 150 (kutu 106 × 156) --- */
+.f-stand{width:106mm;height:156mm}
+.f-stand .panel{left:0;top:0;right:0;height:67mm;border-bottom:1.2mm solid var(--vurgu)}
+.f-stand .mono{left:12mm;top:12mm;width:15mm;height:15mm;font-size:17pt}
+.f-stand .ad{left:12mm;right:12mm;top:30mm;height:24mm}
+.f-stand .tur{left:12mm;right:12mm;top:57mm}
+.f-stand .cagri{left:12mm;right:12mm;top:74mm}
+.f-stand.on .qr{left:12mm;top:85mm;width:52mm;height:52mm}
+.f-stand .ipucu{left:69mm;right:11mm;top:85mm;height:52mm;display:flex;align-items:flex-end;font-size:8pt}
+.f-stand .adres{left:12mm;width:64mm;top:140.5mm}
+.f-stand .guven{left:12mm;right:11mm;top:144.5mm;font-size:6.3pt;white-space:nowrap}
+.f-stand .imza{right:11mm;top:141.3mm}
+.f-stand .yorum{left:12mm;right:12mm;top:74mm;font-size:15pt}
+.f-stand.arka .qr{left:12mm;top:93mm;width:44mm;height:44mm}
+.f-stand.arka .ipucu{left:12mm;right:11mm;top:139.5mm;height:auto;display:block;font-size:6.5pt}
+.f-stand .bilgi{left:62mm;right:11mm;top:93mm;height:44mm;justify-content:flex-end;gap:2.4mm}
+.f-stand .bl{font-size:6pt}
+.f-stand .bd{font-size:8.5pt;line-height:1.25}
+.f-stand.arka .imza{top:145.5mm}
+
+/* --- a) Çadır kart yüzü: 148 × 105 (kutu 154 × 111) --- */
+.f-cadir{width:154mm;height:111mm}
+.f-cadir .panel{left:0;top:0;bottom:0;width:83mm;border-right:1.2mm solid var(--vurgu)}
+.f-cadir .mono{left:12mm;top:12mm;width:13mm;height:13mm;font-size:15pt}
+.f-cadir .ad{left:12mm;width:62mm;top:29mm;height:60mm}
+.f-cadir .tur{left:12mm;width:62mm;top:92.5mm}
+.f-cadir .cagri{left:91mm;width:54mm;top:15.5mm}
+.f-cadir.on .qr{left:91mm;top:26mm;width:46mm;height:46mm}
+.f-cadir .adres{left:91mm;width:54mm;top:75.5mm}
+.f-cadir .guven{left:91mm;width:54mm;top:80mm;font-size:6.2pt;line-height:1.4}
+.f-cadir .imza{left:91mm;top:98.5mm}
+.f-cadir .yorum{left:91mm;width:54mm;top:15mm;font-size:11pt}
+.f-cadir.arka .qr{left:91mm;top:33mm;width:40mm;height:40mm}
+.f-cadir .bilgi{left:91mm;width:54mm;top:76.5mm;gap:1mm}
+.f-cadir .b{flex-direction:row;gap:2mm;align-items:baseline}
+.f-cadir .bl{font-size:6pt;flex:none;width:11mm}
+.f-cadir .bd{font-size:7.5pt}
+
+/* --- c) Masa sticker'ı: çap 80 (kutu 86 × 86, zemin taşmaya kadar dolu) --- */
+.f-sticker{width:86mm;height:86mm;background:var(--ana);color:var(--ana-yazi);text-align:center}
+.f-sticker .ad{left:23mm;width:40mm;top:11mm;height:13mm;text-align:center}
+.f-sticker .qr{left:26mm;top:26mm;width:34mm;height:34mm}
+.f-sticker .cagri{left:18mm;width:50mm;top:61.5mm}
+.f-sticker .guven{left:18mm;width:50mm;top:66.8mm;font-size:5.2pt;line-height:1.2}
+.f-sticker .adres{left:20.5mm;width:45mm;top:70mm}
+.f-sticker .imza{left:61.5mm;top:26mm;height:34mm;writing-mode:vertical-rl;font-size:4pt;color:var(--ana-soluk);text-align:center}
+
+/* --- d) Cep kartı: 85 × 55 (kutu 91 × 61) --- */
+.f-cep{width:91mm;height:61mm}
+.f-cep.on .panel{left:0;top:0;bottom:0;width:43mm;border-right:.8mm solid var(--vurgu)}
+.f-cep .mono{left:8mm;top:8mm;width:9mm;height:9mm;font-size:10pt;box-shadow:0 0 0 .35mm var(--ana),0 0 0 .6mm var(--halka)}
+.f-cep.on .ad{left:8mm;width:30mm;top:19.5mm;height:27mm}
+.f-cep .tur{left:8mm;width:30mm;top:48.5mm}
+.f-cep.on .qr{left:50.4mm;top:7.5mm;width:31mm;height:31mm}
+.f-cep .cagri{left:50.4mm;width:33mm;top:40.2mm}
+.f-cep .adres.iki{left:50.4mm;width:33mm;top:44.8mm;font-size:4.8pt}
+.f-cep .guven{left:50.4mm;width:33mm;top:50.2mm;font-size:4.6pt;line-height:1.2;white-space:nowrap}
+.f-cep.arka .panel{left:0;right:0;bottom:0;height:12mm;border-top:.8mm solid var(--vurgu)}
+.f-cep.arka .ad{left:8mm;width:52mm;top:51.3mm;height:4.2mm;align-items:center}
+.f-cep.arka .imza{right:8mm;top:52.8mm;color:var(--ana-soluk)}
+.f-cep.arka .qr{left:8mm;top:8mm;width:30mm;height:30mm}
+.f-cep.arka .ipucu{left:8mm;width:30mm;top:39.3mm;font-size:4.6pt;line-height:1.25}
+.f-cep .yorum{left:42mm;width:41mm;top:8mm;font-size:8pt}
+.f-cep .bilgi{left:42mm;width:41mm;top:23mm;gap:.9mm}
+.f-cep .b{flex-direction:row;gap:1.5mm;align-items:baseline}
+.f-cep .bl{font-size:4.6pt;flex:none;width:8mm}
+.f-cep .bd{font-size:5.6pt;line-height:1.25}
+
+/* --- Çadır açık şeridi: 148 × 272 (kutu 154 × 278) --- */
+.serit{position:relative;width:154mm;height:278mm;overflow:hidden;background:var(--zemin);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.serit .dil{position:absolute;left:0;right:0;top:0;height:15mm;display:flex;align-items:flex-end;justify-content:center;padding-bottom:3.5mm;font:5pt/1 system-ui,"Segoe UI",sans-serif;color:var(--soluk)}
+.serit .kesit{position:absolute;left:0;width:154mm;height:105mm;overflow:hidden}
+.serit .kesit .yz{position:absolute;left:0;top:-3mm}
+.serit .k-arka{top:15mm}
+.serit .k-arka .yz{transform:rotate(180deg)}
+.serit .k-on{top:120mm}
+.serit .taban{position:absolute;left:0;right:0;top:225mm;height:53mm;display:grid;place-items:center;font:5pt/1 system-ui,"Segoe UI",sans-serif;color:var(--soluk)}

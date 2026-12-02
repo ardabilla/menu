@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5f4f0">
+<title>Masa kartları · basılı QR menü ürünleri</title>
+<meta name="description" content="Menü kodunun masada duracağı dört basılı ürün: çadır kart, pleksi stand kartı, masa sticker'ı, cep kartı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="kart.css">
+<style>
+:root{--bg:#f5f4f0;--yuz:#fff;--yaz:#1d1c1a;--sol:#5f5b54;--cizgi:#dedbd3;--odak:#1f4fbf;
+  --pl:max(16px,env(safe-area-inset-left,0px));--pr:max(16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;color:var(--yaz);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,p,dl,dd{margin:0}
+:focus-visible{outline:2px solid var(--odak);outline-offset:2px}
+.bas{padding:20px var(--pr) 16px var(--pl)}
+.bas .imz{font-size:13px;color:var(--sol)}
+.bas h1{font:700 28px/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin-top:4px}
+.bas .alt{margin-top:8px;font-size:15px;color:var(--sol);max-width:52ch}
+
+/* masa sahnesi: ölçüler mm, dünya JS ile ekrana ölçeklenir */
+.sahne{position:relative;overflow:hidden;aspect-ratio:1/1;background:#ebe7de;contain:layout paint}
+.dunya{position:absolute;left:50%;top:70%;width:0;height:0;transform-style:preserve-3d}
+.dunya>*{position:absolute;backface-visibility:visible}
+.masa{left:-800mm;top:-500mm;width:1600mm;height:1000mm;transform:rotateX(90deg);
+  background:repeating-linear-gradient(90deg,rgb(60 36 12 / .09) 0 .6mm,transparent .6mm 130mm),#c9a77e}
+.golge{transform-origin:50% 50%;background:radial-gradient(closest-side,rgb(40 24 8 / .34),rgb(40 24 8 / .16) 55%,transparent)}
+.kirp{overflow:hidden}
+.duz .kirp{position:relative}
+.dunya>.kirp{position:absolute}
+.kirp.daire{border-radius:50%}
+.kagit{background:#f1ede4}
+.kagit.ic{background:#ddd7ca}
+.pleksi{background:rgb(255 255 255 / .22);border:.7mm solid rgb(255 255 255 / .78);border-radius:1mm}
+.pleksi.on{background:linear-gradient(112deg,transparent 38%,rgb(255 255 255 / .16) 46%,rgb(255 255 255 / .05) 54%,transparent 62%)}
+.yatan{box-shadow:0 0 1.2mm rgb(40 24 8 / .4)}
+.blok-on{background:#7d5b3c}
+.blok-ust{background:#96724d}
+.blok-ust i{position:absolute;left:3mm;right:3mm;top:10mm;height:2mm;background:#2c1d12}
+.blok-yan{background:#644730}
+.sahne-not{padding:8px var(--pr) 0 var(--pl);font-size:13px;color:var(--sol)}
+
+.panel-kol{padding:16px var(--pr) 32px var(--pl)}
+.alan-ad{display:block;font-size:13px;color:var(--sol);margin-bottom:4px}
+select,input[type=text]{width:100%;min-height:48px;padding:0 12px;border:1px solid var(--cizgi);border-radius:8px;background:var(--yuz);color:var(--yaz);font:inherit}
+.sekme{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:16px;padding:4px;border-radius:12px;background:#e9e6df}
+.sekme button{min-height:44px;padding:0 4px;border:0;border-radius:8px;background:transparent;color:var(--sol);font:500 14px/1.1 inherit;cursor:pointer;transition:background-color .15s ease-out,color .15s ease-out}
+.sekme button[aria-pressed=true]{background:var(--yuz);color:var(--yaz);box-shadow:0 0 0 1px var(--cizgi)}
+.sekme button:active{transform:scale(.97)}
+.kunye{margin-top:24px}
+.kunye h2{font:700 22px/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+.kunye .cumle{margin-top:4px;font-size:17px;max-width:40ch}
+.kunye dl{margin-top:16px;border-top:1px solid var(--cizgi)}
+.kunye dl div{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--cizgi);font-size:14px}
+.kunye dt{color:var(--sol)}
+.bolum{margin-top:32px;font:700 17px/1.2 Georgia,"Times New Roman",serif}
+.duzler{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+.duz figcaption{font-size:13px;color:var(--sol);margin-bottom:4px}
+.duz{margin:0;min-width:0}
+.duz-ic{position:relative;box-shadow:0 1px 3px rgb(0 0 0 / .22)}
+.duz-ic.daire{border-radius:50%}
+.duz .duz-ic>.kirp{position:absolute;left:0;top:0;transform-origin:0 0}
+details{margin-top:24px;border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-size:15px}
+.wifi{display:grid;gap:12px;padding:4px 0 16px}
+.wifi p{font-size:13px;color:var(--sol)}
+.baski{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;background:var(--yaz);color:#fff;font-weight:600;text-decoration:none}
+.btn:active{transform:scale(.97)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;color:var(--yaz);text-underline-offset:3px}
+.baski-not{margin-top:8px;font-size:13px;color:var(--sol);max-width:60ch}
+
+@media (min-width:900px){
+  .bas{padding:32px 32px 24px;max-width:1280px;margin:0 auto}
+  main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(360px,1fr);gap:32px;align-items:start;max-width:1280px;margin:0 auto;padding:0 32px 48px}
+  .sahne-kol{position:sticky;top:24px}
+  .sahne{aspect-ratio:5/4;border-radius:12px}
+  .sahne-not{padding-left:0}
+  .panel-kol{padding:0}
+  .duzler.cift{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" onerror="document.write('&lt;script src=&quot;https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js&quot;&gt;&lt;\/script&gt;')"></script>
+<script src="veri.js"></script>
+<script src="kart.js"></script>
+</head>
+<body>
+<header class="bas">
+  <p class="imz">Post Atölyesi</p>
+  <h1>Masa kartları</h1>
+  <p class="alt">Menü kodunun masada duracağı dört basılı ürün. İşletmeyi ve ürünü seçin; kart o işletmenin rengi ve adıyla çizilir.</p>
+</header>
+<main>
+  <section class="sahne-kol" aria-label="Masada görünüm">
+    <div class="sahne" id="sahne" role="img" aria-label="Seçilen ürünün masa üstünde görünümü"><div class="dunya" id="dunya"></div></div>
+    <p class="sahne-not" id="sahneNot"></p>
+  </section>
+  <section class="panel-kol">
+    <label class="alan-ad" for="isl">İşletme</label>
+    <select id="isl"></select>
+    <div class="sekme" id="sekme" role="group" aria-label="Ürün"></div>
+    <div class="kunye">
+      <h2 id="fAd"></h2>
+      <p class="cumle" id="fCumle"></p>
+      <dl>
+        <div><dt>Ölçü</dt><dd id="fOlcu"></dd></div>
+        <div><dt>Malzeme</dt><dd id="fMalzeme"></dd></div>
+        <div><dt>Menü adresi</dt><dd id="fAdres" style="overflow-wrap:anywhere"></dd></div>
+      </dl>
+    </div>
+    <h2 class="bolum">Yüzler</h2>
+    <div class="duzler" id="duzler"></div>
+    <details id="wifiKutu">
+      <summary>Arka yüze Wi-Fi satırı ekle</summary>
+      <div class="wifi">
+        <div><label class="alan-ad" for="wa">Ağ adı</label><input type="text" id="wa" maxlength="32" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+        <div><label class="alan-ad" for="ws">Şifre</label><input type="text" id="ws" maxlength="63" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+        <p>Yalnızca bu ekranda ve baskı sayfasında kullanılır; boş bırakılırsa satır basılmaz.</p>
+      </div>
+    </details>
+    <div class="baski">
+      <a class="btn" id="bTek" target="_blank" rel="noopener">Baskı sayfasını aç</a>
+      <a class="lnk" id="bA4" target="_blank" rel="noopener"></a>
+    </div>
+    <p class="baski-not">Baskı sayfası 3 mm taşma payı ve kesim işaretleriyle açılır. Yazdırırken ölçek %100, kenar boşluğu yok.</p>
+  </section>
+</main>
+<script>
+(function () {
+'use strict';
+var M = window.MasaKart, h = M.h, F = M.FORMATLAR, PXMM = 96 / 25.4;
+var kok = document.documentElement, hatalar = 0;
+window.addEventListener('error', function () { hatalar++; kok.dataset.hata = hatalar; });
+var liste = window.MASA_VERI || [];
+var el = function (id) { return document.getElementById(id); };
+var sahne = el('sahne'), dunya = el('dunya'), duzler = el('duzler'), secim = el('isl');
+var SIRA = ['cadir', 'stand', 'sticker', 'cep'];
+/* genis: sahne eninde görünen mm; rx/ry: bakış açısı; ust: masa temas noktasının sahnedeki yeri */
+var BAKIS = {
+  cadir:   { genis: 228, sol: 55, rx: -17, ry: -31, ust: 74, not: 'Katlanmış hali: yüz 148 × 105 mm, yükseklik yaklaşık 10 cm.' },
+  stand:   { genis: 250, rx: -11, ry: -28, ust: 84, not: 'Pleksi L stand içinde: kart 100 × 150 mm.' },
+  sticker: { genis: 150, rx: -52, ry: -12, ust: 52, not: 'Masaya yapışık: çap 80 mm.' },
+  cep:     { genis: 210, rx: -25, ry: -29, ust: 60, not: 'Kartlıkta ön yüz, masada arka yüz: 85 × 55 mm.' }
+};
+var d = { slug: '', f: 'cadir' };
+
+function oku() {
+  var p = decodeURIComponent(location.hash.replace(/^#/, '')).split('/');
+  if (liste.some(function (x) { return x.slug === p[0]; })) d.slug = p[0];
+  if (F[p[1]]) d.f = p[1];
+  if (!d.slug && liste[0]) d.slug = liste[0].slug;
+}
+function isletme() { return liste.filter(function (x) { return x.slug === d.slug; })[0]; }
+function sec() { return { wifiAd: el('wa').value.trim(), wifiSifre: el('ws').value.trim() }; }
+
+function kirp(yz, en, boy, daire) {
+  var k = h('div', { class: 'kirp' + (daire ? ' daire' : '') });
+  k.style.width = en + 'mm'; k.style.height = boy + 'mm';
+  yz.style.position = 'absolute'; yz.style.left = '-3mm'; yz.style.top = '-3mm';
+  k.append(yz);
+  return k;
+}
+function koy(e, x, y, en, boy, tr, origin) {
+  e.style.left = x + 'mm'; e.style.top = y + 'mm';
+  if (en) { e.style.width = en + 'mm'; e.style.height = boy + 'mm'; }
+  e.style.transform = tr; if (origin) e.style.transformOrigin = origin;
+  return e;
+}
+function kutu(sinif) { return h('div', { class: sinif }); }
+function golge(en, boy, x, z) { return koy(kutu('golge'), -en / 2, -boy / 2, en, boy, 'translate3d(' + x + 'mm,-.3mm,' + z + 'mm) rotateX(90deg)'); }
+
+/* Masada duruş: her nesne gerçek mm ölçüsünde, gerçek kart yüzüyle kurulur. */
+function sahneKur(i) {
+  var s = sec(), f = d.f, p = [kutu('masa')];
+  if (f === 'cadir') {
+    // ikizkenar üçgen: yüz 105, taban 50 → eğim asin(25/105) = 13,8°
+    p.push(golge(200, 120, 8, -6));
+    p.push(koy(kutu('kagit'), -74, -25, 148, 50, 'translateY(-.4mm) rotateX(90deg)'));
+    p.push(koy(kutu('kagit ic'), -74, -105, 148, 105, 'translateZ(-25mm) rotateX(-13.8deg)', '50% 100%'));
+    p.push(koy(kirp(M.yuz('cadir', 'on', i, s), 148, 105), -74, -105, 0, 0, 'translateZ(25mm) rotateX(13.8deg)', '50% 100%'));
+  } else if (f === 'stand') {
+    p.push(golge(160, 100, 6, -18));
+    p.push(koy(kutu('pleksi'), -52, -26, 104, 52, 'translate3d(0,-.5mm,-16mm) rotateX(90deg)'));
+    p.push(koy(kutu('pleksi'), -52, -154, 104, 154, 'translateZ(-1.2mm) rotateX(12deg)', '50% 100%'));
+    p.push(koy(kirp(M.yuz('stand', 'on', i, s), 100, 150), -50, -151.5, 0, 0, 'rotateX(12deg)', '50% 100%'));
+    p.push(koy(kutu('pleksi on'), -52, -154, 104, 154, 'translateZ(1.2mm) rotateX(12deg)', '50% 100%'));
+  } else if (f === 'sticker') {
+    var st = kirp(M.yuz('sticker', 'on', i, s), 80, 80, true); st.classList.add('yatan');
+    p.push(koy(st, -40, -40, 0, 0, 'translateY(-.3mm) rotateX(90deg) rotateZ(-9deg)'));
+  } else {
+    p.push(golge(120, 60, 4, 0));
+    var ust = kutu('blok-ust'); ust.append(h('i'));
+    p.push(koy(kutu('blok-yan'), -11, -12, 22, 12, 'translateX(-38mm) rotateY(90deg)'));
+    p.push(koy(kutu('blok-yan'), -11, -12, 22, 12, 'translateX(38mm) rotateY(90deg)'));
+    p.push(koy(ust, -38, -11, 76, 22, 'translateY(-12mm) rotateX(90deg)'));
+    p.push(koy(kutu('blok-on'), -38, -12, 76, 12, 'translateZ(11mm)'));
+    p.push(koy(kirp(M.yuz('cep', 'on', i, s), 85, 55), -42.5, -67, 0, 0, 'rotateX(7deg)', '50% 100%'));
+    var yt = kirp(M.yuz('cep', 'arka', i, s), 85, 55); yt.classList.add('yatan');
+    p.push(koy(yt, -42.5, -27.5, 0, 0, 'translate3d(34mm,-.3mm,64mm) rotateX(90deg) rotateZ(-15deg)'));
+  }
+  dunya.replaceChildren.apply(dunya, p);
+  el('sahneNot').textContent = BAKIS[f].not;
+  sahne.setAttribute('aria-label', i.ad + ': ' + F[f].ad + ', masa üstünde görünüm');
+  olcekle();
+}
+function olcekle() {
+  var b = BAKIS[d.f], k = sahne.clientWidth / (b.genis * PXMM);
+  if (sahne.clientHeight < sahne.clientWidth) k *= Math.max(.8, sahne.clientHeight / sahne.clientWidth * 1.08);
+  sahne.style.perspective = Math.round(1100 * PXMM * k) + 'px';
+  sahne.style.perspectiveOrigin = '50% 28%';
+  dunya.style.top = b.ust + '%'; dunya.style.left = (b.sol || 50) + '%';
+  dunya.style.transform = 'scale3d(' + k + ',' + k + ',' + k + ') rotateX(' + b.rx + 'deg) rotateY(' + b.ry + 'deg)';
+  var kutular = duzler.querySelectorAll('.duz-ic');
+  for (var n = 0; n < kutular.length; n++) {
+    var ic = kutular[n], en = +ic.dataset.en, boy = +ic.dataset.boy;
+    var s = Math.min(1, ic.parentNode.clientWidth / (en * PXMM));
+    ic.style.width = (en * PXMM * s) + 'px'; ic.style.height = (boy * PXMM * s) + 'px';
+    ic.firstChild.style.transform = 'scale(' + s + ')';
+  }
+}
+function duzKur(i) {
+  var f = d.f, Fm = F[f], s = sec(), taraflar = Fm.arka ? ['on', 'arka'] : ['on'];
+  duzler.classList.toggle('cift', taraflar.length > 1 && Fm.en <= 100);
+  duzler.replaceChildren.apply(duzler, taraflar.map(function (t) {
+    var ic = h('div', { class: 'duz-ic' + (Fm.daire ? ' daire' : '') }, kirp(M.yuz(f, t, i, s), Fm.en, Fm.boy, Fm.daire));
+    ic.dataset.en = Fm.en; ic.dataset.boy = Fm.boy;
+    return h('figure', { class: 'duz' }, h('figcaption', { text: taraflar.length > 1 ? (t === 'on' ? 'Ön yüz' : 'Arka yüz') : 'Baskı yüzü' }), ic);
+  }));
+}
+function baglantilar(i) {
+  var s = sec(), Fm = F[d.f];
+  var q = 'i=' + encodeURIComponent(i.slug) + '&f=' + d.f + (s.wifiAd ? '&wa=' + encodeURIComponent(s.wifiAd) : '') + (s.wifiAd && s.wifiSifre ? '&ws=' + encodeURIComponent(s.wifiSifre) : '');
+  el('bTek').href = 'baski.html?' + q + '&d=tek';
+  el('bA4').href = 'baski.html?' + q + '&d=a4';
+  el('bA4').textContent = 'A4\'e dizili aç (' + (Fm.a4.sutun * Fm.a4.satir) + ' adet)';
+}
+var sira = 0;
+function ciz() {
+  var i = isletme(); if (!i) return;
+  var Fm = F[d.f], benim = ++sira;
+  secim.value = d.slug;
+  Array.prototype.forEach.call(el('sekme').children, function (b) { b.setAttribute('aria-pressed', b.dataset.f === d.f ? 'true' : 'false'); });
+  el('fAd').textContent = Fm.ad; el('fCumle').textContent = Fm.cumle;
+  el('fOlcu').textContent = Fm.olcu; el('fMalzeme').textContent = Fm.malzeme;
+  el('fAdres').textContent = M.menuUrl(i.slug).replace(/^https:\/\//, '');
+  el('wifiKutu').hidden = !Fm.arka;
+  duzKur(i); sahneKur(i); baglantilar(i);
+  M.sigdir(document);
+  var son = function () {
+    if (benim !== sira) return;
+    M.sigdir(document);
+    kok.dataset.qr = document.querySelectorAll('.qr svg path').length;
+    kok.dataset.secili = d.slug + '/' + d.f;
+    kok.dataset.durum = 'tamam';
+  };
+  M.fontHazir(i).then(son, son);
+  var yeni = '#' + d.slug + '/' + d.f;
+  if (location.hash !== yeni) history.replaceState(null, '', yeni);
+}
+
+if (!liste.length) { el('sahneNot').textContent = 'İşletme listesi yüklenemedi (veri.js).'; return; }
+liste.forEach(function (x) { secim.append(h('option', { value: x.slug, text: x.ad + (x.semt ? ' · ' + x.semt : '') })); });
+SIRA.forEach(function (f) {
+  var b = h('button', { type: 'button', 'data-f': f, text: F[f].kisa });
+  b.addEventListener('click', function () { d.f = f; ciz(); });
+  el('sekme').append(b);
+});
+secim.addEventListener('change', function () { d.slug = secim.value; ciz(); });
+['wa', 'ws'].forEach(function (id) { el(id).addEventListener('input', ciz); });
+window.addEventListener('hashchange', function () { oku(); ciz(); });
+if (window.ResizeObserver) new ResizeObserver(olcekle).observe(sahne); else window.addEventListener('resize', olcekle);
+oku(); ciz();
+
+/* Güncel menü dosyası yanındaysa onu kullan (yoksa veri.js yeter). */
+fetch('menuler.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+  var yeni = j && j.isletmeler; if (!yeni || !yeni.length) return;
+  var ozet = function (a) { return JSON.stringify(a.map(function (x) { return [x.slug, x.ad, x.tur, x.semt, x.adres, x.telefon, x.tema]; })); };
+  if (ozet(yeni) === ozet(liste)) return;
+  liste = yeni;
+  secim.replaceChildren.apply(secim, liste.map(function (x) { return h('option', { value: x.slug, text: x.ad + (x.semt ? ' · ' + x.semt : '') }); }));
+  oku(); ciz();
+}).catch(function () {});
+})();
+</script>
+</body>
+</html>
