@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Baskı sayfası · Masa kartı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="kart.css">
+<style>
+/* Parametreler: ?i=<slug>&f=cadir|stand|sticker|cep&d=tek|a4&wa=<wifi adı>&ws=<wifi şifresi>&kesim=1
+   tek: sayfa = kesim ölçüsü + her yanda 10 mm (3 mm taşma + kesim işaretleri). a4: A4'e çoklu dizilim. */
+*{box-sizing:border-box}
+html{background:#e7e5df}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d1c1a}
+.arac{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 16px;background:#f5f4f0;border-bottom:1px solid #dedbd3}
+.arac h1{margin:0;font:700 17px/1.2 Georgia,serif;flex:1 1 220px;min-width:0}
+.arac p{margin:0;flex:1 1 100%;font-size:13px;color:#5f5b54;max-width:80ch}
+.arac a{color:inherit}
+.arac label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px}
+.arac button{min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#1d1c1a;color:#fff;font:600 15px/1 inherit;cursor:pointer}
+.arac button:active{transform:scale(.97)}
+.arac button:focus-visible,.arac a:focus-visible{outline:2px solid #1f4fbf;outline-offset:2px}
+.alan{padding:24px 16px 48px;overflow-x:auto}
+.sayfa{position:relative;margin:0 auto 24px;background:#fff;overflow:hidden;box-shadow:0 1px 4px rgb(0 0 0 / .18)}
+.yer{position:absolute}
+.yer>.yz,.yer>.serit{position:absolute;left:-3mm;top:-3mm}
+.im{position:absolute;background:#000}
+.im.y{height:.15mm;width:5mm}
+.im.d{width:.15mm;height:5mm}
+.kat{position:absolute;height:0;width:5mm;border-top:.15mm dashed #000}
+.kesim-cizgi{position:absolute;inset:0;border:.15mm dashed rgb(0 0 0 / .55);pointer-events:none;display:none}
+.kesim-cizgi.daire{border-radius:50%}
+.kesim-goster .kesim-cizgi{display:block}
+.etiket{position:absolute;left:8mm;bottom:2.2mm;font:5pt/1 system-ui,sans-serif;color:#555;white-space:nowrap}
+.hata{max-width:60ch;margin:48px auto;padding:0 16px}
+@media print{
+  html,body{background:#fff}
+  .arac{display:none}
+  .alan{padding:0;overflow:visible}
+  .sayfa{margin:0;box-shadow:none;break-after:page;page-break-after:always}
+  .sayfa:last-child{break-after:auto;page-break-after:auto}
+}
+</style>
+<style id="sayfa-boyu"></style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" onerror="document.write('&lt;script src=&quot;https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js&quot;&gt;&lt;\/script&gt;')"></script>
+<script src="veri.js"></script>
+<script src="kart.js"></script>
+</head>
+<body>
+<div class="arac">
+  <h1 id="baslik">Baskı sayfası</h1>
+  <label><input type="checkbox" id="kesim"> Kesim çizgisini göster (elde kesim için)</label>
+  <button type="button" id="yazdir">Yazdır ya da PDF kaydet</button>
+  <p id="not"></p>
+</div>
+<div class="alan" id="alan"></div>
+<script>
+(function () {
+'use strict';
+var M = window.MasaKart, h = M.h, hatalar = 0;
+window.addEventListener('error', function () { hatalar++; document.documentElement.dataset.hata = hatalar; });
+var q = new URLSearchParams(location.search);
+var liste = window.MASA_VERI || [];
+var isl = liste.filter(function (x) { return x.slug === q.get('i'); })[0] || liste[0];
+var fid = M.FORMATLAR[q.get('f')] ? q.get('f') : 'cadir';
+var F = M.FORMATLAR[fid];
+var a4 = q.get('d') === 'a4';
+var sec = { wifiAd: (q.get('wa') || '').slice(0, 32), wifiSifre: (q.get('ws') || '').slice(0, 63) };
+var alan = document.getElementById('alan');
+var ISARET_BOSLUK = 3, ISARET_BOY = 5, KENAR = 10, ARA = 16;
+
+if (!isl) { alan.append(h('p', { class: 'hata', text: 'İşletme listesi yüklenemedi (veri.js).' })); return; }
+
+// sayfa ölçüsü
+var W, H, sutun = 1, satir = 1;
+if (a4) {
+  W = F.a4.yon === 'yatay' ? 297 : 210; H = F.a4.yon === 'yatay' ? 210 : 297;
+  sutun = F.a4.sutun; satir = F.a4.satir;
+} else { W = F.parcaEn + KENAR * 2; H = F.parcaBoy + KENAR * 2; }
+document.getElementById('sayfa-boyu').textContent = '@page{size:' + W + 'mm ' + H + 'mm;margin:0}';
+
+function isaretler(yer, en, boy, katlar) {
+  var b = ISARET_BOSLUK, u = ISARET_BOY;
+  [[0, 0], [en, 0], [0, boy], [en, boy]].forEach(function (k) {
+    var x = k[0], y = k[1];
+    var yatay = h('i', { class: 'im y' }), dikey = h('i', { class: 'im d' });
+    yatay.style.left = (x === 0 ? -(b + u) : en + b) + 'mm'; yatay.style.top = 'calc(' + y + 'mm - .075mm)';
+    dikey.style.top = (y === 0 ? -(b + u) : boy + b) + 'mm'; dikey.style.left = 'calc(' + x + 'mm - .075mm)';
+    yer.append(yatay, dikey);
+  });
+  (katlar || []).forEach(function (y) {   // katlama (pilyaj) işareti: yalnız kenar boşluğunda, kesikli
+    [-(b + u), en + b].forEach(function (x) {
+      var c = h('i', { class: 'kat' }); c.style.left = x + 'mm'; c.style.top = y + 'mm'; yer.append(c);
+    });
+  });
+}
+function sayfa(taraf, no) {
+  var s = h('section', { class: 'sayfa' });
+  s.style.width = W + 'mm'; s.style.height = H + 'mm';
+  var gx = (W - (sutun * F.parcaEn + (sutun - 1) * ARA)) / 2;
+  var gy = (H - (satir * F.parcaBoy + (satir - 1) * ARA)) / 2;
+  for (var r = 0; r < satir; r++) for (var c = 0; c < sutun; c++) {
+    var p = M.parca(fid, taraf, isl, sec);
+    var yer = h('div', { class: 'yer' });
+    yer.style.left = (gx + c * (F.parcaEn + ARA)) + 'mm'; yer.style.top = (gy + r * (F.parcaBoy + ARA)) + 'mm';
+    yer.style.width = p.en + 'mm'; yer.style.height = p.boy + 'mm';
+    yer.append(p.el, h('i', { class: 'kesim-cizgi' + (p.daire ? ' daire' : '') }));
+    isaretler(yer, p.en, p.boy, p.katlar);
+    s.append(yer);
+  }
+  s.append(h('div', { class: 'etiket', text: isl.ad + ' · ' + F.ad + (F.arka && !F.tekSayfa ? (taraf === 'arka' ? ' · arka yüz' : ' · ön yüz') : '') + ' · kesim ' + F.parcaEn + ' × ' + F.parcaBoy + ' mm · taşma 3 mm · sayfa ' + no }));
+  return s;
+}
+alan.append(sayfa('on', 1));
+if (F.arka && !F.tekSayfa) alan.append(sayfa('arka', 2));
+
+var adet = sutun * satir;
+document.title = isl.slug + '-' + fid + (a4 ? '-a4' : '') + ' · baskı';
+document.getElementById('baslik').textContent = isl.ad + ' · ' + F.ad + (a4 ? ' · A4\'e ' + adet + ' adet' : ' · tek');
+document.getElementById('not').textContent =
+  'Sayfa ' + W + ' × ' + H + ' mm. Yazdırırken ölçek %100 (gerçek boyut), kenar boşluğu "yok", "arka plan grafikleri" açık olmalı. ' +
+  (F.arka && !F.tekSayfa ? 'İki sayfa: 1 ön yüz, 2 arka yüz (çift taraflı, uzun kenardan çevir). ' : '') +
+  (fid === 'cadir' ? 'Tek yüz baskı; kesikli işaretlerden üç yerden katlanır, üstteki 12 mm pay tabanın altına yapışır. ' : '') +
+  (fid === 'sticker' ? 'Matbaaya giderken kesim çizgisi kapalı kalsın; daire kesim hattını (çap 80 mm) matbaa ayrı katmanda ister. ' : '') +
+  'Renkler ekran rengidir (RGB); matbaa CMYK\'ya çevirir, QR yalnız siyah basılmalıdır.';
+
+var kutu = document.getElementById('kesim');
+function kesimAyar() { document.body.classList.toggle('kesim-goster', kutu.checked); }
+kutu.checked = q.has('kesim') ? q.get('kesim') === '1' : (a4 && fid === 'sticker');
+kutu.addEventListener('change', kesimAyar); kesimAyar();
+document.getElementById('yazdir').addEventListener('click', function () { window.print(); });
+
+function bitir() {
+  M.sigdir(alan);
+  var d = document.documentElement.dataset;
+  d.qr = alan.querySelectorAll('.qr svg path').length;
+  d.parca = alan.querySelectorAll('.yer').length;
+  d.durum = 'tamam';
+}
+M.sigdir(alan);
+M.fontHazir(isl).then(bitir, bitir);
+})();
+</script>
+</body>
+</html>
