@@ -511,7 +511,7 @@
        "fiyat": 280
       },
       {
-       "ad": "Sigara Böreği",
+       "ad": "Sigara Börek",
        "aciklama": "Dört adet, beyaz peynirli",
        "fiyat": 200
       }
@@ -2556,7 +2556,7 @@
        "etiket": "Vejetaryen"
       },
       {
-       "ad": "Sigara Böreği",
+       "ad": "Sigara Börek",
        "aciklama": "Beş adet",
        "fiyat": 210
       },
@@ -6017,6 +6017,2649 @@
      ]
     }
    ]
-  }
+  },
+  {
+          "slug":  "meydan-cafe",
+          "ad":  "MEYDAN Cafe \u0026 Restaurant",
+          "semt":  "Esenyurt",
+          "tur":  "Kafe / restoran",
+          "saat":  "",
+          "adres":  "19 Mayıs Blv. No:3/C, Esenyurt Meydanı, Esenyurt",
+          "telefon":  "",
+          "slogan":  "Meydanın tam ortasında, sabahtan akşama",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#1F4E5F",
+                       "vurgu":  "#E07A3F",
+                       "zemin":  "#F6F2EA",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#14262C",
+                       "soluk":  "#5A6B70",
+                       "baslik_font":  "Epilogue",
+                       "govde_font":  "Nunito Sans"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Kahvaltı",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Serpme Kahvaltı (2 kişilik)",
+                                                      "aciklama":  "Peynir çeşitleri, zeytin, reçel, bal, yumurta, sucuk, çay",
+                                                      "fiyat":  980,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Kahvaltı Tabağı (tek kişilik)",
+                                                      "aciklama":  "Peynir, zeytin, domates, salatalık, reçel, çay",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Menemen",
+                                                      "aciklama":  "Tereyağında, peynirli ya da sade",
+                                                      "fiyat":  240
+                                                  },
+                                                  {
+                                                      "ad":  "Sucuklu Yumurta",
+                                                      "aciklama":  "Sahanda, 3 yumurta",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Kaşarlı Tost",
+                                                      "aciklama":  "Ayvalık ekmeğinde",
+                                                      "fiyat":  220
+                                                  },
+                                                  {
+                                                      "ad":  "Börekli Poğaça Sepeti",
+                                                      "aciklama":  "Taze fırın ürünleri",
+                                                      "fiyat":  180
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Ana Yemekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Izgara Tavuk Göğsü",
+                                                      "aciklama":  "Pilav, közlenmiş sebze",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Dana Bonfile",
+                                                      "aciklama":  "Patates püresi, mevsim sebzesi",
+                                                      "fiyat":  780,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Köfte Tabağı",
+                                                      "aciklama":  "Izgara köfte, pilav, salata",
+                                                      "fiyat":  440
+                                                  },
+                                                  {
+                                                      "ad":  "Fettuccine Alfredo",
+                                                      "aciklama":  "Kremalı mantar sosu, parmesan",
+                                                      "fiyat":  380
+                                                  },
+                                                  {
+                                                      "ad":  "Penne Arrabbiata",
+                                                      "aciklama":  "Acılı domates sosu",
+                                                      "fiyat":  340,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Cheeseburger",
+                                                      "aciklama":  "Dana burger, cheddar, patates",
+                                                      "fiyat":  420,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Margherita Pizza",
+                                                      "aciklama":  "Mozzarella, taze fesleğen",
+                                                      "fiyat":  360,
+                                                      "etiket":  "Vejetaryen"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Salata \u0026 Çorba",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Sezar Salata",
+                                                      "aciklama":  "Izgara tavuk, parmesan, kruton",
+                                                      "fiyat":  320
+                                                  },
+                                                  {
+                                                      "ad":  "Çoban Salata",
+                                                      "aciklama":  "Taze, zeytinyağlı",
+                                                      "fiyat":  180,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Mercimek Çorbası",
+                                                      "aciklama":  "Limon ve ekmekle",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Patates Kızartması",
+                                                      "aciklama":  "Baharatlı",
+                                                      "fiyat":  170
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Kahve \u0026 Sıcaklar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Çift shot",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  160,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "İtalyan usulü",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Lokum ile",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Sıcak Çikolata",
+                                                      "aciklama":  "Krema ile",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  40
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Soğuk İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Ev Yapımı Limonata",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Latte",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Smoothie",
+                                                      "aciklama":  "Taze çilek, yoğurt",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Kola",
+                                                      "aciklama":  "33 cl kutu",
+                                                      "fiyat":  80
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "San Sebastian Cheesecake",
+                                                      "aciklama":  "Frambuaz sosuyla",
+                                                      "fiyat":  250,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Tiramisu",
+                                                      "aciklama":  "Mascarpone, kakao",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Fırın Sütlaç",
+                                                      "aciklama":  "Fındık serpili",
+                                                      "fiyat":  170
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "kupa-cafe",
+          "ad":  "Kupa Cafe Restaurant",
+          "semt":  "Esenyurt",
+          "tur":  "Kafe / restoran",
+          "saat":  "",
+          "adres":  "Esenyurt İş Merkezi 2/A, 19 Mayıs Blv., Esenyurt",
+          "telefon":  "",
+          "slogan":  "Bir kupa kahve, bir tabak yemek",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#7B2D3B",
+                       "vurgu":  "#D9A441",
+                       "zemin":  "#FBF4EE",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#2B1519",
+                       "soluk":  "#7A5A5F",
+                       "baslik_font":  "Playfair Display",
+                       "govde_font":  "Rubik"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Kahvaltı \u0026 Tost",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kupa Kahvaltı Tabağı",
+                                                      "aciklama":  "Peynir, zeytin, yumurta, sucuk, reçel",
+                                                      "fiyat":  450,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Menemen",
+                                                      "aciklama":  "Biberli, soğanlı ya da peynirli",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Omlet",
+                                                      "aciklama":  "Mantarlı ya da kaşarlı",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Tost",
+                                                      "aciklama":  "Kaşar, sucuk, salam",
+                                                      "fiyat":  240
+                                                  },
+                                                  {
+                                                      "ad":  "Sucuklu Tost",
+                                                      "aciklama":  "Kaşar ile",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Simit Peynir Seti",
+                                                      "aciklama":  "Simit, beyaz peynir, çay",
+                                                      "fiyat":  190
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Yemekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Tavuk Wrap",
+                                                      "aciklama":  "Izgara tavuk, marul, mısır",
+                                                      "fiyat":  330
+                                                  },
+                                                  {
+                                                      "ad":  "Kupa Burger",
+                                                      "aciklama":  "Dana burger, karamelize soğan",
+                                                      "fiyat":  400,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Burger",
+                                                      "aciklama":  "Çıtır tavuk, mayonez",
+                                                      "fiyat":  340
+                                                  },
+                                                  {
+                                                      "ad":  "Kremalı Tavuklu Makarna",
+                                                      "aciklama":  "Mantar, krema",
+                                                      "fiyat":  350
+                                                  },
+                                                  {
+                                                      "ad":  "Napoliten Spagetti",
+                                                      "aciklama":  "Domates sosu, fesleğen",
+                                                      "fiyat":  310,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Pizza",
+                                                      "aciklama":  "Sucuk, mantar, biber",
+                                                      "fiyat":  380
+                                                  },
+                                                  {
+                                                      "ad":  "Köfte Tabağı",
+                                                      "aciklama":  "Pilav ve salata ile",
+                                                      "fiyat":  430
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Şiş",
+                                                      "aciklama":  "Pilav, közlenmiş biber",
+                                                      "fiyat":  400
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Salata \u0026 Başlangıç",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Roka Salata",
+                                                      "aciklama":  "Parmesan, cherry domates",
+                                                      "fiyat":  280,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Ton Balıklı Salata",
+                                                      "aciklama":  "Marul, mısır, zeytin",
+                                                      "fiyat":  320
+                                                  },
+                                                  {
+                                                      "ad":  "Soğan Halkası",
+                                                      "aciklama":  "Sos ile",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Patates Kızartması",
+                                                      "aciklama":  "Çıtır",
+                                                      "fiyat":  160
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Kahveler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Espresso",
+                                                      "aciklama":  "Tek shot",
+                                                      "fiyat":  100
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Filtre usulü",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Yumuşak içimli",
+                                                      "fiyat":  155,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Mocha",
+                                                      "aciklama":  "Çikolatalı",
+                                                      "fiyat":  175
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Közde",
+                                                      "fiyat":  110
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Soğuk \u0026 Tatlı",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Buzlu Çay",
+                                                      "aciklama":  "Şeftali ya da limon",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Milkshake",
+                                                      "aciklama":  "Vanilyalı dondurma ile",
+                                                      "fiyat":  200
+                                                  },
+                                                  {
+                                                      "ad":  "Mojito (alkolsüz)",
+                                                      "aciklama":  "Nane, lime",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Waffle",
+                                                      "aciklama":  "Çikolata, meyve, dondurma",
+                                                      "fiyat":  290,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Cheesecake",
+                                                      "aciklama":  "Orman meyveli",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Brownie",
+                                                      "aciklama":  "Sıcak, dondurma ile",
+                                                      "fiyat":  220
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "yemen-kahvesi",
+          "ad":  "Yemen Kahvesi Esenyurt",
+          "semt":  "Esenyurt",
+          "tur":  "Kafe (Yemen kahvesi)",
+          "saat":  "",
+          "adres":  "Doğan Araslı Blv. No:95-U, Esenyurt",
+          "telefon":  "",
+          "slogan":  "Kakule, zencefil, cezvede Yemen kahvesi",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#8A4B1F",
+                       "vurgu":  "#2F7D6B",
+                       "zemin":  "#F7EEDD",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#2D1B0E",
+                       "soluk":  "#75614A",
+                       "baslik_font":  "Marcellus",
+                       "govde_font":  "Alegreya Sans"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Yemen Kahveleri",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Yemen Kahvesi (Cezve)",
+                                                      "aciklama":  "Kakule, zencefil, baharatlı",
+                                                      "fiyat":  140,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Zencefilli Yemen Kahvesi (Cezve)",
+                                                      "aciklama":  "Bol zencefilli",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Kakuleli Yemen Kahvesi (Cezve)",
+                                                      "aciklama":  "Yoğun kakule aroması",
+                                                      "fiyat":  150,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Sütlü Yemen Kahvesi (Cezve)",
+                                                      "aciklama":  "Süt ile yumuşatılmış",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Büyük Cezve (2 kişilik)",
+                                                      "aciklama":  "Paylaşmalık",
+                                                      "fiyat":  260
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Çaylar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Adeni Çay",
+                                                      "aciklama":  "Yemen usulü sütlü baharatlı çay",
+                                                      "fiyat":  120,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Karak Çay",
+                                                      "aciklama":  "Kakuleli yoğun sütlü",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Zencefilli Bal Çayı",
+                                                      "aciklama":  "Sıcak, bal ile",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Kişir Çayı",
+                                                      "aciklama":  "Kahve kabuğundan, tarçınlı",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  40
+                                                  },
+                                                  {
+                                                      "ad":  "Nane Limon",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  110
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Yemekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Tavuk Mandi",
+                                                      "aciklama":  "Baharatlı pilav, tavuk",
+                                                      "fiyat":  520,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Humus Tabağı",
+                                                      "aciklama":  "Zeytinyağı, pide ile",
+                                                      "fiyat":  220,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Falafel Tabağı",
+                                                      "aciklama":  "Tahin sosla",
+                                                      "fiyat":  260,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Kuzu Mandi",
+                                                      "aciklama":  "Fırında, pilav ile",
+                                                      "fiyat":  680
+                                                  },
+                                                  {
+                                                      "ad":  "Mercimek Çorbası",
+                                                      "aciklama":  "Limonla",
+                                                      "fiyat":  130
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Künefe",
+                                                      "aciklama":  "Sıcak, fıstıklı",
+                                                      "fiyat":  260,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Fıstıklı Baklava (4 dilim)",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Hurma Tabağı",
+                                                      "aciklama":  "Kuru meyve ile",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Sütlaç",
+                                                      "aciklama":  "Fırınlanmış",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Bal Kaymak",
+                                                      "aciklama":  "Taze ekmek ile",
+                                                      "fiyat":  240
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "deight-coffee",
+          "ad":  "DEIGHT COFFEE",
+          "semt":  "Mustafa Kemal Paşa",
+          "tur":  "Kahveci",
+          "saat":  "",
+          "adres":  "Mareşal Cd. No:45/A, Mustafa Kemal Paşa, Avcılar",
+          "telefon":  "",
+          "slogan":  "Çekirdekten fincana, özenle",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#C8A27A",
+                       "vurgu":  "#E8D5B5",
+                       "zemin":  "#15110E",
+                       "yuzey":  "#221B16",
+                       "yazi":  "#F0E6D8",
+                       "soluk":  "#A99A88",
+                       "baslik_font":  "Space Grotesk",
+                       "govde_font":  "DM Sans"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Espresso Bar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Espresso",
+                                                      "aciklama":  "Tek shot",
+                                                      "fiyat":  95
+                                                  },
+                                                  {
+                                                      "ad":  "Doppio",
+                                                      "aciklama":  "Çift shot",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Flat White",
+                                                      "aciklama":  "Çift shot, ince süt köpüğü",
+                                                      "fiyat":  150,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Cortado",
+                                                      "aciklama":  "Eşit espresso ve süt",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "Yoğun köpüklü",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Sade",
+                                                      "fiyat":  155
+                                                  },
+                                                  {
+                                                      "ad":  "Mocha",
+                                                      "aciklama":  "Bitter çikolatalı",
+                                                      "fiyat":  170
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Özel Kahveler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Karamelli Latte",
+                                                      "aciklama":  "Ev yapımı karamel",
+                                                      "fiyat":  180,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Fıstık Ezmeli Latte",
+                                                      "aciklama":  "Fıstık ezmesi, bal",
+                                                      "fiyat":  190,
+                                                      "etiket":  "Yeni"
+                                                  },
+                                                  {
+                                                      "ad":  "Hindistan Cevizli Latte",
+                                                      "aciklama":  "Süt yerine hindistan cevizi sütü",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Lavanta Latte",
+                                                      "aciklama":  "Lavanta şurubu",
+                                                      "fiyat":  185
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Demleme",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "V60",
+                                                      "aciklama":  "Tek kökenli çekirdek",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Chemex",
+                                                      "aciklama":  "İki kişilik",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Filtre Kahve",
+                                                      "aciklama":  "Günün çekirdeği",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Dibek, közde",
+                                                      "fiyat":  115
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Soğuk Kahveler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Cold Brew",
+                                                      "aciklama":  "18 saat demlenmiş",
+                                                      "fiyat":  170,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Latte",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  165
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Americano",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Espresso Tonic",
+                                                      "aciklama":  "Tonik, espresso",
+                                                      "fiyat":  180,
+                                                      "etiket":  "Yeni"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Yanında",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kruvasan",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Cookie",
+                                                      "aciklama":  "Çikolata parçacıklı",
+                                                      "fiyat":  110
+                                                  },
+                                                  {
+                                                      "ad":  "San Sebastian Cheesecake",
+                                                      "aciklama":  "Dilim",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Brownie",
+                                                      "aciklama":  "Bitter çikolatalı",
+                                                      "fiyat":  150
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "lemon-cafe",
+          "ad":  "Lemon Cafe",
+          "semt":  "Mustafa Kemal Paşa",
+          "tur":  "Kafe",
+          "saat":  "",
+          "adres":  "Mareşal Cd. No:43, Mustafa Kemal Paşa, Avcılar",
+          "telefon":  "",
+          "slogan":  "Limonlu, ferah, ev gibi",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#5C8A1E",
+                       "vurgu":  "#F2C230",
+                       "zemin":  "#FFFBE6",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#263010",
+                       "soluk":  "#66703F",
+                       "baslik_font":  "Quicksand",
+                       "govde_font":  "Lato"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Limonatalar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Klasik Limonata",
+                                                      "aciklama":  "Taze sıkılmış, naneli",
+                                                      "fiyat":  120,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Limonata",
+                                                      "aciklama":  "Taze çilek püresi",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Mango Limonata",
+                                                      "aciklama":  "Mango, lime",
+                                                      "fiyat":  155
+                                                  },
+                                                  {
+                                                      "ad":  "Böğürtlenli Limonata",
+                                                      "aciklama":  "Orman meyveli",
+                                                      "fiyat":  155,
+                                                      "etiket":  "Yeni"
+                                                  },
+                                                  {
+                                                      "ad":  "Mojito (alkolsüz)",
+                                                      "aciklama":  "Nane, lime, soda",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Blue Lagoon (alkolsüz)",
+                                                      "aciklama":  "Mavi curaçao şurubu",
+                                                      "fiyat":  165
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Kahveler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Espresso",
+                                                      "aciklama":  "Tek shot",
+                                                      "fiyat":  90
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  115
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "Klasik",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Lokum ile",
+                                                      "fiyat":  105
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Latte",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  160
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Çaylar \u0026 Sıcaklar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  },
+                                                  {
+                                                      "ad":  "Kış Çayı",
+                                                      "aciklama":  "Tarçın, karanfil, elma",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Ihlamur",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  110
+                                                  },
+                                                  {
+                                                      "ad":  "Sıcak Çikolata",
+                                                      "aciklama":  "Krema ile",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Sahlep",
+                                                      "aciklama":  "Tarçınlı",
+                                                      "fiyat":  160
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Limonlu Cheesecake",
+                                                      "aciklama":  "Ev yapımı",
+                                                      "fiyat":  230,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "San Sebastian Cheesecake",
+                                                      "aciklama":  "Dilim",
+                                                      "fiyat":  240
+                                                  },
+                                                  {
+                                                      "ad":  "Waffle",
+                                                      "aciklama":  "Çilek, muz, çikolata",
+                                                      "fiyat":  280,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Krep",
+                                                      "aciklama":  "Çikolata, fındık",
+                                                      "fiyat":  250
+                                                  },
+                                                  {
+                                                      "ad":  "Tiramisu",
+                                                      "aciklama":  "Kakao serpili",
+                                                      "fiyat":  220
+                                                  },
+                                                  {
+                                                      "ad":  "Profiterol",
+                                                      "aciklama":  "Çikolata soslu",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Sufle",
+                                                      "aciklama":  "Sıcak, dondurma ile",
+                                                      "fiyat":  230
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Atıştırmalık",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Karışık Tost",
+                                                      "aciklama":  "Kaşar, sucuk",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Patates Kızartması",
+                                                      "aciklama":  "Çıtır",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Soğan Halkası",
+                                                      "aciklama":  "Sos ile",
+                                                      "fiyat":  160
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "cafe-armoni",
+          "ad":  "Cafe Armoni",
+          "semt":  "Mustafa Kemal Paşa",
+          "tur":  "Kafe",
+          "saat":  "",
+          "adres":  "Mareşal Cd. No:11, Mustafa Kemal Paşa, Avcılar",
+          "telefon":  "",
+          "slogan":  "Sohbetin uyumu, çayın tadı",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#4A3F6B",
+                       "vurgu":  "#E2A6A0",
+                       "zemin":  "#F6F2F8",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#231C33",
+                       "soluk":  "#655C7A",
+                       "baslik_font":  "Lora",
+                       "govde_font":  "Raleway"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Sıcak İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  },
+                                                  {
+                                                      "ad":  "Fincan Çay",
+                                                      "aciklama":  "Büyük boy",
+                                                      "fiyat":  55
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Közde",
+                                                      "fiyat":  100
+                                                  },
+                                                  {
+                                                      "ad":  "Filtre Kahve",
+                                                      "aciklama":  "Günlük demleme",
+                                                      "fiyat":  115
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  145,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "Klasik",
+                                                      "fiyat":  145
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  110
+                                                  },
+                                                  {
+                                                      "ad":  "Sıcak Çikolata",
+                                                      "aciklama":  "Marshmallow ile",
+                                                      "fiyat":  155
+                                                  },
+                                                  {
+                                                      "ad":  "Sahlep",
+                                                      "aciklama":  "Tarçınlı",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Ihlamur",
+                                                      "aciklama":  "Bal ile",
+                                                      "fiyat":  105
+                                                  },
+                                                  {
+                                                      "ad":  "Adaçayı",
+                                                      "aciklama":  "Taze",
+                                                      "fiyat":  100
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Soğuk İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Ice Latte",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  155
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Milkshake",
+                                                      "aciklama":  "Dondurma ile",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Ev Yapımı Limonata",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Portakal Suyu",
+                                                      "aciklama":  "Taze sıkılmış",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Smoothie",
+                                                      "aciklama":  "Yoğurtlu",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Kola",
+                                                      "aciklama":  "33 cl kutu",
+                                                      "fiyat":  75
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tost \u0026 Atıştırmalık",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kaşarlı Tost",
+                                                      "aciklama":  "Ayvalık ekmeğinde",
+                                                      "fiyat":  190,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Tost",
+                                                      "aciklama":  "Kaşar, sucuk, salam",
+                                                      "fiyat":  220
+                                                  },
+                                                  {
+                                                      "ad":  "Sucuklu Tost",
+                                                      "aciklama":  "Kaşarlı",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuklu Sandviç",
+                                                      "aciklama":  "Marul, domates, sos",
+                                                      "fiyat":  240
+                                                  },
+                                                  {
+                                                      "ad":  "Simit Peynir Seti",
+                                                      "aciklama":  "Simit, beyaz peynir",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Patates Kızartması",
+                                                      "aciklama":  "Çıtır",
+                                                      "fiyat":  140
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Cheesecake",
+                                                      "aciklama":  "Frambuazlı",
+                                                      "fiyat":  220,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Tiramisu",
+                                                      "aciklama":  "Mascarpone",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Brownie",
+                                                      "aciklama":  "Dondurma ile",
+                                                      "fiyat":  200
+                                                  },
+                                                  {
+                                                      "ad":  "Waffle",
+                                                      "aciklama":  "Meyve ve çikolata",
+                                                      "fiyat":  270,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Sütlaç",
+                                                      "aciklama":  "Fırında",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Kurabiye Tabağı",
+                                                      "aciklama":  "Günün çeşitleri",
+                                                      "fiyat":  130
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "kus-sutu",
+          "ad":  "Kuş Sütü",
+          "semt":  "Mustafa Kemal Paşa",
+          "tur":  "Kafe / tatlı",
+          "saat":  "",
+          "adres":  "119. Sk. No:54, Mustafa Kemal Paşa, Avcılar",
+          "telefon":  "",
+          "slogan":  "Tatlının en hafif hali",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#C2476A",
+                       "vurgu":  "#F3C6A5",
+                       "zemin":  "#FFF4F0",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#3A1722",
+                       "soluk":  "#86565F",
+                       "baslik_font":  "Young Serif",
+                       "govde_font":  "Nunito Sans"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Sütlü Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kazandibi",
+                                                      "aciklama":  "Yanık tabanlı, tarçınlı",
+                                                      "fiyat":  160,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Sütlaç",
+                                                      "aciklama":  "Fırınlanmış",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Trileçe",
+                                                      "aciklama":  "Karamel soslu",
+                                                      "fiyat":  170,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Muhallebi",
+                                                      "aciklama":  "Fıstıklı",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Göğsü",
+                                                      "aciklama":  "Tarçın serpili",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Magnolia",
+                                                      "aciklama":  "Muz ve bisküvi",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Supangle",
+                                                      "aciklama":  "Bitter çikolatalı",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Profiterol",
+                                                      "aciklama":  "Çikolata soslu",
+                                                      "fiyat":  190
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Şerbetli \u0026 Hamur Tatlıları",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Künefe",
+                                                      "aciklama":  "Sıcak, fıstıklı",
+                                                      "fiyat":  260,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Fıstıklı Baklava (4 dilim)",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Kadayıf Dolması",
+                                                      "aciklama":  "Cevizli, kaymaklı",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Sekerpare",
+                                                      "aciklama":  "Fındıklı",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Tulumba",
+                                                      "aciklama":  "Şerbetli",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Waffle",
+                                                      "aciklama":  "Çilek, muz, çikolata",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Krep",
+                                                      "aciklama":  "Çikolata, fındık",
+                                                      "fiyat":  250
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Pasta \u0026 Cheesecake",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "San Sebastian Cheesecake",
+                                                      "aciklama":  "Dilim",
+                                                      "fiyat":  240,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Frambuazlı Cheesecake",
+                                                      "aciklama":  "Dilim",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Tiramisu",
+                                                      "aciklama":  "Kakao serpili",
+                                                      "fiyat":  220
+                                                  },
+                                                  {
+                                                      "ad":  "Mozaik Pasta",
+                                                      "aciklama":  "Bisküvili, çikolatalı",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Brownie",
+                                                      "aciklama":  "Sıcak, dondurma ile",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Sufle",
+                                                      "aciklama":  "Akışkan çikolatalı",
+                                                      "fiyat":  230,
+                                                      "etiket":  "Yeni"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Sıcak \u0026 Soğuk İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Lokum ile",
+                                                      "fiyat":  105
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Sahlep",
+                                                      "aciklama":  "Tarçınlı",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Milkshake",
+                                                      "aciklama":  "Dondurma ile",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Ev Yapımı Limonata",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  125
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "surena",
+          "ad":  "Surena Cafe",
+          "semt":  "Mustafa Kemal Paşa",
+          "tur":  "Kafe (manzaralı, 4. kat)",
+          "saat":  "",
+          "adres":  "E-5 Yan Yol No:128 Kat 4, Mustafa Kemal Paşa, Avcılar",
+          "telefon":  "",
+          "slogan":  "Şehrin üstünde bir mola",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#D8B36A",
+                       "vurgu":  "#6FB7C9",
+                       "zemin":  "#0F1B2D",
+                       "yuzey":  "#182840",
+                       "yazi":  "#EAF0F7",
+                       "soluk":  "#9DB0C6",
+                       "baslik_font":  "Cormorant Garamond",
+                       "govde_font":  "Outfit"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Kahveler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Espresso",
+                                                      "aciklama":  "Tek shot",
+                                                      "fiyat":  100
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  125
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  160,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "Klasik",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Flat White",
+                                                      "aciklama":  "Çift shot",
+                                                      "fiyat":  165
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Közde, lokum ile",
+                                                      "fiyat":  115
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Latte",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Cold Brew",
+                                                      "aciklama":  "Soğuk demleme",
+                                                      "fiyat":  175
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Mocktail \u0026 Soğuk",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Mojito (alkolsüz)",
+                                                      "aciklama":  "Nane, lime",
+                                                      "fiyat":  190,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Blue Lagoon (alkolsüz)",
+                                                      "aciklama":  "Mavi curaçao, limon",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Pina Colada (alkolsüz)",
+                                                      "aciklama":  "Ananas, hindistan cevizi",
+                                                      "fiyat":  195
+                                                  },
+                                                  {
+                                                      "ad":  "Ev Yapımı Limonata",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Çilekli Smoothie",
+                                                      "aciklama":  "Çilek, muz",
+                                                      "fiyat":  200
+                                                  },
+                                                  {
+                                                      "ad":  "Portakal Suyu",
+                                                      "aciklama":  "Taze",
+                                                      "fiyat":  150
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Çay \u0026 Sıcaklar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  40
+                                                  },
+                                                  {
+                                                      "ad":  "Kış Çayı",
+                                                      "aciklama":  "Elma, tarçın",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Sıcak Çikolata",
+                                                      "aciklama":  "Krema ile",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Sahlep",
+                                                      "aciklama":  "Tarçınlı",
+                                                      "fiyat":  165
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Atıştırmalık",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Karışık Tost",
+                                                      "aciklama":  "Kaşar, sucuk",
+                                                      "fiyat":  240
+                                                  },
+                                                  {
+                                                      "ad":  "Sezar Salata",
+                                                      "aciklama":  "Izgara tavuk",
+                                                      "fiyat":  330
+                                                  },
+                                                  {
+                                                      "ad":  "Humus Tabağı",
+                                                      "aciklama":  "Pide ile",
+                                                      "fiyat":  240,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Patates Kızartması",
+                                                      "aciklama":  "Baharatlı",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Peynir Tabağı",
+                                                      "aciklama":  "Zeytin, ceviz, reçel",
+                                                      "fiyat":  380,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Kruvasan Sandviç",
+                                                      "aciklama":  "Peynir, hindi",
+                                                      "fiyat":  260
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "San Sebastian Cheesecake",
+                                                      "aciklama":  "Dilim",
+                                                      "fiyat":  250,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Tiramisu",
+                                                      "aciklama":  "Kakao serpili",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Sufle",
+                                                      "aciklama":  "Dondurma ile",
+                                                      "fiyat":  240
+                                                  },
+                                                  {
+                                                      "ad":  "Waffle",
+                                                      "aciklama":  "Meyve, çikolata",
+                                                      "fiyat":  290
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "kazanci-iskembe",
+          "ad":  "Kazancı İşkembe Avcılar",
+          "semt":  "Mustafa Kemal Paşa",
+          "tur":  "İşkembe / çorba / paça",
+          "saat":  "24 saat",
+          "adres":  "E-5 Londra Asfalt Üstü No:132, Mustafa Kemal Paşa, Avcılar",
+          "telefon":  "",
+          "slogan":  "Gece gündüz sıcak çorba",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#9C2B23",
+                       "vurgu":  "#F2B84B",
+                       "zemin":  "#FFF3E2",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#2A1612",
+                       "soluk":  "#7B5A4F",
+                       "baslik_font":  "Archivo",
+                       "govde_font":  "Source Serif 4"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Çorbalar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "İşkembe Çorbası",
+                                                      "aciklama":  "Sarımsak, sirke ile",
+                                                      "fiyat":  200,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Kelle Paça Çorbası",
+                                                      "aciklama":  "Sarımsaklı sirkeli",
+                                                      "fiyat":  230,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Çorbası",
+                                                      "aciklama":  "Limonlu",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Mercimek Çorbası",
+                                                      "aciklama":  "Limonla",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Ezogelin Çorbası",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Yayla Çorbası",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Tarhana Çorbası",
+                                                      "aciklama":  "Ev yapımı",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Beyran",
+                                                      "aciklama":  "Acılı, sarımsaklı",
+                                                      "fiyat":  420
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Sıcaklar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kelle Söğüş",
+                                                      "aciklama":  "Dil, beyin, yanak",
+                                                      "fiyat":  480
+                                                  },
+                                                  {
+                                                      "ad":  "Kokoreç Ekmek Arası",
+                                                      "aciklama":  "Baharatlı",
+                                                      "fiyat":  300
+                                                  },
+                                                  {
+                                                      "ad":  "Menemen",
+                                                      "aciklama":  "Peynirli ya da sade",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Sucuklu Yumurta",
+                                                      "aciklama":  "Sahanda",
+                                                      "fiyat":  260
+                                                  },
+                                                  {
+                                                      "ad":  "Kaşarlı Tost",
+                                                      "aciklama":  "Ayvalık ekmeğinde",
+                                                      "fiyat":  200
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Izgara \u0026 Pilav",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Izgara Köfte",
+                                                      "aciklama":  "Pilav, piyaz ile",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Şiş",
+                                                      "aciklama":  "Pilav ile",
+                                                      "fiyat":  380
+                                                  },
+                                                  {
+                                                      "ad":  "Pilav Üstü Tavuk",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  300
+                                                  },
+                                                  {
+                                                      "ad":  "Kuru Fasulye",
+                                                      "aciklama":  "Pilav ile",
+                                                      "fiyat":  260
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar \u0026 İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Sütlaç",
+                                                      "aciklama":  "Fırında",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Kazandibi",
+                                                      "aciklama":  "Tarçınlı",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Künefe",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  250
+                                                  },
+                                                  {
+                                                      "ad":  "Ayran",
+                                                      "aciklama":  "Soğuk",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Şalgam",
+                                                      "aciklama":  "Acılı ya da acısız",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  },
+                                                  {
+                                                      "ad":  "Kola",
+                                                      "aciklama":  "33 cl kutu",
+                                                      "fiyat":  75
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "can-haydar-usta",
+          "ad":  "Can Haydar Usta",
+          "semt":  "Firuzköy",
+          "tur":  "Kebapçı",
+          "saat":  "",
+          "adres":  "Firuzköy Blv. No:167 D:A, Avcılar",
+          "telefon":  "",
+          "slogan":  "Odun ateşinde, ustanın elinden",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#2B2B2B",
+                       "vurgu":  "#E4572E",
+                       "zemin":  "#F4EFE9",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#1E1B18",
+                       "soluk":  "#6A625A",
+                       "baslik_font":  "Oswald",
+                       "govde_font":  "Rubik"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Kebaplar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Adana Kebap",
+                                                      "aciklama":  "El kıyması, lavaş, közlenmiş biber",
+                                                      "fiyat":  620,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Urfa Kebap",
+                                                      "aciklama":  "Acısız",
+                                                      "fiyat":  620
+                                                  },
+                                                  {
+                                                      "ad":  "Beyti Sarma",
+                                                      "aciklama":  "Lavaşa sarılı, yoğurt, tereyağlı sos",
+                                                      "fiyat":  680,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Ali Nazik",
+                                                      "aciklama":  "Közlenmiş patlıcan, yoğurt, kebap",
+                                                      "fiyat":  700
+                                                  },
+                                                  {
+                                                      "ad":  "Kuşbaşı Kebap",
+                                                      "aciklama":  "Dana, domates, biber",
+                                                      "fiyat":  650
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Şiş",
+                                                      "aciklama":  "Marine tavuk, pilav",
+                                                      "fiyat":  520
+                                                  },
+                                                  {
+                                                      "ad":  "Kuzu Şiş",
+                                                      "aciklama":  "Kuzu eti",
+                                                      "fiyat":  750
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Izgara",
+                                                      "aciklama":  "Adana, kuzu şiş, tavuk, köfte",
+                                                      "fiyat":  880,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Kuzu Pirzola",
+                                                      "aciklama":  "Dört parça",
+                                                      "fiyat":  920
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Pide \u0026 Lahmacun",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kıymalı Pide",
+                                                      "aciklama":  "Odun fırınında",
+                                                      "fiyat":  380
+                                                  },
+                                                  {
+                                                      "ad":  "Kaşarlı Pide",
+                                                      "aciklama":  "Taze kaşar",
+                                                      "fiyat":  360,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Pide",
+                                                      "aciklama":  "Kıyma, kaşar, sucuk",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Lahmacun",
+                                                      "aciklama":  "İnce hamur, limonla",
+                                                      "fiyat":  190,
+                                                      "etiket":  "Popüler"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Mezeler \u0026 Salatalar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Közlenmiş Patlıcan Salatası",
+                                                      "aciklama":  "Zeytinyağlı",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Çoban Salata",
+                                                      "aciklama":  "Taze",
+                                                      "fiyat":  150,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Piyaz",
+                                                      "aciklama":  "Fasulye, soğan, sumak",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Haydari",
+                                                      "aciklama":  "Süzme yoğurt",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Cacık",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  110
+                                                  },
+                                                  {
+                                                      "ad":  "Mercimek Çorbası",
+                                                      "aciklama":  "Limonla",
+                                                      "fiyat":  140
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Künefe",
+                                                      "aciklama":  "Sıcak, fıstıklı",
+                                                      "fiyat":  270,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Fıstıklı Baklava (4 dilim)",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Fırın Sütlaç",
+                                                      "aciklama":  "Fırınlanmış",
+                                                      "fiyat":  150
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Ayran",
+                                                      "aciklama":  "Soğuk",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Şalgam",
+                                                      "aciklama":  "Acılı ya da acısız",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Kola",
+                                                      "aciklama":  "33 cl kutu",
+                                                      "fiyat":  75
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "karakoy-borekcisi",
+          "ad":  "Firuzköy Karaköy Börekçisi",
+          "semt":  "Firuzköy",
+          "tur":  "Börekçi / kahvaltı",
+          "saat":  "",
+          "adres":  "Firuzköy Blv. No:218 D:1B, Avcılar",
+          "telefon":  "",
+          "slogan":  "Her sabah ince açılmış",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#B7791F",
+                       "vurgu":  "#2E5E8C",
+                       "zemin":  "#FFF8EA",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#2B2110",
+                       "soluk":  "#7A6840",
+                       "baslik_font":  "Fraunces",
+                       "govde_font":  "Lato"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Börekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Peynirli Su Börek",
+                                                      "aciklama":  "Kat kat, tepsi böreği",
+                                                      "fiyat":  200,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Ispanaklı Börek",
+                                                      "aciklama":  "Taze ıspanak",
+                                                      "fiyat":  200
+                                                  },
+                                                  {
+                                                      "ad":  "Kıyma Dolgulu Börek",
+                                                      "aciklama":  "Dana kıyma",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Sigara Börek",
+                                                      "aciklama":  "4 adet, peynirli",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Kol Börek",
+                                                      "aciklama":  "Peynirli",
+                                                      "fiyat":  210
+                                                  },
+                                                  {
+                                                      "ad":  "Paçanga Böreği",
+                                                      "aciklama":  "Pastırma, kaşar",
+                                                      "fiyat":  260,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Ispanaklı Gözleme",
+                                                      "aciklama":  "El açması",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Peynirli Gözleme",
+                                                      "aciklama":  "Köy peyniri",
+                                                      "fiyat":  190
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Poğaça \u0026 Açma",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Peynirli Poğaça",
+                                                      "aciklama":  "Fırından sıcak",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Zeytinli Poğaça",
+                                                      "aciklama":  "Taze",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Sade Açma",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  55
+                                                  },
+                                                  {
+                                                      "ad":  "Simit",
+                                                      "aciklama":  "Çıtır",
+                                                      "fiyat":  35
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Kahvaltı",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kahvaltı Tabağı",
+                                                      "aciklama":  "Peynir, zeytin, domates, salatalık, reçel",
+                                                      "fiyat":  380
+                                                  },
+                                                  {
+                                                      "ad":  "Serpme Kahvaltı (2 kişilik)",
+                                                      "aciklama":  "Zengin, çay dahil",
+                                                      "fiyat":  900,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Menemen",
+                                                      "aciklama":  "Sade ya da peynirli",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Sahanda Yumurta",
+                                                      "aciklama":  "Tereyağında",
+                                                      "fiyat":  200
+                                                  },
+                                                  {
+                                                      "ad":  "Sucuklu Yumurta",
+                                                      "aciklama":  "3 yumurta",
+                                                      "fiyat":  270
+                                                  },
+                                                  {
+                                                      "ad":  "Kaşarlı Tost",
+                                                      "aciklama":  "Ayvalık ekmeğinde",
+                                                      "fiyat":  190
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  },
+                                                  {
+                                                      "ad":  "Fincan Çay",
+                                                      "aciklama":  "Büyük",
+                                                      "fiyat":  55
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Közde",
+                                                      "fiyat":  100
+                                                  },
+                                                  {
+                                                      "ad":  "Ayran",
+                                                      "aciklama":  "Soğuk",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Portakal Suyu",
+                                                      "aciklama":  "Taze sıkılmış",
+                                                      "fiyat":  130
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "tosteria",
+          "ad":  "Tosteria Gourmet Toasts",
+          "semt":  "Firuzköy",
+          "tur":  "Tostçu",
+          "saat":  "24 saat",
+          "adres":  "Firuzköy Blv., Collet Avcılar sitesi No:210, Avcılar",
+          "telefon":  "",
+          "slogan":  "Tost ama başka seviye, gece gündüz",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#FFB703",
+                       "vurgu":  "#FB5607",
+                       "zemin":  "#1B1B1F",
+                       "yuzey":  "#26262C",
+                       "yazi":  "#F5F2EA",
+                       "soluk":  "#A9A69E",
+                       "baslik_font":  "Bricolage Grotesque",
+                       "govde_font":  "Outfit"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Klasik Tostlar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kaşarlı Tost",
+                                                      "aciklama":  "Ayvalık ekmeğinde",
+                                                      "fiyat":  190
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Tost",
+                                                      "aciklama":  "Kaşar, sucuk, salam",
+                                                      "fiyat":  240,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Sucuklu Tost",
+                                                      "aciklama":  "Kaşarlı",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Salamlı Tost",
+                                                      "aciklama":  "Kaşar, salam",
+                                                      "fiyat":  220
+                                                  },
+                                                  {
+                                                      "ad":  "Hindili Tost",
+                                                      "aciklama":  "Kaşar, hindi füme",
+                                                      "fiyat":  230
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Gurme Tostlar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Trüflü Mantarlı Tost",
+                                                      "aciklama":  "Kaşar, mantar, trüf sosu",
+                                                      "fiyat":  320,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Pastırmalı Tost",
+                                                      "aciklama":  "Kaşar, kayseri pastırması",
+                                                      "fiyat":  330,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Dana Jambonlu Tost",
+                                                      "aciklama":  "Mozzarella, dana jambon",
+                                                      "fiyat":  290
+                                                  },
+                                                  {
+                                                      "ad":  "Peynir Şöleni Tost",
+                                                      "aciklama":  "Kaşar, mozzarella, cheddar",
+                                                      "fiyat":  280
+                                                  },
+                                                  {
+                                                      "ad":  "Acılı Sucuk Tost",
+                                                      "aciklama":  "Jalapeno, kaşar",
+                                                      "fiyat":  260
+                                                  },
+                                                  {
+                                                      "ad":  "Pesto Tost",
+                                                      "aciklama":  "Mozzarella, domates, pesto",
+                                                      "fiyat":  270,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuklu Tost",
+                                                      "aciklama":  "Izgara tavuk, kaşar",
+                                                      "fiyat":  270
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Sandviç \u0026 Wrap",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Tavuk Sandviç",
+                                                      "aciklama":  "Marul, domates, sos",
+                                                      "fiyat":  260
+                                                  },
+                                                  {
+                                                      "ad":  "Club Sandviç",
+                                                      "aciklama":  "Tavuk, bacon, yumurta",
+                                                      "fiyat":  330
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Wrap",
+                                                      "aciklama":  "Lavaş, çıtır tavuk",
+                                                      "fiyat":  290
+                                                  },
+                                                  {
+                                                      "ad":  "Dürüm Kaşarlı",
+                                                      "aciklama":  "Lavaş, kaşar",
+                                                      "fiyat":  220
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Yanında",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Patates Kızartması",
+                                                      "aciklama":  "Çıtır",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Soğan Halkası",
+                                                      "aciklama":  "Sos ile",
+                                                      "fiyat":  170
+                                                  },
+                                                  {
+                                                      "ad":  "Çoban Salata",
+                                                      "aciklama":  "Taze",
+                                                      "fiyat":  150,
+                                                      "etiket":  "Vejetaryen"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Ayran",
+                                                      "aciklama":  "Soğuk",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Kola",
+                                                      "aciklama":  "33 cl kutu",
+                                                      "fiyat":  75
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Tea Şeftali",
+                                                      "aciklama":  "33 cl",
+                                                      "fiyat":  75
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  110
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  150
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "coruh-et",
+          "ad":  "Çoruh Et Lokantası",
+          "semt":  "Avcılar",
+          "tur":  "Et lokantası / kebap / esnaf lokantası",
+          "saat":  "",
+          "adres":  "İstiklal Cd. No:59 D:B, Avcılar",
+          "telefon":  "",
+          "slogan":  "Et, ekmek, sofra",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#3F5D3A",
+                       "vurgu":  "#B5651D",
+                       "zemin":  "#F5F1E6",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#1F2A1C",
+                       "soluk":  "#63705B",
+                       "baslik_font":  "Spectral",
+                       "govde_font":  "Source Serif 4"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Çorbalar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Mercimek Çorbası",
+                                                      "aciklama":  "Limonla",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Ezogelin Çorbası",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Yayla Çorbası",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  130
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Suyu Çorbası",
+                                                      "aciklama":  "Şehriyeli",
+                                                      "fiyat":  140
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Etli Yemekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Kuzu Tandır",
+                                                      "aciklama":  "Fırında, pilav ile",
+                                                      "fiyat":  780,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Et Sote",
+                                                      "aciklama":  "Dana, biber, domates",
+                                                      "fiyat":  620,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Dana Kavurma",
+                                                      "aciklama":  "Tereyağlı",
+                                                      "fiyat":  650
+                                                  },
+                                                  {
+                                                      "ad":  "Orman Kebabı",
+                                                      "aciklama":  "Dana, sebze",
+                                                      "fiyat":  600
+                                                  },
+                                                  {
+                                                      "ad":  "Hünkar Beğendi",
+                                                      "aciklama":  "Kuzu eti, beğendi",
+                                                      "fiyat":  720
+                                                  },
+                                                  {
+                                                      "ad":  "Karnıyarık",
+                                                      "aciklama":  "Kıymalı",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Sote",
+                                                      "aciklama":  "Biber, domates",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Güveçte Kuru Fasulye",
+                                                      "aciklama":  "Pilav ile",
+                                                      "fiyat":  280
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Izgaralar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Izgara Köfte",
+                                                      "aciklama":  "Pilav, piyaz",
+                                                      "fiyat":  450,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Kuzu Pirzola",
+                                                      "aciklama":  "Dört parça",
+                                                      "fiyat":  920
+                                                  },
+                                                  {
+                                                      "ad":  "Dana Bonfile",
+                                                      "aciklama":  "Közlenmiş sebze",
+                                                      "fiyat":  880
+                                                  },
+                                                  {
+                                                      "ad":  "Kuzu Şiş",
+                                                      "aciklama":  "Pilav ile",
+                                                      "fiyat":  750
+                                                  },
+                                                  {
+                                                      "ad":  "Tavuk Şiş",
+                                                      "aciklama":  "Pilav ile",
+                                                      "fiyat":  480
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Izgara",
+                                                      "aciklama":  "Köfte, şiş, pirzola",
+                                                      "fiyat":  950
+                                                  },
+                                                  {
+                                                      "ad":  "Adana Kebap",
+                                                      "aciklama":  "Acılı",
+                                                      "fiyat":  620
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Pilav \u0026 Garnitür",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Tereyağlı Pilav",
+                                                      "aciklama":  "Şehriyeli",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Bulgur Pilavı",
+                                                      "aciklama":  "Domatesli",
+                                                      "fiyat":  110
+                                                  },
+                                                  {
+                                                      "ad":  "Çoban Salata",
+                                                      "aciklama":  "Taze",
+                                                      "fiyat":  140,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Piyaz",
+                                                      "aciklama":  "Fasulye, soğan",
+                                                      "fiyat":  120
+                                                  },
+                                                  {
+                                                      "ad":  "Cacık",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  100
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlı \u0026 İçecek",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Fırın Sütlaç",
+                                                      "aciklama":  "Fırınlanmış",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Kazandibi",
+                                                      "aciklama":  "Tarçınlı",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Künefe",
+                                                      "aciklama":  "Sıcak, fıstıklı",
+                                                      "fiyat":  250
+                                                  },
+                                                  {
+                                                      "ad":  "Ayran",
+                                                      "aciklama":  "Soğuk",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Şalgam",
+                                                      "aciklama":  "Acılı ya da acısız",
+                                                      "fiyat":  60
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  35
+                                                  }
+                                              ]
+                              }
+                          ]
+      },
+      {
+          "slug":  "cafe-di-ode",
+          "ad":  "Café di\u0027Ode",
+          "semt":  "Esenyurt",
+          "tur":  "Kafe / restoran",
+          "saat":  "",
+          "adres":  "Adile Naşit Blv., Hepİstanbul sitesi D:54-58T, Zafer Mah., Esenyurt",
+          "telefon":  "",
+          "slogan":  "Akşam sofrası, kahve molası",
+          "diller":  [
+                         "tr"
+                     ],
+          "tema":  {
+                       "ana":  "#2C3E50",
+                       "vurgu":  "#C9A66B",
+                       "zemin":  "#F7F5F1",
+                       "yuzey":  "#FFFFFF",
+                       "yazi":  "#1A222B",
+                       "soluk":  "#5F6B76",
+                       "baslik_font":  "Cormorant Garamond",
+                       "govde_font":  "Plus Jakarta Sans"
+                   },
+          "fiyat_kaynak":  "ornek",
+          "kategoriler":  [
+                              {
+                                  "ad":  "Başlangıçlar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Mercimek Çorbası",
+                                                      "aciklama":  "Kruton ile",
+                                                      "fiyat":  150
+                                                  },
+                                                  {
+                                                      "ad":  "Mantar Çorbası",
+                                                      "aciklama":  "Krema, trüf yağı",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Humus",
+                                                      "aciklama":  "Zeytinyağı, pide ile",
+                                                      "fiyat":  190,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Peynir Tabağı",
+                                                      "aciklama":  "Zeytin, ceviz, reçel",
+                                                      "fiyat":  360
+                                                  },
+                                                  {
+                                                      "ad":  "Sezar Salata",
+                                                      "aciklama":  "Izgara tavuk, parmesan",
+                                                      "fiyat":  320
+                                                  },
+                                                  {
+                                                      "ad":  "Roka Parmesan Salata",
+                                                      "aciklama":  "Cherry domates, balsamik",
+                                                      "fiyat":  290,
+                                                      "etiket":  "Vejetaryen"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Ana Yemekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Dana Bonfile",
+                                                      "aciklama":  "Patates püresi, sote mantar",
+                                                      "fiyat":  880,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Kuzu Pirzola",
+                                                      "aciklama":  "Izgara sebze",
+                                                      "fiyat":  920
+                                                  },
+                                                  {
+                                                      "ad":  "Izgara Somon",
+                                                      "aciklama":  "Kremalı ıspanak",
+                                                      "fiyat":  760
+                                                  },
+                                                  {
+                                                      "ad":  "Çıtır Tavuk",
+                                                      "aciklama":  "Patates, ballı hardal sos",
+                                                      "fiyat":  420
+                                                  },
+                                                  {
+                                                      "ad":  "Köfte Tabağı",
+                                                      "aciklama":  "Piyaz, pilav",
+                                                      "fiyat":  450
+                                                  },
+                                                  {
+                                                      "ad":  "Di\u0027Ode Burger",
+                                                      "aciklama":  "Dana burger, cheddar",
+                                                      "fiyat":  450,
+                                                      "etiket":  "Popüler"
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Makarna \u0026 Pizza",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Penne Arrabbiata",
+                                                      "aciklama":  "Acılı domates",
+                                                      "fiyat":  340,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Fettuccine Alfredo",
+                                                      "aciklama":  "Kremalı tavuk, mantar",
+                                                      "fiyat":  390,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Spagetti Bolonez",
+                                                      "aciklama":  "Dana kıyma",
+                                                      "fiyat":  380
+                                                  },
+                                                  {
+                                                      "ad":  "Margherita Pizza",
+                                                      "aciklama":  "Mozzarella, fesleğen",
+                                                      "fiyat":  370,
+                                                      "etiket":  "Vejetaryen"
+                                                  },
+                                                  {
+                                                      "ad":  "Karışık Pizza",
+                                                      "aciklama":  "Sucuk, mantar, zeytin",
+                                                      "fiyat":  400
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Kahveler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Espresso",
+                                                      "aciklama":  "Tek shot",
+                                                      "fiyat":  100
+                                                  },
+                                                  {
+                                                      "ad":  "Americano",
+                                                      "aciklama":  "Sıcak",
+                                                      "fiyat":  125
+                                                  },
+                                                  {
+                                                      "ad":  "Latte",
+                                                      "aciklama":  "Süt köpüklü",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Cappuccino",
+                                                      "aciklama":  "Klasik",
+                                                      "fiyat":  160
+                                                  },
+                                                  {
+                                                      "ad":  "Türk Kahvesi",
+                                                      "aciklama":  "Közde",
+                                                      "fiyat":  115
+                                                  },
+                                                  {
+                                                      "ad":  "Bardak Çay",
+                                                      "aciklama":  "Demli",
+                                                      "fiyat":  40
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Soğuk İçecekler",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "Ev Yapımı Limonata",
+                                                      "aciklama":  "Naneli",
+                                                      "fiyat":  140
+                                                  },
+                                                  {
+                                                      "ad":  "Mojito (alkolsüz)",
+                                                      "aciklama":  "Nane, lime",
+                                                      "fiyat":  180
+                                                  },
+                                                  {
+                                                      "ad":  "Ice Latte",
+                                                      "aciklama":  "Buzlu",
+                                                      "fiyat":  170
+                                                  }
+                                              ]
+                              },
+                              {
+                                  "ad":  "Tatlılar",
+                                  "urunler":  [
+                                                  {
+                                                      "ad":  "San Sebastian Cheesecake",
+                                                      "aciklama":  "Frambuaz sosuyla",
+                                                      "fiyat":  250,
+                                                      "etiket":  "Popüler"
+                                                  },
+                                                  {
+                                                      "ad":  "Tiramisu",
+                                                      "aciklama":  "Mascarpone",
+                                                      "fiyat":  230
+                                                  },
+                                                  {
+                                                      "ad":  "Sufle",
+                                                      "aciklama":  "Sıcak, dondurma ile",
+                                                      "fiyat":  240,
+                                                      "etiket":  "Şefin önerisi"
+                                                  },
+                                                  {
+                                                      "ad":  "Fırın Sütlaç",
+                                                      "aciklama":  "Fındıklı",
+                                                      "fiyat":  170
+                                                  }
+                                              ]
+                              }
+                          ]
+      }
  ]
 }
