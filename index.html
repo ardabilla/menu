@@ -132,6 +132,14 @@ button{font:inherit}
 .mod-b{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid currentColor;background:color-mix(in srgb,var(--ana-yazi) 12%,transparent);color:inherit;cursor:pointer;transition:transform .15s ease-out}
 .mod-b:active{transform:scale(.92)}
 .mod-b svg{width:19px;height:19px}
+/* düğme her tasarıma göre: Marka=marka rengi dolu, Vitrin=beyaz cam, Bistro=krem yumuşak, Kaydır=altın çerçeve, Modern=kare siyah-beyaz */
+.mw.sb-1 .mod-b{background:var(--vurgu);color:var(--vurgu-ust);border:2px solid color-mix(in srgb,var(--ana-yazi) 55%,transparent);box-shadow:0 2px 8px rgb(0 0 0 / .2)}
+.mw.sb-2 .mod-b{background:rgb(255 255 255 / .92);color:#111;border:0;box-shadow:0 4px 14px rgb(0 0 0 / .25);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.mw.sb-3 .mod-b{background:#fffaf4;color:#c0582a;border:0;box-shadow:0 4px 12px rgb(60 25 10 / .3)}
+.mw.sb-4 .mod-b{background:rgb(0 0 0 / .45);color:var(--vurgu);border:1.5px solid var(--vurgu);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.mw.sb-5 .mod-b{border-radius:0;background:#fff;color:#111;border:2px solid #111;box-shadow:3px 3px 0 #111}
+.mw.sb-5.koyu .mod-b{background:#111;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #fff}
+.mw.sb-5.koyu .cip[aria-current="true"]{background:#fff;color:#111;border-color:#fff}
 .mw.koyu.sb-5 .urun.l,.mw.koyu.sb-5 .uk{border-bottom-color:var(--cizgi)}
 .mw.koyu.sb-3 .uk,.mw.koyu.sb-3 .urun.l,.mw.koyu.sb-3 .oc,.mw.koyu.sb-3 .cip{box-shadow:0 8px 22px rgb(0 0 0 / .35)}
 .mw.koyu.sb-1 .uk{box-shadow:0 6px 18px rgb(0 0 0 / .3)}
