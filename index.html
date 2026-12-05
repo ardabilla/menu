@@ -110,9 +110,22 @@ button{font:inherit}
 .mw.sb-4 .u-ad{font-family:var(--fb);font-weight:400;font-size:1.35rem;line-height:1.15}
 .mw.sb-4 .u-fy{color:var(--vurgu-yazi);font-size:1.15rem}
 .mw.sb-4 .kat-bas h2,.mw.sb-4 .one-bas h2{font-weight:400;font-size:1.9rem}
-.mw.sb-4 .kat-bas .say::after{content:" →"}
+
 .mw.sb-4 .ayrac{display:none}
 .mw.sb-4 .oc{border:1px solid rgb(255 255 255 / .08);background:var(--yuzey)}
+/* WordPress restoran temalarından (Patterns Restaurant vb.): fotoğraflı giriş + "etiket + büyük ortalı başlık" */
+.ust.kahraman{--ana-yazi:#fff;color:#fff;padding-top:10px;padding-bottom:36px;border-bottom:0}
+.ust.kahraman .desen{display:none}
+.ust.kahraman .ad{text-shadow:0 2px 14px rgb(0 0 0 / .45)}
+.ust.kahraman .slogan{text-shadow:0 1px 8px rgb(0 0 0 / .5)}
+.ust.kahraman .kimlik{margin-top:28px}
+.mw.sb-3 .kat-bas,.mw.sb-4 .kat-bas{flex-direction:column;gap:6px;text-align:center}
+.mw.sb-3 .kat-bas .ik,.mw.sb-4 .kat-bas .ik,.mw.sb-3 .ayrac{display:none}
+.mw.sb-3 .kat-bas h2,.mw.sb-4 .kat-bas h2{width:100%;font-size:2rem}
+.mw.sb-3 .kat-bas .say,.mw.sb-4 .kat-bas .say{order:-1;display:flex;align-items:center;gap:10px;padding:0;border:0;font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--vurgu-yazi)}
+.mw.sb-3 .kat-bas .say::before,.mw.sb-3 .kat-bas .say::after,.mw.sb-4 .kat-bas .say::before,.mw.sb-4 .kat-bas .say::after{content:"";width:28px;height:1px;background:currentColor}
+.mw.sb-3 .izg,.mw.sb-3 .lst{padding-top:16px}
+.mw.sb-4 .cip[aria-current="true"]{background:var(--vurgu);color:var(--vurgu-ust);border-color:var(--vurgu)}
 .kk{--fb:Georgia,"Times New Roman",serif;position:relative;height:96px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;background:var(--ana);color:var(--ana-yazi);border-bottom:3px solid var(--vurgu)}
 .kk>*:not(.desen){position:relative}
 .kk .mono{width:56px;height:56px;font-size:1.25rem}
@@ -986,6 +999,10 @@ function menuEkrani(i, sessiz) {
       h('div', {}, h('h1', { class: 'ad', text: i.ad }), i.slogan ? h('p', { class: 'slogan', text: i.slogan }) : null)),
     chips, eylem.children.length ? eylem : null);
   kapakYap(hdr, kapakId(i, tip), t.ana);
+  if (sablonNo >= 2 && sablonNo <= 4 && hdr.classList.contains('kapakli')) { // WordPress restoran temaları gibi: fotoğraf açıkça görünen giriş
+    hdr.style.backgroundImage = 'linear-gradient(180deg,rgb(0 0 0 / .28),rgb(0 0 0 / .78)),url("' + fotoSrc(kapakId(i, tip), 960, 720) + '")';
+    hdr.classList.add('kahraman');
+  }
   hdr.insertAdjacentHTML('afterbegin', desenSvg(tip, i.slug));
   menu.append(hdr);
 
