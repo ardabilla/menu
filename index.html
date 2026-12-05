@@ -46,6 +46,15 @@ button{font:inherit}
 .kart:hover{border-color:var(--sol)}
 .kart:active{transform:scale(.98)}
 .kart-g{padding:14px;display:flex;flex-direction:column;gap:12px}
+.sb-sec{position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:#0d0d0f}
+.sb-sec a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #3a3a3e;background:#1c1c20;color:#eee;font:600 14px/1 system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.sb-sec a[aria-current="true"]{background:#E0482D;border-color:#E0482D;color:#fff}
+.sb-2 .ust{border-bottom:3px double var(--vurgu)}.sb-2 .cip,.sb-2 .oc,.sb-2 .btn,.sb-2 .btn-b{border-radius:4px}
+.sb-2 .kat-bas h2,.sb-2 .one-bas h2{font-style:italic;font-weight:400}
+.sb-3 .kat-bas h2,.sb-3 .one-bas h2{font-weight:600;font-size:1.75rem;color:var(--vurgu)}
+.sb-4 .ad{font-size:clamp(2.5rem,12vw,3.25rem)}.sb-4 .kat-bas h2,.sb-4 .one-bas h2{font-size:2rem;font-weight:700}
+.sb-4 .ust{border-bottom:8px solid #6e4a2b}
+.sb-5 .ad,.sb-5 .kat-bas h2,.sb-5 .one-bas h2{text-transform:uppercase;letter-spacing:0}.sb-5 .cip,.sb-5 .oc{border-radius:0}
 .kk{--fb:Georgia,"Times New Roman",serif;position:relative;height:96px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;background:var(--ana);color:var(--ana-yazi);border-bottom:3px solid var(--vurgu)}
 .kk>*:not(.desen){position:relative}
 .kk .mono{width:56px;height:56px;font-size:1.25rem}
@@ -870,8 +879,9 @@ function sheetAc(mw, d, opener) {
 }
 function menuEkrani(i, sessiz) {
   fotoSifirla();
-  const t = temaHesapla(i.tema || {});
-  const bf = fontAdi(i.tema && i.tema.baslik_font), gf = fontAdi(i.tema && i.tema.govde_font);
+  const sbT = sablonTema(i.tema || {}, sablonNo);
+  const t = temaHesapla(sbT);
+  const bf = fontAdi(sbT.baslik_font), gf = fontAdi(sbT.govde_font);
   fontYukle(bf); fontYukle(gf);
   const diller = i.diller || ['tr'];
   const d2 = diller.length > 1 ? diller[1] : null;
@@ -881,7 +891,7 @@ function menuEkrani(i, sessiz) {
   const x =function (a, b) { return dil !== 'tr' && b ? b : a; };
   const arEk = dil === 'ar' ? ',"Cairo"' : '';
 
-  const mw = h('div', { class: 'mw' });
+  const mw = h('div', { class: 'mw sb-' + sablonNo });
   const v = { ana: t.ana, vurgu: t.vurgu, zemin: t.zemin, yuzey: t.yuzey, yazi: t.yazi, soluk: t.soluk, 'ana-yazi': t.anaYazi, 'vurgu-yazi': t.vurguYazi, 'vurgu-ust': hex(enIyi(rgb(t.vurgu))) };
   Object.keys(v).forEach(function (k) { mw.style.setProperty('--' + k, v[k]); });
   mw.style.setProperty('--fb', yigin(bf, true).replace(/^("[^"]+")/, '$1' + arEk));
@@ -1232,9 +1242,31 @@ function menuYenile(i) { // dil/şerit değişince kaydırmayı koruyarak yenide
   window.scrollTo(0, y);
 }
 
+/* ---------- şablonlar (#slug~2 ... #slug~5) ---------- */
+let sablonNo = 1;
+const SABLONLAR = [
+  null, // 1: işletmenin kendi renkleri
+  { ad: 'Klasik', zemin: '#f7f1e3', yuzey: '#fffaf0', yazi: '#2a2118', soluk: '#6b5d49', vurgu: '#b0812f', baslik_font: 'Playfair Display', govde_font: 'Lora' },
+  { ad: 'Gece', ana: '#0b0b0d', zemin: '#111214', yuzey: '#1b1c20', yazi: '#ece6da', soluk: '#a8a29a', vurgu: '#d8b46a', baslik_font: 'Cormorant Garamond', govde_font: 'Josefin Sans' },
+  { ad: 'Kara tahta', ana: '#4a3220', zemin: '#1f2a24', yuzey: '#26332c', yazi: '#f3efe4', soluk: '#c9c4b6', vurgu: '#f2d16b', baslik_font: 'Caveat', govde_font: 'Nunito Sans' },
+  { ad: 'Modern', ana: '#111111', zemin: '#ffffff', yuzey: '#f3f3f1', yazi: '#111111', soluk: '#555555', baslik_font: 'Oswald', govde_font: 'Inter' }
+];
+function sablonTema(tema, n) {
+  const s = SABLONLAR[n - 1];
+  if (!s) return tema;
+  const o = Object.assign({}, tema, s);
+  if (n === 2) o.ana = tema.ana || '#3b2a1a';           // klasik: markanın ana rengi kalır
+  if (n === 5) o.vurgu = tema.ana || tema.vurgu || '#E0482D'; // modern: markanın rengi vurgu olur
+  delete o.ad;
+  return o;
+}
 /* ---------- yönlendirme ---------- */
 function slugAl() {
-  try { return decodeURIComponent(location.hash.replace(/^#/, '')); } catch (e) { return ''; }
+  let s = '';
+  try { s = decodeURIComponent(location.hash.replace(/^#/, '')); } catch (e) { s = ''; }
+  const m = s.match(/^(.*)~([1-5])$/);
+  sablonNo = m ? +m[2] : 1;
+  return m ? m[1] : s;
 }
 function render() {
   if (temizle) { temizle(); temizle = null; }
@@ -1250,6 +1282,13 @@ function render() {
     } else {
       if (aktif !== slug) { dil = 'tr'; aktif = slug; }
       menuEkrani(i);
+      if (/~[1-5]$/.test(location.hash)) { // satıcı modu: görünüm değiştirici
+        const sec = h('nav', { class: 'sb-sec', 'aria-label': 'Görünüm' });
+        ['Marka', 'Klasik', 'Gece', 'Kara tahta', 'Modern'].forEach(function (ad, k) {
+          sec.append(h('a', { href: '#' + slug + '~' + (k + 1), 'aria-current': sablonNo === k + 1 ? 'true' : 'false', text: (k + 1) + '. ' + ad }));
+        });
+        app.prepend(sec);
+      }
     }
   }
   window.scrollTo(0, 0);
