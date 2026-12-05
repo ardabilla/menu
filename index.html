@@ -127,6 +127,16 @@ button{font:inherit}
 .mw.sb-3 .izg,.mw.sb-3 .lst{padding-top:16px}
 .mw.sb-4 .cip[aria-current="true"]{background:var(--vurgu);color:var(--vurgu-ust);border-color:var(--vurgu)}
 .mw.sb-4 .btn-b:not(.ikinci),.mw.sb-4 .sepet-bar{background:var(--vurgu);color:var(--vurgu-ust);--odak:var(--vurgu-ust)}
+/* aydınlık / karanlık mod düğmesi (05.12) */
+.ust-sag{display:flex;align-items:center;gap:8px}
+.mod-b{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid currentColor;background:color-mix(in srgb,var(--ana-yazi) 12%,transparent);color:inherit;cursor:pointer;transition:transform .15s ease-out}
+.mod-b:active{transform:scale(.92)}
+.mod-b svg{width:19px;height:19px}
+.mw.koyu.sb-5 .urun.l,.mw.koyu.sb-5 .uk{border-bottom-color:var(--cizgi)}
+.mw.koyu.sb-3 .uk,.mw.koyu.sb-3 .urun.l,.mw.koyu.sb-3 .oc,.mw.koyu.sb-3 .cip{box-shadow:0 8px 22px rgb(0 0 0 / .35)}
+.mw.koyu.sb-1 .uk{box-shadow:0 6px 18px rgb(0 0 0 / .3)}
+.mw.acik.sb-4 .uk,.mw.acik.sb-4 .urun.l,.mw.acik.sb-4 .oc{border-color:var(--cizgi);box-shadow:0 6px 18px rgb(0 0 0 / .08)}
+.mw.acik.sb-4 .urun.l:last-child{border-bottom:1px solid var(--cizgi)}
 .kk{--fb:Georgia,"Times New Roman",serif;position:relative;height:96px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;background:var(--ana);color:var(--ana-yazi);border-bottom:3px solid var(--vurgu)}
 .kk>*:not(.desen){position:relative}
 .kk .mono{width:56px;height:56px;font-size:1.25rem}
@@ -364,6 +374,10 @@ const app = document.getElementById('app');
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let veri = null, dil = 'tr', aktif = null, temizle = null;
 const seritKapali = {};
+let renkModu = null; // null: tasarımın kendi hali, 'koyu' / 'acik': müşterinin seçimi
+try { const m = localStorage.getItem('qr-renk-modu'); if (m === 'koyu' || m === 'acik') renkModu = m; } catch (e) { /* gizli sekme */ }
+const SVG_AY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+const SVG_GUNES = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
 const yuklenenFont = new Set();
 
 /* ---------- yardımcılar ---------- */
@@ -951,7 +965,14 @@ function sheetAc(mw, d, opener) {
 }
 function menuEkrani(i, sessiz) {
   fotoSifirla();
-  const sbT = sablonTema(i.tema || {}, sablonNo);
+  const sbT0 = sablonTema(i.tema || {}, sablonNo);
+  // aydınlık / karanlık mod: tasarımın kendi hali varsayılan, düğmeyle değişir, seçim hatırlanır
+  const zc = rgb(sbT0.zemin) || [250, 248, 244];
+  const dogalKoyu = (0.299 * zc[0] + 0.587 * zc[1] + 0.114 * zc[2]) / 255 < 0.45;
+  const koyuMu = renkModu ? renkModu === 'koyu' : dogalKoyu;
+  const sbT = koyuMu === dogalKoyu ? sbT0 : Object.assign({}, sbT0, koyuMu
+    ? { zemin: '#121214', yuzey: '#1e1e22', yazi: '#f1eee8', soluk: '#aaa59c' }
+    : { zemin: '#f6f4ef', yuzey: '#ffffff', yazi: '#1a1a1a', soluk: '#5d5850' });
   const t = temaHesapla(sbT);
   const bf = fontAdi(sbT.baslik_font), gf = fontAdi(sbT.govde_font);
   fontYukle(bf); fontYukle(gf);
@@ -963,7 +984,8 @@ function menuEkrani(i, sessiz) {
   const x =function (a, b) { return dil !== 'tr' && b ? b : a; };
   const arEk = dil === 'ar' ? ',"Cairo"' : '';
 
-  const mw = h('div', { class: 'mw sb-' + sablonNo });
+  const mw = h('div', { class: 'mw sb-' + sablonNo + (koyuMu ? ' koyu' : ' acik') });
+  mw.style.colorScheme = koyuMu ? 'dark' : 'light';
   const v = { ana: t.ana, vurgu: t.vurgu, zemin: t.zemin, yuzey: t.yuzey, yazi: t.yazi, soluk: t.soluk, 'ana-yazi': t.anaYazi, 'vurgu-yazi': t.vurguYazi, 'vurgu-ust': hex(enIyi(rgb(t.vurgu))) };
   Object.keys(v).forEach(function (k) { mw.style.setProperty('--' + k, v[k]); });
   mw.style.setProperty('--fb', yigin(bf, true).replace(/^("[^"]+")/, '$1' + arEk));
@@ -980,11 +1002,21 @@ function menuEkrani(i, sessiz) {
   }
 
   const sira = h('div', { class: 'ust-sira' }, h('a', { class: 'geri', href: '#' }, L.geri));
+  const sag = h('div', { class: 'ust-sag' });
+  const modAd = dil === 'tr' ? (koyuMu ? 'Aydınlık moda geç' : 'Karanlık moda geç') : (koyuMu ? 'Light mode' : 'Dark mode');
+  const modB = h('button', { class: 'mod-b', type: 'button', 'aria-label': modAd, title: modAd, onclick: function () {
+    renkModu = koyuMu ? 'acik' : 'koyu';
+    try { localStorage.setItem('qr-renk-modu', renkModu); } catch (e) { /* gizli sekme */ }
+    menuYenile(i, true);
+  } });
+  modB.innerHTML = koyuMu ? SVG_GUNES : SVG_AY;
+  sag.append(modB);
+  sira.append(sag);
   if (d2) {
     const dugme = function (kod, yazi, lang) {
       return h('button', { type: 'button', lang: lang, 'aria-pressed': String(dil === kod), onclick: function () { if (dil !== kod) { dil = kod; menuYenile(i, true); } } }, yazi);
     };
-    sira.append(h('div', { class: 'dil', role: 'group', 'aria-label': 'Dil / Language' },
+    sag.append(h('div', { class: 'dil', role: 'group', 'aria-label': 'Dil / Language' },
       dugme('tr', 'TR', 'tr'), d2 === 'ar' ? dugme('ar', 'العربية', 'ar') : dugme('en', 'EN', 'en')));
   }
   const tip = tipBul(i);
@@ -1314,7 +1346,9 @@ function menuEkrani(i, sessiz) {
 function menuYenile(i) { // dil/şerit değişince kaydırmayı koruyarak yeniden çiz
   const y = window.scrollY;
   if (temizle) { temizle(); temizle = null; }
+  const sec = app.querySelector(':scope > .sb-sec'); // satıcı çubuğu yeniden çizimde kaybolmasın
   menuEkrani(i, true);
+  if (sec) app.prepend(sec);
   window.scrollTo(0, y);
 }
 
